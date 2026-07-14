@@ -9,7 +9,9 @@ languages:
 - pl
 section: index
 ---
-# SPIS TREŚCI ## [DOKUMENTY WSTĘPNE](mszal-1986/content/00-wstep/01-wstep.md)
+# SPIS TREŚCI
+
+## [DOKUMENTY WSTĘPNE](mszal-1986/content/00-wstep/01-wstep.md)
 
 - Dekret Przewodniczącego Konferencji Plenarnej Episkopatu Polski (s. 5)
 - Dekret Kongregacji Kultu Bożego, zatwierdzający „Mszał rzymski dla diecezji polskich” (s. 7)

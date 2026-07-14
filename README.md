@@ -10,17 +10,8 @@ Treść należy do **Konferencji Episkopatu Polski** (copyright 1986). Niniejsze
 
 ## Źródło
 
-- Plik PDF: `Mszał-rzymski-dla-diecezji-polskich-1986.pdf` w katalogu głównym repozytorium (1398 stron, nie dołączany do repo — patrz `.gitignore`)
+- Plik PDF `Mszał-rzymski-dla-diecezji-polskich-1986.pdf` (1398 stron)
 - Ekstrakcja z warstwy tekstowej (PyMuPDF), nie skan OCR
-
-## Szybki start
-
-```bash
-cd mszal-1986
-pip install -r requirements.txt
-# Umieść plik PDF w katalogu głównym repozytorium (patrz .gitignore)
-python scripts/run_pipeline.py
-```
 
 ## Struktura repozytorium
 
@@ -60,27 +51,6 @@ content/
 ```
 
 **Konwencja folderów:** każda sekcja ma własny podfolder. Gdy jest więcej niż jeden plik — `00-index.md` z listą linków. Gdy jest jeden plik — bez indeksu. W spisie treści tytuł główny wieloplikowej sekcji linkuje do indeksu, jednoplikowej — bezpośrednio do pliku.
-
-## Pipeline
-
-Uruchamiany z katalogu `mszal-1986/`:
-
-```bash
-python scripts/run_pipeline.py
-```
-
-Kroki:
-
-1. `extract.py` — surowy tekst → `data/raw/pages.jsonl`
-2. `segment.py` — granice sekcji → `data/raw/segments.json`
-3. `format.py` — Markdown → `content/`
-4. `post_patch.py` — poprawki trwałe (Konstytucja, przypisy, cytaty, Ordo, indeksy folderów, spis treści)
-5. `build_catalog.py` — `catalog.yaml`
-6. `validate.py` — liczba KOLEKT, próbka mszy, obecność łaciny
-
-## Jakość
-
-Walidacja automatyczna (`validate.py`) sprawdza m.in. zgodność liczby KOLEKT z PDF oraz spot-checki wybranych mszy.
 
 ## Konwencje Markdown
 
