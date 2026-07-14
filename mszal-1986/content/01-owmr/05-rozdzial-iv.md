@@ -11,10 +11,7 @@ languages:
 - pl
 section: owmr
 ---
-
-# OWMR — Rozdział IV
-
-## ROZDZIAŁ IV RÓŻNE FORMY SPRAWOWANIA MSZY ŚWIĘTEJ
+# ROZDZIAŁ IV RÓŻNE FORMY SPRAWOWANIA MSZY ŚWIĘTEJ
 
 74. W kościele lokalnym pierwsze miejsce ze względu na znaczenie symboliczne należy przyznać Mszy św. , której przewodniczy biskup w otoczeniu swych kapłanów i duchowieństwa 56 1 i w której święty lud Boży w pełni i czynnie uczestniczy. Wtedy bowiem w szczególny sposób objawia się Kościół.
 
@@ -22,11 +19,13 @@ section: owmr
 
 76. Wśród Mszy odprawianych przez pewne wspólnoty szczególne miejsce zajmuje Msza konwentualna, stanowiąca część codziennego Oficjum, albo nazwana „Mszą zgromadzenia”. Chociaż dla tych Mszy nie przewiduje się żadnej specjalnej formy celebrowania, to jednak jest bardzo wskazane, aby były one śpiewane i by brali w nich pełny udział wszyscy członkowie wspólnoty, czy to zakonnicy, czy kanonicy. Podczas takiej Mszy poszczególni członkowie wspólnoty powinni spełniać funkcje liturgiczne stosownie do uprawnień wynikających ze święceń. Wypada zatem, aby wszyscy kapłani, którzy nie są zobowiązani z racji duszpasterskich do odprawiania indywidualnie, koncelebrowali Mszę konwentualną. Ponadto wszyscy kapłani, którzy należą do tej wspólnoty i są zobowiązani z racji duszpasterskich do odprawiania indywidualnie dla dobra wiernych, mogą tego samego dnia koncelebrować Mszę konwentualną albo „Mszę zgromadzenia”[^58].
 
-### I. MSZA Z LUDEM
+## I. MSZA Z LUDEM
 
 77. Określenie „Msza z ludem” oznacza taką Mszę, w której uczestniczą wierni. Zwłaszcza w niedziele i święta obowiązujące należy ją odprawiać, w miarę możności, ze śpiewem i odpowiednią liczbą służby liturgicznej [^59] . Można ją jednak odprawiać także bez śpiewu i z jednym ministrantem.
 
-78. Wypada, by celebrującemu kapłanowi z zasady asystowali: akolita, lektor i kantor; tę formę Mszy nazywać się będzie dalej Wzorcową . Jednakże obrzęd niżej przedstawiony przewiduje możliwość udziału większej liczby ministrantów. W każdej formie Mszy może wziąć udział diakon, spełniający swoje funkcje. Przygotowania [^79]. Ołtarz ma być nakryty przynajmniej jednym obrusem. Na ołtarzu lub obok niego stawia się przynajmniej dwa świeczniki z zapalonymi świecami; może być ich więcej: cztery, sześć lub, gdy odprawia biskup diecezji siedem. Również na ołtarzu lub w pobliżu niego ma się znajdować krzyż. Świeczniki i krzyż można też wnieść w procesji na wejście. Na ołtarzu można położyć księgę Ewangelii, odrębną od księgi innych czytań, jeśli się jej nie przynosi podczas procesji na wejście. 59 (1967) 555. KK nr 28; DK nr 5;
+78. Wypada, by celebrującemu kapłanowi z zasady asystowali: akolita, lektor i kantor; tę formę Mszy nazywać się będzie dalej Wzorcową . Jednakże obrzęd niżej przedstawiony przewiduje możliwość udziału większej liczby ministrantów. W każdej formie Mszy może wziąć udział diakon, spełniający swoje funkcje. Przygotowania [^79]. Ołtarz ma być nakryty przynajmniej jednym obrusem. Na ołtarzu lub obok niego stawia się przynajmniej dwa świeczniki z zapalonymi świecami; może być ich więcej: cztery, sześć lub, gdy odprawia biskup diecezji siedem. Również na ołtarzu lub w pobliżu niego ma się znajdować krzyż. Świeczniki i krzyż można też wnieść w procesji na wejście. Na ołtarzu można położyć księgę Ewangelii, odrębną od księgi innych czytań, jeśli się jej nie przynosi podczas procesji na wejście. 59 (1967)
+
+555. KK nr 28; DK nr 5;
 
 80. Należy również przygotować:
 
@@ -219,7 +218,9 @@ Obrzędy zakończenia
 
 152. Jeżeli nie ma śpiewu na wejście i na Komunię, a wierni nie recytują antyfon podanych w mszale, lektor odczytuje je w odpowiednim czasie.
 
-### II. MSZE KONCELEBROWANE Uwagi wstępne
+## II. MSZE KONCELEBROWANE
+
+Uwagi wstępne
 
 153. Koncelebra, ukazująca we właściwy sposób jedność kapłaństwa, ofiary i całego ludu Bożego, jest nakazana przez sam obrzęd w czasie święceń biskupa lub kapłana oraz w Mszy krzyżma.
 
@@ -267,7 +268,9 @@ d) Kto na synodzie, podczas wizytacji pasterskiej lub na zjeździe kapłanów ko
 
 165. Homilię głosi z reguły celebrans główny lub jeden z koncelebransów.
 
-166. Czynności przygotowania darów spełnia celebrans główny; inni koncelebransi pozostają na swoich miejscach. maja 1967, nr 47: AAS 59 (1967) 565. Ecclesiae semper, 7 marca 1965: AAS 57 (1965)
+166. Czynności przygotowania darów spełnia celebrans główny; inni koncelebransi pozostają na swoich miejscach. maja 1967, nr 47: AAS 59 (1967)
+
+565. Ecclesiae semper, 7 marca 1965: AAS 57 (1965)
 
 167. Gdy się skończy ten obrzęd, koncelebransi podchodzą do ołtarza i stają wokół niego tak, by nie przeszkadzać w spełnianiu czynności obrzędowych i by wierni mogli je widzieć, a diakon nie miał trudności w podchodzeniu do ołtarza, kiedy jego funkcja będzie tego wymagała.
 
@@ -397,7 +400,9 @@ b) Celebrans główny pije Krew pańską jak zwykle stojąc przed środkiem ołt
 
 208. Przed odejściem wszyscy składają należną cześć ołtarzowi. Natomiast celebrans główny ze czcią całuje ołtarz.
 
-### III. MSZA BEZ LUDU Uwagi wstępne
+## III. MSZA BEZ LUDU
+
+Uwagi wstępne
 
 209. Chodzi tu o Mszę, podczas której kapłanowi asystuje i odpowiada jeden tylko ministrant.
 
@@ -449,7 +454,9 @@ b) Celebrans główny pije Krew pańską jak zwykle stojąc przed środkiem ołt
 
 231. Przebieg obrzędów zakończenia jest taki sam jak w Mszy z udziałem ludu, opuszcza się jednak słowa Idźcie w pokoju Chrystusa .
 
-### IV. NIEKTÓRE PRZEPISY OGÓLNE DOTYCZĄCE WSZYSTKICH MSZY Składanie czci ołtarzowi i księdze Ewangelii
+## IV. NIEKTÓRE PRZEPISY OGÓLNE DOTYCZĄCE WSZYSTKICH MSZY
+
+### Składanie czci ołtarzowi i księdze Ewangelii
 
 232. Zgodnie ze zwyczajem przyjętym w liturgii cześć ołtarzowi i księdze Ewangelii okazuje się przez ucałowanie. Tam jednak gdzie znak ten nie odpowiada w pełni zwyczajom i duchowi narodu, Konferencja Episkopatu ustali znak zastępczy, powiadamiając o tym Stolicę Apostolską. Przyklęknięcia i ukłony
 
@@ -495,11 +502,37 @@ Natomiast jeżeli jest za ołtarzem, kapłan okadza go, kiedy przed nim przechod
 
 241. Niech duszpasterze dołożą starań, aby wiernym, którzy uczestniczą w obrzędzie Komunii pod obiema postaciami lub są wtedy obecni, przypominać w sposób możliwie dla nich dostępny katolicką naukę Soboru Trydenckiego o Komunii świętej. Przede wszystkim mają wiernych nauczać, że według katolickiej wiary przyjmuje się całego Chrystusa i prawdziwy Sakrament także pod jedną tylko postacią; dlatego ci, którzy przyjmują tylko jedną postać, nie są pozbawieni, gdy idzie o owoce Komunii, żadnej łaski koniecznej do zbawienia [^69] . Ponadto niech nauczają, że co do udzielania sakramentów, Kościół może ustalać lub zmieniać to, co uzna za słuszne ze względu na cześć należną sakramentom lub na pożytek przyjmujących, stosownie do okoliczności rzeczy, czasu i miejsca z zachowaniem istotnej treści sakramentów. Równocześnie niech zachęcają wiernych, by z większą gorliwością uczestniczyli w obrzędzie, w którym znak Uczty eucharystycznej ukazuje się w pełniejszym blasku.
 
-242. Na podstawie pozwolenia ordynariusza i po przygotowaniu przez stosowną katechezę, Komunię pod postacią wina mogą przyjmować: Różne formy odprawiania Mszy świetej 1) dorośli neofici w czasie Mszy, która następuje po chrzcie; bierzmowani dorośli w czasie Mszy związanej z bierzmowaniem; ochrzczeni, których przyjmuje się do wspólnoty kościelnej; 2) nowożeńcy w czasie Mszy połączonej z zawarciem małżeństwa; 3) diakoni w czasie mszy ich święceń; 4) ksieni w Mszy, w czasie której otrzymują błogosławieństwo; dziewice w czasie Mszy ich konsekracji; osoby, które składają lub odnawiają śluby zakonne, w czasie Mszy połączonej z ich pierwszą profesją, jej odnowieniem i profesją wieczystą oraz ich rodzice, krewni i współbracia zakonni; 5) świeccy pomocnicy misyjni w Mszy, podczas której publicznie otrzymują misję, inne osoby w Mszy, w czasie której otrzymują misję kościelną; 6) chory, który przyjmuje Wiatyk, i wszyscy obecni, gdy Mszę odprawia się w domu chorego; 7) diakon i usługujący, kiedy spełniają swoje funkcje w czasie Mszy; 8) w czasie koncelebry:
+242. Na podstawie pozwolenia ordynariusza i po przygotowaniu przez stosowną katechezę, Komunię pod postacią wina mogą przyjmować: Różne formy odprawiania Mszy świetej 1) dorośli neofici w czasie Mszy, która następuje po chrzcie; bierzmowani dorośli w czasie Mszy związanej z bierzmowaniem; ochrzczeni, których przyjmuje się do wspólnoty kościelnej;
+
+2) nowożeńcy w czasie Mszy połączonej z zawarciem małżeństwa;
+
+3) diakoni w czasie mszy ich święceń;
+
+4) ksieni w Mszy, w czasie której otrzymują błogosławieństwo; dziewice w czasie Mszy ich konsekracji; osoby, które składają lub odnawiają śluby zakonne, w czasie Mszy połączonej z ich pierwszą profesją, jej odnowieniem i profesją wieczystą oraz ich rodzice, krewni i współbracia zakonni;
+
+5) świeccy pomocnicy misyjni w Mszy, podczas której publicznie otrzymują misję, inne osoby w Mszy, w czasie której otrzymują misję kościelną;
+
+6) chory, który przyjmuje Wiatyk, i wszyscy obecni, gdy Mszę odprawia się w domu chorego;
+
+7) diakon i usługujący, kiedy spełniają swoje funkcje w czasie Mszy;
+
+8) w czasie koncelebry:
 
 a) wszyscy, którzy spełniają wówczas rzeczywiste funkcje liturgiczne, a także wszyscy alumni seminarium biorący udział w koncelebrze;
 
-b) w swoich kościołach lub kaplicach: wszyscy członkowie instytutów ślubujących zachowanie rad ewangelicznych oraz członkowie innych stowarzyszeń, w których poświęcają się Bogu przez śluby zakonne, ofiarowanie lub przyrzeczenie; oprócz tego wszyscy, którzy stale zamieszkują w domu tych instytutów i stowarzyszeń. 9) kapłani, którzy uczestniczą w wielkich obchodach, a nie mogą ani celebrować, ani koncelebrować; 10) wszyscy, którzy biorą czynny udział w Mszy celebrowanej w czasie odprawiania przez nich rekolekcji; wszyscy, którzy biorą udział w zebraniu jakiegoś zespołu duszpasterskiego, podczas Mszy, w której wspólnie uczestniczą; 11) osoby wymienione w nr [^2] i [^4] w czasie Mszy ich jubileuszów; 12) chrzestny, chrzestna, rodzice, oraz współmałżonek oraz świeccy katecheci dorosłego neofity w Mszy związanej z jego inicjacją; 13) rodzice, członkowie rodziny oraz szczególniejsi dobroczyńcy uczestniczący w Mszy nowo wyświęconego kapłana; 14) członkowie zgromadzeń w Mszy konwentualnej oraz Mszy zgromadzenia według
+b) w swoich kościołach lub kaplicach: wszyscy członkowie instytutów ślubujących zachowanie rad ewangelicznych oraz członkowie innych stowarzyszeń, w których poświęcają się Bogu przez śluby zakonne, ofiarowanie lub przyrzeczenie; oprócz tego wszyscy, którzy stale zamieszkują w domu tych instytutów i stowarzyszeń.
+
+9) kapłani, którzy uczestniczą w wielkich obchodach, a nie mogą ani celebrować, ani koncelebrować;
+
+10) wszyscy, którzy biorą czynny udział w Mszy celebrowanej w czasie odprawiania przez nich rekolekcji; wszyscy, którzy biorą udział w zebraniu jakiegoś zespołu duszpasterskiego, podczas Mszy, w której wspólnie uczestniczą;
+
+11) osoby wymienione w nr [^2] i [^4] w czasie Mszy ich jubileuszów;
+
+12) chrzestny, chrzestna, rodzice, oraz współmałżonek oraz świeccy katecheci dorosłego neofity w Mszy związanej z jego inicjacją;
+
+13) rodzice, członkowie rodziny oraz szczególniejsi dobroczyńcy uczestniczący w Mszy nowo wyświęconego kapłana;
+
+14) członkowie zgromadzeń w Mszy konwentualnej oraz Mszy zgromadzenia według
 
 243. Do Komunii pod obiema postaciami należy przygotować:
 

@@ -11,12 +11,7 @@ languages:
 - pl
 section: owmr
 ---
-
-# OWMR — Rozdział I
-
-## ROZDZIAŁ I
-
-## ZNACZENIE I GODNOŚĆ SPRAWOWANIA EUCHARYSTII
+# ROZDZIAŁ I ZNACZENIE I GODNOŚĆ SPRAWOWANIA EUCHARYSTII
 
 1. Odprawianie Mszy świętej jako czynność Chrystusa i zorganizowanego hierarchicznie ludu Bożego stanowi ośrodek całego życia chrześcijańskiego tak dla Kościoła powszechnego, jak i lokalnego oraz dla poszczególnych wiernych[^1] . W Mszy bowiem osiąga punkt szczytowy zarówno działanie Boga, uświęcające świat w Chrystusie, jak i kult, który ludzie składają Ojcu, uwielbiając Go przez Chrystusa, Syna Bożego[^2] . Ponadto we Mszy tak wspomina się w ciągu boskie tajemnice Odkupienia, że stają się one w pewien sposób obecne[^3] . Natomiast pozostałe czynności sakralne i wszystkie inne akty życia chrześcijańskiego wiążą się z Mszą, wypływają z niej i ku niej się kierują[^4] .
 

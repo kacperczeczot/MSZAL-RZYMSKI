@@ -9,7 +9,6 @@ languages:
 - pl
 section: proprium-sanctorum
 ---
-
 # Proprium sanctorum — październik
 
 ## PAŹDZIERNIK
@@ -284,6 +283,7 @@ Syr [^18], 13. 14 Miłosierdzie człowieka zwraca się ku bliźniemu, * miłosie
 
 **K.** (O.
 **W.** Alleluja)
+
 ### Kolekta
 
 Wszechmogący Boże, spraw, abyśmy za przykładem świętego Jana Kantego, kapłana, doskonalili się w umiejętności świętych, † i okazując miłosierdzie wszystkim ludziom, * otrzymali od Ciebie przebaczenie. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -298,6 +298,7 @@ J 13, 35
 
 **K.** Po tym wszyscy poznają żeście uczniami moimi, * jeśli będziecie się wzajemnie miłowali. (O.
 **W.** Alleluja)
+
 ### Modlitwa po Komunii
 
 Posileni Najświętszym Ciałem i Krwią Twoją, pokornie prosimy Cię, Panie, † abyśmy przez zasługi świętego Jana Kantego, kapłana, * naśladowali jego miłosierdzie i uczestniczyli w jego chwale. Który żyjesz i królujesz na wieki wieków. 216’ Msze własne o świętych 21 października BŁ. JAKUBA STRZEMIĘ, BISKUPA Wspomnienie obowiązkowe W archidiecezji w Lubaczowie: Patrona archidiecezji – Wspomnienie obowiązkowe Bł. Jakub urodził się w roku 1340. Jako młodzieniec wstąpił do zakonu franciszkanów. Zasłynął jako gorliwy misjonarz wschodnich kresów. W roku 1391 został arcybiskupem halicko-lwowskim. Z wielką gorliwością organizował życie religijne w rozległej archidiecezji. Odznaczał się gorącym nabożeństwem do Najświętszego Sakramentu i Matki Bożej. Cieszył się zaufaniem króla Władysława Jagiełły. Umarł 20 października 1409 roku.
@@ -308,6 +309,7 @@ Posileni Najświętszym Ciałem i Krwią Twoją, pokornie prosimy Cię, Panie, �
 
 **K.** Duch Pański spoczywa na mnie, * ponieważ mnie namaścił i posłał mnie, * abym ubogim niósł dobrą nowinę, * uzdrawiał skruszonych w sercu. (O.
 **W.** Alleluja)
+
 ### Kolekta
 
 Boże, Ty obdarzyłeś błogosławionego Jakuba Strzemię, biskupa, apostolską gorliwością w głoszeniu Ewangelii, † spraw, abyśmy za jego wstawiennictwem * zawsze składali Tobie świadectwo przez naszą wiarę i czyny. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -322,6 +324,7 @@ Ez [^34], 15
 
 **K.** Pan mówi: Ja sam będę pasł moje owce * i Ja sam będę je układał na legowisko. (O.
 **W.** Alleluja)
+
 ### Modlitwa po Komunii
 
 Miłosierny Boże, niech trwa w naszych sercach łaska przyjętego przez nas Sakramentu, † abyśmy nią umocnieni, za przykładem błogosławionego Jakuba zdołali pokonać nieprzyjaciół zbawienia * i osiągnęli nieskazitelny wieniec chwały. Przez Chrystusa, Pana naszego. 23 października ŚW. JANA KAPISTRANA, KAPŁANA Wspomnienie dowolne Św. Jan urodził się w roku 1386. Po studiach prawniczych był gubernatorem Perugii. Na tym stanowisku odznaczał się miłością do ubogich. Po wstąpieniu do zakonu franciszkańskiego poświęcił się niezmordowanie działalności kaznodziejskiej. Głosił kazania we Włoszech, Niemczech, Austrii, Polsce i na Węgrzech. Św. Jan Kapistran wzywał do zjednoczenia sił chrześcijańskich przeciw inwazji muzułmańskiej na Europę i stał się organizatorem zwycięstwa pod Belgradem w roku 1456. W kilka miesięcy po tym zwycięstwie umarł 23 października 1456 roku. Msza wspólna o misjonarzach, s. 37” – 38”.

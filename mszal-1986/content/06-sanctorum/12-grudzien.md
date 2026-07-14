@@ -9,14 +9,13 @@ languages:
 - pl
 section: proprium-sanctorum
 ---
-
 # Proprium sanctorum — grudzień
 
 ## GRUDZIEŃ
 
-## 3 grudnia
+## 3 grudnia ŚW. FRANCISZKA KSAWEREGO, KAPŁANA
 
-ŚW. FRANCISZKA KSAWEREGO, KAPŁANA Wspomnienie obowiązkowe Św. Franciszek, Hiszpan, poznał w Paryżu Św. Ignacego Loyolę, założyciela Towarzystwa Jezusowego. Pod jego wpływem stał się jednym z jego gorliwych współpracowników w nowym zakonie. Wysłany na misje do Indii nawrócił niezliczone rzesze pogan. Następnie rozpoczął ewangelizację Japonii. Zamierzał dostać się jeszcze do Chin, lecz Bóg odwołał go do wieczności na wyspie Sancian koło Kantonu 3 grudnia 1552 roku. Nadzwyczajna płodność apostolska była owocem jego głębokiego życia wewnętrznego i wierności ćwiczeniom duchowym. Św. Franciszek Ksawery jest patronem misji katolickich. Jego święto przypomina obowiązek wspierania misji modlitwą i ofiarą.
+Wspomnienie obowiązkowe Św. Franciszek, Hiszpan, poznał w Paryżu Św. Ignacego Loyolę, założyciela Towarzystwa Jezusowego. Pod jego wpływem stał się jednym z jego gorliwych współpracowników w nowym zakonie. Wysłany na misje do Indii nawrócił niezliczone rzesze pogan. Następnie rozpoczął ewangelizację Japonii. Zamierzał dostać się jeszcze do Chin, lecz Bóg odwołał go do wieczności na wyspie Sancian koło Kantonu 3 grudnia 1552 roku. Nadzwyczajna płodność apostolska była owocem jego głębokiego życia wewnętrznego i wierności ćwiczeniom duchowym. Św. Franciszek Ksawery jest patronem misji katolickich. Jego święto przypomina obowiązek wspierania misji modlitwą i ofiarą.
 
 ### Antyfona na wejście
 
@@ -38,14 +37,13 @@ Pan wysłał uczniów, aby wszędzie głosili: * Przybliżyło się do was Król
 
 Boże, nasz Ojcze, niech Eucharystia zapali w nas ogień tej miłości, którym płonął święty Franciszek pragnąc zbawienia ludzi, † abyśmy gorliwiej Tobie służyli * i otrzymali nagrodę obiecaną dobrym pracownikom. Przez Chrystusa, Pana naszego.
 
-## 4 grudnia
+## 4 grudnia ŚW. JANA DAMASCEŃSKIEGO, KAPŁANA I DOKTORA KOŚCIOŁA
 
-ŚW. JANA DAMASCEŃSKIEGO, KAPŁANA I DOKTORA KOŚCIOŁA Wspomnienie dowolne Św. Jan urodził się w Damaszku około roku 650. Przez kilka lat pełnił obowiązki "logoteta", tj. przedstawiciela ludności chrześcijańskiej wobec kalifa. Kiedy nie mógł spełniać swoich obowiązków bez narażenia wiary, zrzekł się urzędu i wstąpił do klasztoru św. Saby pod Jerozolimą, gdzie oddawał się modlitwie i nauce. Gorliwie występował przeciw obrazoburcom, nauczając o pożytku, jaki obrazy przynoszą wiernym. Napisał liczne i cenne dzieła teologiczne. Umarł około 750 roku w klasztorze św. Saby. Jest uważany za ostatniego z Ojców Kościoła Wschodniego. Msza wspólna o pasterzach, s. 31”, albo o doktorach Kościoła, s. 41” – 42”. 248’ Msze własne o świętych
+Wspomnienie dowolne Św. Jan urodził się w Damaszku około roku 650. Przez kilka lat pełnił obowiązki "logoteta", tj. przedstawiciela ludności chrześcijańskiej wobec kalifa. Kiedy nie mógł spełniać swoich obowiązków bez narażenia wiary, zrzekł się urzędu i wstąpił do klasztoru św. Saby pod Jerozolimą, gdzie oddawał się modlitwie i nauce. Gorliwie występował przeciw obrazoburcom, nauczając o pożytku, jaki obrazy przynoszą wiernym. Napisał liczne i cenne dzieła teologiczne. Umarł około 750 roku w klasztorze św. Saby. Jest uważany za ostatniego z Ojców Kościoła Wschodniego. Msza wspólna o pasterzach, s. 31”, albo o doktorach Kościoła, s. 41” – 42”. 248’ Msze własne o świętych
 
 ### Kolekta
 
 Boże, Ty w świętym Janie Damasceńskim, kapłanie, dałeś Kościołowi znakomitego nauczyciela wiary, † spraw za jego wstawiennictwem, * aby prawdziwa wiara była zawsze naszym światłem i mocą. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
-
 
 ŚW. BARBARY, DZIEWICY I MĘCZENNICY Wspomnienie dowolne W diecezji katowickiej: Patronki diecezji – Wspomnienie obowiązkowe W diecezji częstochowskiej i opolskiej: Wspomnienie obowiązkowe Św. Barbara poniosła męczeństwo w Nikodemii na przełomie III i IV wieku. Jest patronką górników i artylerzystów oraz patronką dobrej śmierci. Msza o dziewicy męczennicy, s. 25”, albo o dziewicach, s. 44” – 46”.
 
@@ -53,17 +51,17 @@ Boże, Ty w świętym Janie Damasceńskim, kapłanie, dałeś Kościołowi znako
 
 Wszechmogący Boże, święta Barbara, męczennica, dochowała wierności Tobie aż do śmierci, † za jej wstawiennictwem broń nas od wszelkich niebezpieczeństw * i w godzinie śmierci umocnij nas sakramentem Ciała i Krwi Twojego Syna. Który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Grudzień 249’
 
-## 6 grudnia
+## 6 grudnia ŚW. MIKOŁAJA, BISKUPA
 
-ŚW. MIKOŁAJA, BISKUPA Wspomnienie dowolne Św. Mikołaj był biskupem Miry w Azji Mniejszej na początku IV wieku. Kult jego rozszerzył się na Zachodzie po przeniesieniu relikwii do Bari w Italii. W działalności pasterskiej odznaczał się miłosierdziem. Bóg wynagrodził jego gorliwość i miłość darem czynienia cudów. Legenda głosi, że w nocy wrzucał jałmużnę do domów potrzebujących. Stąd zwyczaj obdarowywania dzieci z okazji jego święta. Msza wspólna o biskupach, s. 27” – 31”.
+Wspomnienie dowolne Św. Mikołaj był biskupem Miry w Azji Mniejszej na początku IV wieku. Kult jego rozszerzył się na Zachodzie po przeniesieniu relikwii do Bari w Italii. W działalności pasterskiej odznaczał się miłosierdziem. Bóg wynagrodził jego gorliwość i miłość darem czynienia cudów. Legenda głosi, że w nocy wrzucał jałmużnę do domów potrzebujących. Stąd zwyczaj obdarowywania dzieci z okazji jego święta. Msza wspólna o biskupach, s. 27” – 31”.
 
 ### Kolekta
 
 Miłosierny Boże, pokornie Cię prosimy, † za wstawiennictwem świętego Mikołaja, biskupa, czuwaj nad nami wśród wszelkich niebezpieczeństw, * abyśmy bez przeszkód szli drogą wiodącą do zbawienia. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
 
-## 7 grudnia
+## 7 grudnia ŚW. AMBROŻEGO, BISKUPA I DOKTORA KOŚCIOŁA
 
-ŚW. AMBROŻEGO, BISKUPA I DOKTORA KOŚCIOŁA Wspomnienie obowiązkowe Św. Ambroży był rządcą Północnej Italii i prefektem Mediolanu. Już jako katechumen został wybrany przez lud biskupem Mediolanu. 30 listopada 374 roku został ochrzczony, a 7 grudnia otrzymał sakrę biskupią. Dzielnie zwalczał herezję ariańską. Cesarza Teodozjusza skłonił do publicznej pokuty za rzeź w Tesalonikach. Pozyskał dla Kościoła i ochrzcił św. Augustyna. Dzięki swoim pismom został uznany za jednego czterech wielkich doktorów Kościoła łacińskiego. Jest autorem wielu hymnów liturgicznych i organizatorem śpiewu kościelnego. Umarł w noc Zmartwychwstania 4 kwietnia 397 roku. Msza wspólna o biskupach, s. 27” – 31”, albo o doktorach Kościoła, s. 41” – 42”. 250’ Msze własne o świętych
+Wspomnienie obowiązkowe Św. Ambroży był rządcą Północnej Italii i prefektem Mediolanu. Już jako katechumen został wybrany przez lud biskupem Mediolanu. 30 listopada 374 roku został ochrzczony, a 7 grudnia otrzymał sakrę biskupią. Dzielnie zwalczał herezję ariańską. Cesarza Teodozjusza skłonił do publicznej pokuty za rzeź w Tesalonikach. Pozyskał dla Kościoła i ochrzcił św. Augustyna. Dzięki swoim pismom został uznany za jednego czterech wielkich doktorów Kościoła łacińskiego. Jest autorem wielu hymnów liturgicznych i organizatorem śpiewu kościelnego. Umarł w noc Zmartwychwstania 4 kwietnia 397 roku. Msza wspólna o biskupach, s. 27” – 31”, albo o doktorach Kościoła, s. 41” – 42”. 250’ Msze własne o świętych
 
 ### Antyfona na wejście
 
@@ -85,11 +83,11 @@ Wszechmogący Boże, niech Duch Święty przenika nas w czasie sprawowania Eucha
 
 Boże, Ty nas umocniłeś Najświętszym Sakramentem, † spraw, abyśmy oświeceni nauką świętego Ambrożego, * mężnie idąc drogą przykazań, przygotowali się do udziału w uczcie wiekuistej. Przez Chrystusa, Pana naszego. Grudzień 251’
 
-## 8 grudnia
+## 8 grudnia NIEPOKALANE POCZĘCIE NAJŚWIĘTSZEJ MARYI PANNY
 
-NIEPOKALANE POCZĘCIE NAJŚWIĘTSZEJ MARYI PANNY Uroczystość Bóg wybrawszy od wieków Maryję na Matkę swojego Syna, zachował Ją od wszelkiej zmazy grzechu i obdarzył pełnią łaski. Dzięki temu Maryja stała się godnym przybytkiem Wcielonego Słowa. Dziękując Bogu za wyjątkowy przywilej udzielony Maryi, wypraszamy sobie łaskę do zwalczania grzechu. Święto Niepokalanego Poczęcia obchodzono na Wschodzie już w VIII wieku. W wieku IX przeszło ono na Zachód. W Polsce przyjęło się w wieku XIV.
+Uroczystość Bóg wybrawszy od wieków Maryję na Matkę swojego Syna, zachował Ją od wszelkiej zmazy grzechu i obdarzył pełnią łaski. Dzięki temu Maryja stała się godnym przybytkiem Wcielonego Słowa. Dziękując Bogu za wyjątkowy przywilej udzielony Maryi, wypraszamy sobie łaskę do zwalczania grzechu. Święto Niepokalanego Poczęcia obchodzono na Wschodzie już w VIII wieku. W wieku IX przeszło ono na Zachód. W Polsce przyjęło się w wieku XIV.
 
-## 8 grudnia 1854 roku papież Pius IX ściśle określił i podał do wierzenia prawdę o Niepokalanym Poczęciu Najświętszej Dziewicy jako dogmat wiary katolickiej.
+8 grudnia 1854 roku papież Pius IX ściśle określił i podał do wierzenia prawdę o Niepokalanym Poczęciu Najświętszej Dziewicy jako dogmat wiary katolickiej.
 
 ### Antyfona na wejście
 
@@ -115,33 +113,33 @@ Głoszę Twoją chwałę, Maryjo, * z Ciebie bowiem wzeszło Słońce sprawiedli
 
 Panie, nasz Boże, niech przyjęty przez nas Sakrament uleczy nas z ran zadanych przez grzech pierworodny, † od którego zachowałeś Najświętszą Maryję Pannę, * przez przywilej Niepokalanego Poczęcia. Przez Chrystusa, Pana naszego.
 
-## 11 grudnia
+## 11 grudnia ŚW. DAMAZEGO I, PAPIEŻA
 
-ŚW. DAMAZEGO I, PAPIEŻA Wspomnienie dowolne Św. Damazy został nazwany przez św. Hieronima „dziewiczym nauczycielem dziewiczego Kościoła”. W początkach wolności Kościoła stanął wobec konieczności obrony wiary przed herezją ariańską. Na jego życzenie św. Hieronim opracował przekład Pisma św. na język łaciński, który pod nazwą „Wulgaty” stał się urzędowym tekstem Kościoła. Ułożył wiele inskrypcji na grobach męczenników, które stanowią ważne dokumenty ich kultu. Umarł w roku 384 i został pochowany w bazylice św. Wawrzyńca „in Damaso”, którą ufundował. Msza wspólna o papieżach, s. 27” – 28”.
+Wspomnienie dowolne Św. Damazy został nazwany przez św. Hieronima „dziewiczym nauczycielem dziewiczego Kościoła”. W początkach wolności Kościoła stanął wobec konieczności obrony wiary przed herezją ariańską. Na jego życzenie św. Hieronim opracował przekład Pisma św. na język łaciński, który pod nazwą „Wulgaty” stał się urzędowym tekstem Kościoła. Ułożył wiele inskrypcji na grobach męczenników, które stanowią ważne dokumenty ich kultu. Umarł w roku 384 i został pochowany w bazylice św. Wawrzyńca „in Damaso”, którą ufundował. Msza wspólna o papieżach, s. 27” – 28”.
 
 ### Kolekta
 
 Wszechmogący Boże, święty papież Damazy czcił i miłował Twoich męczenników, * spraw, abyśmy za jego przykładem zawsze sławili zasługi świadków wiary. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Grudzień 253’
 
-## 12 grudnia
+## 12 grudnia ŚW. JOANNY FRANCISZKI DE CHANTAL, ZAKONNICY
 
-ŚW. JOANNY FRANCISZKI DE CHANTAL, ZAKONNICY Wspomnienie dowolne Św. Joanna urodziła się w Dijon w roku 1572. Poślubiła barona de Chantal, z którym miała sześcioro dzieci. Owdowiawszy w dwudziestym dziewiątym roku życia poświęciła się wychowaniu dzieci i zwróciła się ku życiu wewnętrznemu. Pod kierownictwem św. Franciszka Salezego czyniła wielkie postępy na drodze doskonałości i zapewniwszy przyszłość dzieciom, założyła pierwszy klasztor sióstr Nawiedzenia Najświętszej Maryi Panny (wizytek), który stał się kolebką nowego zakonu rozpowszechnionego w całym świecie. Św. Joanna umarła w roku 1641. Msza wspólna o zakonnikach, s. 55” – 56”.
+Wspomnienie dowolne Św. Joanna urodziła się w Dijon w roku 1572. Poślubiła barona de Chantal, z którym miała sześcioro dzieci. Owdowiawszy w dwudziestym dziewiątym roku życia poświęciła się wychowaniu dzieci i zwróciła się ku życiu wewnętrznemu. Pod kierownictwem św. Franciszka Salezego czyniła wielkie postępy na drodze doskonałości i zapewniwszy przyszłość dzieciom, założyła pierwszy klasztor sióstr Nawiedzenia Najświętszej Maryi Panny (wizytek), który stał się kolebką nowego zakonu rozpowszechnionego w całym świecie. Św. Joanna umarła w roku 1641. Msza wspólna o zakonnikach, s. 55” – 56”.
 
 ### Kolekta
 
 Boże, dzięki Twojej łasce święta Joanna Franciszka zajaśniała wielką doskonałością w rozmaitych stanach życia, † spraw za jej wstawiennictwem, * abyśmy wierni naszemu powołaniu, świecili dobrym przykładem. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
 
-## 13 grudnia
+## 13 grudnia ŚW. ŁUCJI, DZIEWICY I MĘCZENNICY
 
-ŚW. ŁUCJI, DZIEWICY I MĘCZENNICY Wspomnienie obowiązkowe Św. Łucja poniosła śmierć męczeńską w Syrakuzach na Sycylii około roku 304 po licznych torturach, którymi usiłowano skłonić ją do porzucenia wiary. Syrakuzy i Sycylia czczą ją jako swoją patronkę. Imię jej wymienia się w Kanonie rzymskim. Msza wspólna o dziewicy męczennicy, s. 25”, albo o dziewicach, s. 44” – 46”. 254’ Msze własne o świętych
+Wspomnienie obowiązkowe Św. Łucja poniosła śmierć męczeńską w Syrakuzach na Sycylii około roku 304 po licznych torturach, którymi usiłowano skłonić ją do porzucenia wiary. Syrakuzy i Sycylia czczą ją jako swoją patronkę. Imię jej wymienia się w Kanonie rzymskim. Msza wspólna o dziewicy męczennicy, s. 25”, albo o dziewicach, s. 44” – 46”. 254’ Msze własne o świętych
 
 ### Kolekta
 
 Wszechmogący Boże, ożyw w nas gorliwość za wstawiennictwem świętej Łucji, dziewicy i męczennicy, † abyśmy za jej przykładem postępowali na ziemi jak dzieci światłości, * a w niebie oglądali jej chwałę. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
 
-## 14 grudnia
+## 14 grudnia ŚW. JANA OD KRZYŻA, KAPŁANA I DOKTORA KOŚCIOŁA
 
-ŚW. JANA OD KRZYŻA, KAPŁANA I DOKTORA KOŚCIOŁA Wspomnienie obowiązkowe Św. Jan de Yepez urodził się koło Avili w Hiszpanii w roku 1542. Mając dwadzieścia lat wstąpił do Zakonu Karmelitów. Stał się głównym pomocnikiem św. Teresy w reformie zakonu. Ukochał krzyż Chrystusa i prosił Boga, aby nigdy nie brakowało mu cierpienia. Modlitwa ta została wysłuchana. Jego reformatorska działalność sprowadziła nań liczne cierpienia. Św. Jan od Krzyża głosił konieczność całkowitego ogołocenia wewnętrznego, aby dojść do pełni zjednoczenia z Bogiem. Naukę swoją zawarł w książkach pisanych prozą i wierszem. Umarł w Ubeda w roku 1591.
+Wspomnienie obowiązkowe Św. Jan de Yepez urodził się koło Avili w Hiszpanii w roku 1542. Mając dwadzieścia lat wstąpił do Zakonu Karmelitów. Stał się głównym pomocnikiem św. Teresy w reformie zakonu. Ukochał krzyż Chrystusa i prosił Boga, aby nigdy nie brakowało mu cierpienia. Modlitwa ta została wysłuchana. Jego reformatorska działalność sprowadziła nań liczne cierpienia. Św. Jan od Krzyża głosił konieczność całkowitego ogołocenia wewnętrznego, aby dojść do pełni zjednoczenia z Bogiem. Naukę swoją zawarł w książkach pisanych prozą i wierszem. Umarł w Ubeda w roku 1591.
 
 ### Antyfona na wejście
 
@@ -165,17 +163,17 @@ Mt 16, 24 24
 
 Panie, nasz Boże, w życiu świętego Jana zajaśniała tajemnica Krzyża, † umocnij nas przez udział w tej Ofierze, * abyśmy wiernie trwali przy Chrystusie i pracowali w Kościele dla zbawienia wszystkich ludzi. Przez Chrystusa, Pana naszego. 256’ Msze własne o świętych
 
-## 21 grudnia
+## 21 grudnia ŚW. PIOTRA KANIZJUSZA, KAPŁANA I DOKTORA KOŚCIOŁA
 
-ŚW. PIOTRA KANIZJUSZA, KAPŁANA I DOKTORA KOŚCIOŁA Wspomnienie dowolne Św. Piotr urodził się w Nijmegen w Holandii w 1521 roku. W roku 1543 wstąpił do Towarzystwa Jezusowego. Skierowano go do krajów germańskich dla obrony Kościoła przed protestantyzmem. Niestrudzenie głosił słowo Boże i organizował życie katolickie. Założył i zreformował liczne kolegia i uniwersytety w Niemczech, Austrii i Szwajcarii. Dwukrotnie występował na Soborze Trydenckim jako teolog papieski. Napisał dzieła dla obrony wiary. Jego zasługą jest, że protestantyzm nie ogarnął Bawarii i Austrii. Nazywa się go drugim apostołem Niemiec. Umarł we Fryburgu szwajcarskim 21 grudnia 1597 roku. Msza wspólna o pasterzach, s. 31”, albo o doktorach Kościoła, s. 41” – 42”.
+Wspomnienie dowolne Św. Piotr urodził się w Nijmegen w Holandii w 1521 roku. W roku 1543 wstąpił do Towarzystwa Jezusowego. Skierowano go do krajów germańskich dla obrony Kościoła przed protestantyzmem. Niestrudzenie głosił słowo Boże i organizował życie katolickie. Założył i zreformował liczne kolegia i uniwersytety w Niemczech, Austrii i Szwajcarii. Dwukrotnie występował na Soborze Trydenckim jako teolog papieski. Napisał dzieła dla obrony wiary. Jego zasługą jest, że protestantyzm nie ogarnął Bawarii i Austrii. Nazywa się go drugim apostołem Niemiec. Umarł we Fryburgu szwajcarskim 21 grudnia 1597 roku. Msza wspólna o pasterzach, s. 31”, albo o doktorach Kościoła, s. 41” – 42”.
 
 ### Kolekta
 
 Boże, Ty dla obrony katolickiej wiary obdarzyłeś męstwem i wiedzą świętego Piotra Kanizjusza, kapłana, † spraw, za jego wstawiennictwem, aby szukający prawdy z radością znajdowali Ciebie, * a wierzący trwali przy Twoim Kościele. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Grudzień 257’
 
-## 26 grudnia
+## 26 grudnia ŚW. SZCZEPANA, PIERWSZEGO MĘCZENNIKA
 
-ŚW. SZCZEPANA, PIERWSZEGO MĘCZENNIKA Święto Św. Szczepan był jednym z siedmiu pomocników Apostołów w Kościele jerozolimskim. Według Dziejów Apostolskich „pełen łaski i mocy Ducha Świętego” głosił Dobrą Nowinę z mądrością, której nikt nie mógł się przeciwstawić. Pierwszy męczennik, świadcząc swoją śmiercią o prawdziwości posłannictwa Chrystusa i Jego nauki, urzeczywistnił ideał doskonałego naśladowania Mistrza. Uderzające jest podobieństwo między śmiercią Pana Jezusa i św. Szczepana: fałszywi świadkowie, śmierć poza miastem oddanie się Jezusa Ojcu, a Szczepana – Jezusowi, przebaczanie prześladowcom. Kult Świętego sięga IV wieku. Imię św. Szczepana wymienia się w Kanonie rzymskim.
+Święto Św. Szczepan był jednym z siedmiu pomocników Apostołów w Kościele jerozolimskim. Według Dziejów Apostolskich „pełen łaski i mocy Ducha Świętego” głosił Dobrą Nowinę z mądrością, której nikt nie mógł się przeciwstawić. Pierwszy męczennik, świadcząc swoją śmiercią o prawdziwości posłannictwa Chrystusa i Jego nauki, urzeczywistnił ideał doskonałego naśladowania Mistrza. Uderzające jest podobieństwo między śmiercią Pana Jezusa i św. Szczepana: fałszywi świadkowie, śmierć poza miastem oddanie się Jezusa Ojcu, a Szczepana – Jezusowi, przebaczanie prześladowcom. Kult Świętego sięga IV wieku. Imię św. Szczepana wymienia się w Kanonie rzymskim.
 
 ### Antyfona na wejście
 
@@ -197,9 +195,9 @@ Dz 7, 58 Ukamienowali Szczepana, który wołał i mówił: * Panie Jezu, przyjmi
 
 Boże, nasz Ojcze, składamy Ci dzięki za obfite dary Twojego miłosierdzia, † Ty nam dajesz zbawienie przez narodzenie Twojego Syna * i przedłużasz naszą radość w święto pierwszego męczennika, Szczepana. Przez Chrystusa, Pana naszego.
 
-## 27 grudnia
+## 27 grudnia ŚW. JANA, APOSTOŁA I EWANGELISTY
 
-ŚW. JANA, APOSTOŁA I EWANGELISTY Święto Św. Jan był umiłowanym uczniem Pana Jezusa. Był świadkiem przemienienia Pańskiego i konania w Ogrodzie Oliwnym. Przy Ostatniej Wieczerzy spoczął na piersi Zbawiciela. Umierając na krzyżu, Pan Jezus oddał mu w opiekę swoją Matkę. Św. Jan napisał trzy Listy Apostolskie, Apokalipsę, i Ewangelię. Zgodnie z zapowiedzią Pana Jezusa, św. Jan umarł śmiercią naturalną w późnej starości. Ewangelia św. Jana, która uzupełnia pozostałe, zawiera najgłębszy wykład tajemnic Bożych. W Kościele Wschodnim nadano św. Janowi tytuł teologa. W ikonografii chrześcijańskiej symbolem św. Jana jest orzeł.
+Święto Św. Jan był umiłowanym uczniem Pana Jezusa. Był świadkiem przemienienia Pańskiego i konania w Ogrodzie Oliwnym. Przy Ostatniej Wieczerzy spoczął na piersi Zbawiciela. Umierając na krzyżu, Pan Jezus oddał mu w opiekę swoją Matkę. Św. Jan napisał trzy Listy Apostolskie, Apokalipsę, i Ewangelię. Zgodnie z zapowiedzią Pana Jezusa, św. Jan umarł śmiercią naturalną w późnej starości. Ewangelia św. Jana, która uzupełnia pozostałe, zawiera najgłębszy wykład tajemnic Bożych. W Kościele Wschodnim nadano św. Janowi tytuł teologa. W ikonografii chrześcijańskiej symbolem św. Jana jest orzeł.
 
 ### Antyfona na wejście
 
@@ -225,9 +223,9 @@ J 1, 14. 16 Słowo stało się ciałem i zamieszkało między nami. * Z jego pe�
 
 Wszechmogący Boże, święty Jan Apostoł głosił tajemnicę Słowa, które stało się Ciałem, † spraw, aby dzięki złożonej Ofierze, * zawsze mieszkał między nami Chrystus. Który żyje i króluje na wieki wieków 260’ Msze własne o świętych
 
-## 28 grudnia
+## 28 grudnia ŚWIĘTYCH MŁODZIANKÓW, MĘCZENNIKÓW
 
-ŚWIĘTYCH MŁODZIANKÓW, MĘCZENNIKÓW Święto Od połowy VI wieku Kościół obchodzi w okresie Narodzenia Pańskiego pamiątkę śmierci dzieci betlejemskich, zamordowanych z rozkazu Heroda. Święci Młodziankowie stanowią pierwociny zbawczego dzieła zapoczątkowanego przyjściem Chrystusa na ziemię. Oddając życie za Jezusa otrzymali chrzest krwi i zasłużyli sobie u Boga na podwójną aureolę dziewictwa i męczeństwa.
+Święto Od połowy VI wieku Kościół obchodzi w okresie Narodzenia Pańskiego pamiątkę śmierci dzieci betlejemskich, zamordowanych z rozkazu Heroda. Święci Młodziankowie stanowią pierwociny zbawczego dzieła zapoczątkowanego przyjściem Chrystusa na ziemię. Oddając życie za Jezusa otrzymali chrzest krwi i zasłużyli sobie u Boga na podwójną aureolę dziewictwa i męczeństwa.
 
 ### Antyfona na wejście
 
@@ -251,17 +249,17 @@ Dzieci z Betlejem zostały wykupione spośród ludzi * na pierwociny dla Boga i 
 
 Boże, Ty po narodzeniu Chrystusa obdarzyłeś łaską męczeństwa Młodzianków z Betlejem, którzy nie mogli jeszcze wyznać Twojego Syna ustami; † udziel hojnie zbawienia wiernym * przyjmującym Najświętszy Sakrament w ich święto. Przez Chrystusa, Pana naszego.
 
-## 29 grudnia
+## 29 grudnia ŚW. TOMASZA BECKETA, BISKUPA I MĘCZENNIKA
 
-ŚW. TOMASZA BECKETA, BISKUPA I MĘCZENNIKA Wspomnienie dowolne Św. Tomasz Becket urodził się w Londynie w roku 1118. Kształcił się w Londynie i w Paryżu. W roku 1155 został kanclerzem króla angielskiego Henryka II, a w roku 1162 arcybiskupem Canterbury. Jako arcybiskup musiał bronić praw Kościoła przeciw uroszczeniom króla. Zwolennicy króla zamordowali go dnia 29 grudnia 1170 roku w katedrze. „Jako kapłan Chrystusowy chętnie umieram za Kościół” – to jego ostatnie słowa. Msza wspólna o męczennikach, s. 18” – 19”, albo o biskupach, s. 27” – 31”.
+Wspomnienie dowolne Św. Tomasz Becket urodził się w Londynie w roku 1118. Kształcił się w Londynie i w Paryżu. W roku 1155 został kanclerzem króla angielskiego Henryka II, a w roku 1162 arcybiskupem Canterbury. Jako arcybiskup musiał bronić praw Kościoła przeciw uroszczeniom króla. Zwolennicy króla zamordowali go dnia 29 grudnia 1170 roku w katedrze. „Jako kapłan Chrystusowy chętnie umieram za Kościół” – to jego ostatnie słowa. Msza wspólna o męczennikach, s. 18” – 19”, albo o biskupach, s. 27” – 31”.
 
 ### Kolekta
 
 Boże, dzięki Twojej łasce święty Tomasz, biskup, wielkodusznie oddał życie w obronie sprawiedliwości, † spraw za jego wstawiennictwem, abyśmy byli gotowi z miłości do Chrystusa stracić swoje życie na tym świecie, * i mogli je odzyskać w niebie. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. 262’ Msze własne o świętych
 
-## 31 grudnia
+## 31 grudnia ŚW. SYLWESTRA I, PAPIEŻA
 
-ŚW. SYLWESTRA I, PAPIEŻA Wspomnienie dowolne Sylwester, rzymianin z pochodzenia, wstąpił na stolicę Piotrową w 314 roku. Edykt mediolański cesarza Konstantyna Wielkiego zakończył epokę prześladowania chrześcijan w cesarstwie rzymskim i do papieża należało organizowanie kultu Bożego. Za pontyfikatu św. Sylwestra odbył się pierwszy sobór powszechny w Nicei, który potępił herezję Ariusza. Papież brał udział w soborze przez swych legatów i zatwierdził jego uchwały. W Rzymie wybudowano za jego rządów wielkie bazyliki rzymskie: św. Jana na Lateranie, św. Piotra na Watykanie i św. Pawła za Murami, które papież konsekrował. Św. Sylwester umarł 31 grudnia 335 roku. Msza wspólna o papieżach, s. 27” – 28”.
+Wspomnienie dowolne Sylwester, rzymianin z pochodzenia, wstąpił na stolicę Piotrową w 314 roku. Edykt mediolański cesarza Konstantyna Wielkiego zakończył epokę prześladowania chrześcijan w cesarstwie rzymskim i do papieża należało organizowanie kultu Bożego. Za pontyfikatu św. Sylwestra odbył się pierwszy sobór powszechny w Nicei, który potępił herezję Ariusza. Papież brał udział w soborze przez swych legatów i zatwierdził jego uchwały. W Rzymie wybudowano za jego rządów wielkie bazyliki rzymskie: św. Jana na Lateranie, św. Piotra na Watykanie i św. Pawła za Murami, które papież konsekrował. Św. Sylwester umarł 31 grudnia 335 roku. Msza wspólna o papieżach, s. 27” – 28”.
 
 ### Kolekta
 

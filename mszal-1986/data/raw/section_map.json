@@ -1,8 +1,8 @@
 [
   {
-    "id": "00-wstep",
+    "id": "00-wstep/01-wstep",
     "title": "Dokumenty wstępne",
-    "path": "content/00-wstep.md",
+    "path": "content/00-wstep/01-wstep.md",
     "section": "front-matter",
     "languages": [
       "pl"
@@ -110,9 +110,9 @@
     "pdf_end": 67
   },
   {
-    "id": "02-normy-roku-liturgicznego",
+    "id": "02-normy-roku-liturgicznego/01-normy-roku-liturgicznego",
     "title": "Ogólne normy roku liturgicznego",
-    "path": "content/02-normy-roku-liturgicznego.md",
+    "path": "content/02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md",
     "section": "liturgical-norms",
     "languages": [
       "pl"
@@ -121,9 +121,9 @@
     "pdf_end": 74
   },
   {
-    "id": "03-kalendarz-diecezji-polskich",
+    "id": "03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich",
     "title": "Kalendarz diecezji polskich",
-    "path": "content/03-kalendarz-diecezji-polskich.md",
+    "path": "content/03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md",
     "section": "calendar",
     "languages": [
       "pl"
@@ -176,20 +176,31 @@
     "pdf_end": 197
   },
   {
-    "id": "04-msze-czasu/05-wielki-tydzien-i-triduum",
-    "title": "Wielki Tydzień i Triduum Paschalne",
-    "path": "content/04-msze-czasu/05-wielki-tydzien-i-triduum.md",
+    "id": "04-msze-czasu/05-wielki-tydzien",
+    "title": "Wielki Tydzień",
+    "path": "content/04-msze-czasu/05-wielki-tydzien.md",
     "section": "proprium-de-tempore",
     "languages": [
       "pl"
     ],
     "pdf_start": 198,
+    "pdf_end": 217
+  },
+  {
+    "id": "04-msze-czasu/06-triduum-paschalne",
+    "title": "Święte Triduum Paschalne",
+    "path": "content/04-msze-czasu/06-triduum-paschalne.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 218,
     "pdf_end": 241
   },
   {
-    "id": "04-msze-czasu/06-okres-wielkanocny",
+    "id": "04-msze-czasu/07-okres-wielkanocny",
     "title": "Msze okresu Wielkanocnego",
-    "path": "content/04-msze-czasu/06-okres-wielkanocny.md",
+    "path": "content/04-msze-czasu/07-okres-wielkanocny.md",
     "section": "proprium-de-tempore",
     "languages": [
       "pl"
@@ -198,9 +209,9 @@
     "pdf_end": 332
   },
   {
-    "id": "04-msze-czasu/07-okres-zwykly-po-zeslane",
+    "id": "04-msze-czasu/08-okres-zwykly-po-zeslane",
     "title": "Msze okresu zwykłego po Zesłaniu Ducha Świętego",
-    "path": "content/04-msze-czasu/07-okres-zwykly-po-zeslane.md",
+    "path": "content/04-msze-czasu/08-okres-zwykly-po-zeslane.md",
     "section": "proprium-de-tempore",
     "languages": [
       "pl"
@@ -209,9 +220,9 @@
     "pdf_end": 367
   },
   {
-    "id": "04-msze-czasu/08-uroczystosci-ruchome",
+    "id": "04-msze-czasu/09-uroczystosci-ruchome",
     "title": "Uroczystości ruchome w okresie zwykłym",
-    "path": "content/04-msze-czasu/08-uroczystosci-ruchome.md",
+    "path": "content/04-msze-czasu/09-uroczystosci-ruchome.md",
     "section": "proprium-de-tempore",
     "languages": [
       "pl"
@@ -431,20 +442,174 @@
     "pdf_end": 1034
   },
   {
-    "id": "07-msze-wspolne",
-    "title": "Msze wspólne (Commune sanctorum)",
-    "path": "content/07-msze-wspolne.md",
+    "id": "07-msze-wspolne/01-poswiecenie-kosciola",
+    "title": "Msze wspólne — poświęcenie kościoła",
+    "path": "content/07-msze-wspolne/01-poswiecenie-kosciola.md",
     "section": "commune",
     "languages": [
       "pl"
     ],
     "pdf_start": 1035,
+    "pdf_end": 1036
+  },
+  {
+    "id": "07-msze-wspolne/02-maryja-panna",
+    "title": "Msze wspólne — Najświętsza Maryja Panna",
+    "path": "content/07-msze-wspolne/02-maryja-panna.md",
+    "section": "commune",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1037,
+    "pdf_end": 1046
+  },
+  {
+    "id": "07-msze-wspolne/03-meczennicy",
+    "title": "Msze wspólne — męczennicy",
+    "path": "content/07-msze-wspolne/03-meczennicy.md",
+    "section": "commune",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1047,
+    "pdf_end": 1061
+  },
+  {
+    "id": "07-msze-wspolne/04-pasterze",
+    "title": "Msze wspólne — pasterze",
+    "path": "content/07-msze-wspolne/04-pasterze.md",
+    "section": "commune",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1062,
+    "pdf_end": 1075
+  },
+  {
+    "id": "07-msze-wspolne/05-doktorzy",
+    "title": "Msze wspólne — doktorzy Kościoła",
+    "path": "content/07-msze-wspolne/05-doktorzy.md",
+    "section": "commune",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1076,
+    "pdf_end": 1078
+  },
+  {
+    "id": "07-msze-wspolne/06-dziewice",
+    "title": "Msze wspólne — dziewice",
+    "path": "content/07-msze-wspolne/06-dziewice.md",
+    "section": "commune",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1079,
+    "pdf_end": 1082
+  },
+  {
+    "id": "07-msze-wspolne/07-swieci-i-antyfony",
+    "title": "Msze wspólne — święci i antyfony",
+    "path": "content/07-msze-wspolne/07-swieci-i-antyfony.md",
+    "section": "commune",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1083,
+    "pdf_end": 1096
+  },
+  {
+    "id": "08-msze-obrzedowe/01-sakramenty-wtajemniczenia",
+    "title": "Msze obrzędowe — sakramenty wtajemniczenia",
+    "path": "content/08-msze-obrzedowe/01-sakramenty-wtajemniczenia.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1097,
+    "pdf_end": 1108
+  },
+  {
+    "id": "08-msze-obrzedowe/02-swiecenia",
+    "title": "Msze obrzędowe — święcenia",
+    "path": "content/08-msze-obrzedowe/02-swiecenia.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1109,
+    "pdf_end": 1112
+  },
+  {
+    "id": "08-msze-obrzedowe/03-wiatyk",
+    "title": "Msze obrzędowe — Wiatyk",
+    "path": "content/08-msze-obrzedowe/03-wiatyk.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1113,
+    "pdf_end": 1114
+  },
+  {
+    "id": "08-msze-obrzedowe/04-malzonkowie",
+    "title": "Msze obrzędowe — małżonkowie",
+    "path": "content/08-msze-obrzedowe/04-malzonkowie.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1115,
+    "pdf_end": 1124
+  },
+  {
+    "id": "08-msze-obrzedowe/05-blogoslawienstwo-opata",
+    "title": "Msze obrzędowe — błogosławieństwo opata lub ksieni",
+    "path": "content/08-msze-obrzedowe/05-blogoslawienstwo-opata.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1125,
+    "pdf_end": 1126
+  },
+  {
+    "id": "08-msze-obrzedowe/06-konsekracja-dziewic",
+    "title": "Msze obrzędowe — konsekracja dziewic",
+    "path": "content/08-msze-obrzedowe/06-konsekracja-dziewic.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1127,
+    "pdf_end": 1128
+  },
+  {
+    "id": "08-msze-obrzedowe/07-sluby-zakonne",
+    "title": "Msze obrzędowe — śluby zakonne",
+    "path": "content/08-msze-obrzedowe/07-sluby-zakonne.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1129,
+    "pdf_end": 1142
+  },
+  {
+    "id": "08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza",
+    "title": "Msze obrzędowe — poświęcenie kościoła i ołtarza",
+    "path": "content/08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza.md",
+    "section": "ritual",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1143,
     "pdf_end": 1145
   },
   {
-    "id": "08-msze-okolicznosciowe/01-zycie-kosciola",
+    "id": "09-msze-okolicznosciowe/01-zycie-kosciola",
     "title": "Msze okolicznościowe — życie Kościoła",
-    "path": "content/08-msze-okolicznosciowe/01-zycie-kosciola.md",
+    "path": "content/09-msze-okolicznosciowe/01-zycie-kosciola.md",
     "section": "occasional",
     "languages": [
       "pl"
@@ -453,9 +618,9 @@
     "pdf_end": 1178
   },
   {
-    "id": "08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej",
+    "id": "09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej",
     "title": "Msze okolicznościowe — życie wspólnoty świeckiej",
-    "path": "content/08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md",
+    "path": "content/09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md",
     "section": "occasional",
     "languages": [
       "pl"
@@ -464,9 +629,9 @@
     "pdf_end": 1186
   },
   {
-    "id": "08-msze-okolicznosciowe/03-zycie-publiczne",
+    "id": "09-msze-okolicznosciowe/03-zycie-publiczne",
     "title": "Msze okolicznościowe — życie publiczne",
-    "path": "content/08-msze-okolicznosciowe/03-zycie-publiczne.md",
+    "path": "content/09-msze-okolicznosciowe/03-zycie-publiczne.md",
     "section": "occasional",
     "languages": [
       "pl"
@@ -475,9 +640,9 @@
     "pdf_end": 1205
   },
   {
-    "id": "08-msze-okolicznosciowe/04-potrzeby-szczegolne",
+    "id": "09-msze-okolicznosciowe/04-potrzeby-szczegolne",
     "title": "Msze okolicznościowe — szczególne potrzeby",
-    "path": "content/08-msze-okolicznosciowe/04-potrzeby-szczegolne.md",
+    "path": "content/09-msze-okolicznosciowe/04-potrzeby-szczegolne.md",
     "section": "occasional",
     "languages": [
       "pl"
@@ -486,9 +651,9 @@
     "pdf_end": 1214
   },
   {
-    "id": "09-msze-wotywne",
+    "id": "10-msze-wotywne/00-index",
     "title": "Msze wotywne",
-    "path": "content/09-msze-wotywne.md",
+    "path": "content/10-msze-wotywne/00-index.md",
     "section": "votive",
     "languages": [
       "pl"
@@ -497,9 +662,9 @@
     "pdf_end": 1236
   },
   {
-    "id": "10-msze-za-zmarlych",
+    "id": "11-msze-za-zmarlych/00-index",
     "title": "Msze za zmarłych",
-    "path": "content/10-msze-za-zmarlych.md",
+    "path": "content/11-msze-za-zmarlych/00-index.md",
     "section": "deceased",
     "languages": [
       "pl"
@@ -508,9 +673,141 @@
     "pdf_end": 1284
   },
   {
-    "id": "11-dodatek",
+    "id": "10-msze-wotywne/01-chrystus-i-tajemnice",
+    "title": "Msze wotywne — Chrystus i tajemnice wiary",
+    "path": "content/10-msze-wotywne/01-chrystus-i-tajemnice.md",
+    "section": "votive",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1215,
+    "pdf_end": 1224
+  },
+  {
+    "id": "10-msze-wotywne/02-maryja-panna",
+    "title": "Msze wotywne — Najświętsza Maryja Panna",
+    "path": "content/10-msze-wotywne/02-maryja-panna.md",
+    "section": "votive",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1225,
+    "pdf_end": 1228
+  },
+  {
+    "id": "10-msze-wotywne/03-anioly-i-jozef",
+    "title": "Msze wotywne — Aniołowie i św. Józef",
+    "path": "content/10-msze-wotywne/03-anioly-i-jozef.md",
+    "section": "votive",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1229,
+    "pdf_end": 1231
+  },
+  {
+    "id": "10-msze-wotywne/04-apostolowie",
+    "title": "Msze wotywne — Apostołowie",
+    "path": "content/10-msze-wotywne/04-apostolowie.md",
+    "section": "votive",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1232,
+    "pdf_end": 1234
+  },
+  {
+    "id": "10-msze-wotywne/05-swieci-i-milosierdzie",
+    "title": "Msze wotywne — Święci i Miłosierdzie Boże",
+    "path": "content/10-msze-wotywne/05-swieci-i-milosierdzie.md",
+    "section": "votive",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1235,
+    "pdf_end": 1236
+  },
+  {
+    "id": "11-msze-za-zmarlych/01-msze-pogrzebowe",
+    "title": "Msze pogrzebowe",
+    "path": "content/11-msze-za-zmarlych/01-msze-pogrzebowe.md",
+    "section": "deceased",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1237,
+    "pdf_end": 1248
+  },
+  {
+    "id": "11-msze-za-zmarlych/02-rocznica-smierci",
+    "title": "Msze w rocznicę śmierci lub pogrzebu",
+    "path": "content/11-msze-za-zmarlych/02-rocznica-smierci.md",
+    "section": "deceased",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1249,
+    "pdf_end": 1256
+  },
+  {
+    "id": "11-msze-za-zmarlych/03-wspomnienia-zmarlych",
+    "title": "Msze w różne wspomnienia zmarłych",
+    "path": "content/11-msze-za-zmarlych/03-wspomnienia-zmarlych.md",
+    "section": "deceased",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1257,
+    "pdf_end": 1264
+  },
+  {
+    "id": "11-msze-za-zmarlych/04-modlitwy-za-zmarlych",
+    "title": "Modlitwy mszalne za zmarłych",
+    "path": "content/11-msze-za-zmarlych/04-modlitwy-za-zmarlych.md",
+    "section": "deceased",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1265,
+    "pdf_end": 1276
+  },
+  {
+    "id": "11-msze-za-zmarlych/05-pogrzeby-dzieci",
+    "title": "Msze w czasie pogrzebów dzieci",
+    "path": "content/11-msze-za-zmarlych/05-pogrzeby-dzieci.md",
+    "section": "deceased",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1277,
+    "pdf_end": 1280
+  },
+  {
+    "id": "12-msze-dla-kosciolow/00-index",
+    "title": "Msze dla niektórych kościołów",
+    "path": "content/12-msze-dla-kosciolow/00-index.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1281,
+    "pdf_end": 1284
+  },
+  {
+    "id": "12-msze-dla-kosciolow/01-dla-niektorych-kosciolow",
+    "title": "Msze dla niektórych kościołów",
+    "path": "content/12-msze-dla-kosciolow/01-dla-niektorych-kosciolow.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1281,
+    "pdf_end": 1284
+  },
+  {
+    "id": "13-dodatek/00-index",
     "title": "Dodatek",
-    "path": "content/11-dodatek.md",
+    "path": "content/13-dodatek/00-index.md",
     "section": "appendix",
     "languages": [
       "pl"
@@ -519,20 +816,75 @@
     "pdf_end": 1320
   },
   {
-    "id": "99-spis-tresci",
-    "title": "Spis treści",
-    "path": "content/99-spis-tresci.md",
-    "section": "index",
+    "id": "13-dodatek/01-poswiecenie-wody",
+    "title": "Obrzęd poświęcenia wody i pokropienia wiernych",
+    "path": "content/13-dodatek/01-poswiecenie-wody.md",
+    "section": "appendix",
     "languages": [
       "pl"
     ],
-    "pdf_start": 1321,
-    "pdf_end": 1334
+    "pdf_start": 1285,
+    "pdf_end": 1291
   },
   {
-    "id": "12-lacina/01-ordo-cum-populo",
+    "id": "13-dodatek/02-upowaznienie-komunii",
+    "title": "Upoważnienie do jednorazowego rozdawania Komunii świętej",
+    "path": "content/13-dodatek/02-upowaznienie-komunii.md",
+    "section": "appendix",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1290,
+    "pdf_end": 1291
+  },
+  {
+    "id": "13-dodatek/03-melodie-mszalne",
+    "title": "Melodie mszalne",
+    "path": "content/13-dodatek/03-melodie-mszalne.md",
+    "section": "appendix",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1292,
+    "pdf_end": 1308
+  },
+  {
+    "id": "13-dodatek/04-melodie-do-wyboru",
+    "title": "Melodie do wyboru",
+    "path": "content/13-dodatek/04-melodie-do-wyboru.md",
+    "section": "appendix",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1309,
+    "pdf_end": 1310
+  },
+  {
+    "id": "13-dodatek/05-skorowidz",
+    "title": "Alfabetyczny skorowidz dni liturgicznych",
+    "path": "content/13-dodatek/05-skorowidz.md",
+    "section": "appendix",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1311,
+    "pdf_end": 1317
+  },
+  {
+    "id": "13-dodatek/06-wykaz-prefacji",
+    "title": "Wykaz prefacji",
+    "path": "content/13-dodatek/06-wykaz-prefacji.md",
+    "section": "appendix",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1318,
+    "pdf_end": 1320
+  },
+  {
+    "id": "14-lacina/01-ordo-cum-populo",
     "title": "Ordo Missae cum populo (łacina)",
-    "path": "content/12-lacina/01-ordo-cum-populo.md",
+    "path": "content/14-lacina/01-ordo-cum-populo.md",
     "section": "latin",
     "languages": [
       "la"
@@ -541,14 +893,25 @@
     "pdf_end": 1346
   },
   {
-    "id": "12-lacina/02-ordo-sine-populo",
+    "id": "14-lacina/02-ordo-sine-populo",
     "title": "Ordo Missae sine populo (łacina)",
-    "path": "content/12-lacina/02-ordo-sine-populo.md",
+    "path": "content/14-lacina/02-ordo-sine-populo.md",
     "section": "latin",
     "languages": [
       "la"
     ],
     "pdf_start": 1347,
     "pdf_end": 1397
+  },
+  {
+    "id": "99-spis-tresci/01-spis-tresci",
+    "title": "Spis treści",
+    "path": "content/99-spis-tresci/01-spis-tresci.md",
+    "section": "index",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1321,
+    "pdf_end": 1334
   }
 ]

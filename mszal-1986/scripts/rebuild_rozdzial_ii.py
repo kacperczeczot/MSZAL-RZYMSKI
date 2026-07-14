@@ -24,8 +24,6 @@ section: owmr
 
 # OWMR — Rozdział II
 
-## ROZDZIAŁ II
-
 ## STRUKTURA, ELEMENTY I CZĘŚCI MSZY ŚWIĘTEJ
 
 ### I. OGÓLNA STRUKTURA MSZY

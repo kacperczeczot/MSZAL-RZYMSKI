@@ -11,14 +11,13 @@ languages:
 - pl
 section: ordo-missae
 ---
-
 # Ordo Missae — obrzędy wstępne i Liturgia słowa
 
 ## OBRZĘDY MSZY ŚWIĘTEJ
 
-## OBRZĘDY WSTĘPNE
+### OBRZĘDY WSTĘPNE
 
-## WEJŚCIE
+#### WEJŚCIE
 
 > Gdy lud się zgromadzi, kapłan z usługującymi, ubrani w szaty liturgiczne, udają się do ołtarza w następującym porządku:
 
@@ -51,13 +50,11 @@ Albo:
 
 Łaska i pokój od Tego, który jest i który był, i który przychodzi, niech będą z wami.
 
-**K.** Ła-ska i po-kój od Te-go, któ-ry jest i któ-ry był, i któ-ry
-**K.** przy-cho-dzi, niech bę-dą z wa-mi.
+**K.** Ła-ska i po-kój od Te-go, któ-ry jest i któ-ry był, i któ-ry **K.** przy-cho-dzi, niech bę-dą z wa-mi.
 **W.** I z du-chem two-im.
 > Albo: Łaska naszego Pana Jezusa Chrystusa niech będzie z wami. Lud odpowiada: I z duchem twoim.
 
-**K.** Ła-ska na-sze-go Pa-na Je-zu-sa Chry-stu-sa niech bę-dzie
-**K.** z wa-mi.
+**K.** Ła-ska na-sze-go Pa-na Je-zu-sa Chry-stu-sa niech bę-dzie **K.** z wa-mi.
 **W.** I z du-chem two-im.
 > Albo: K. Pan z wami. Zamiast tej formuły biskup mówi: Pokój z wami. Lud odpowiada: I z duchem twoim.
 
@@ -74,23 +71,21 @@ Po krótkim milczeniu wszyscy razem odmawiają wyznanie grzechów: Spowiadam si�
 Dalej mówią: Przeto błagam Najświętszą Maryję, zawsze Dziewicę, * wszystkich Aniołów i Świętych, * i was, bracia i siostry, * o modlitwę za mnie * do Pana Boga naszego.
 Kapłan prosi o odpuszczenie grzechów: Niech się zmiłuje nad nami Bóg wszechmogący * i odpuściwszy nam grzechy * doprowadzi nas do życia wiecznego.
 
-### Łacina
+#### Łacina
+
 Lud odpowiada: Amen.
 
 **K.** Niech się zmi-łu-je nad na-mi Bóg wszech-mo-gą-cy i od-pu-ści-wszy nam grze-chy do-pro-wa-dzi nas do ży-cia
 
 **K.** wiecz-ne-go.
-**W.** A-men. FORMA DRUGA
-Kapłan wzywa wiernych do pokuty: Przeprośmy Boga za nasze grzechy, abyśmy mogli godnie przyjąć słowo Boże i złożyć Najświętszą Ofiarę.
+**W.** A-men. FORMA DRUGA Kapłan wzywa wiernych do pokuty: Przeprośmy Boga za nasze grzechy, abyśmy mogli godnie przyjąć słowo Boże i złożyć Najświętszą Ofiarę.
 Kapłan może się posłużyć innymi słowami.
 Następuje krótkie milczenie. Potem kapłan mówi: Zmiłuj się nad nami, Panie.
 Lud odpowiada: Bo zgrzeszyliśmy przeciw Tobie.
 
 **K.** Okaż nam, Panie, miłosierdzie swoje.
 **W.** I daj nam swoje zbawienie.
-> Kapłan prosi o odpuszczenie grzechów: Niech się zmiłuje nad nami Bóg wszechmogący
-* i odpuściwszy nam grzechy
-* doprowadzi nas do życia wiecznego. Lud odpowiada: Amen.
+> Kapłan prosi o odpuszczenie grzechów: Niech się zmiłuje nad nami Bóg wszechmogący * i odpuściwszy nam grzechy * doprowadzi nas do życia wiecznego. Lud odpowiada: Amen.
 
 FORMA TRZECIA
 
@@ -105,9 +100,7 @@ Lud odpowiada: Zmiłuj się nad nami.
 **W.** Zmiłuj się nad nami.
 **K.** Panie, który siedzisz po prawicy Ojca, aby się wstawiać za Twoim ludem, zmiłuj się nad nami.
 **W.** Zmiłuj się nad nami.
-> Kapłan prosi o odpuszczenie grzechów: Niech się zmiłuje nad nami Bóg wszechmogący
-* i odpuściwszy nam grzechy
-* doprowadzi nas do życia wiecznego. Lud odpowiada: Amen.
+> Kapłan prosi o odpuszczenie grzechów: Niech się zmiłuje nad nami Bóg wszechmogący * i odpuściwszy nam grzechy * doprowadzi nas do życia wiecznego. Lud odpowiada: Amen.
 
 Wezwania do wyboru: K. Panie, Synu Boży, który rodząc się z Maryi Dziewicy stałeś się naszym bratem, zmiłuj się nad nami.
 
@@ -179,10 +172,10 @@ Wezwania do wyboru: K. Panie, Synu Boży, który rodząc się z Maryi Dziewicy s
 **K.** Chryste, który przyjdziesz sądzić żywych i umarłych, zmiłuj się nad nami.
 **W.** Zmiłuj się nad nami.
 **K.** Panie, który przygotowałeś nam mieszkanie w niebie, zmiłuj się nad nami.
-**W.** Zmiłuj się nad nami. FORMA CZWARTA
-W niedziele zamiast aktu pokuty może się odbyć poświęcenie wody i pokropienie wiernych, jak podano w Dodatku, s. (2).
+**W.** Zmiłuj się nad nami. FORMA CZWARTA W niedziele zamiast aktu pokuty może się odbyć poświęcenie wody i pokropienie wiernych, jak podano w Dodatku, s. (2).
 
-### Łacina
+#### Łacina
+
 WEZWANIA DO CHRYSTUSA PANA
 
 Następują wezwania do Chrystusa, jeśli nie użyto trzeciej lub czwartej formy aktu pokuty: K. Panie, zmiłuj się nad nami.
@@ -204,11 +197,11 @@ Następują wezwania do Chrystusa, jeśli nie użyto trzeciej lub czwartej formy
 
 Chwała na wysokości Bogu, * a na ziemi pokój ludziom dobrej woli. * Chwalimy Cię. * Błogosławimy Cię. * Wielbimy Cię. * Wysławiamy Cię. * Dzięki Ci składamy, * bo wielka jest chwała Twoja. * Panie Boże, Królu nieba, * Boże Ojcze wszechmogący. * Panie, Synu Jednorodzony, * Jezu Chryste. * Panie Boże, Baranku Boży, Synu Ojca. * Który gładzisz grzechy świata, * zmiłuj się nad nami. * Który gładzisz grzechy świata, * przyjm błaganie nasze. * Który siedzisz po prawicy Ojca, * zmiłuj się nad nami. * Albowiem tylko Tyś jest święty * Tylko Tyś jest Panem. * Tylko Tyś Najwyższy, Jezu Chryste. * Z Duchem Świętym w chwale Boga Ojca. * Amen.
 
-## Kolekta
+#### Kolekta
 
 > Po skończeniu hymnu kapłan ze złożonymi rękami mówi: Módlmy się. Wszyscy razem z kapłanem modlą się przez pewien czas w milczeniu. Potem kapłan z rozłożonymi rękami odmawia modlitwę. Po jej ukończeniu lud odpowiada: Amen.
 
-## LITURGIA SŁOWA
+### LITURGIA SŁOWA
 
 > Lektor udaje się na ambonkę i odczytuje pierwsze czytanie, którego wszyscy słuchają siedząc. Aby zaznaczyć koniec czytania, lektor dodaje: Oto słowo Boże. Wszyscy odpowiadają: Bogu niech będą dzięki.
 
@@ -232,21 +225,16 @@ Wszyscy odpowiadają: I z duchem twoim.
 Diakon lub kapłan: Początek albo Słowa Ewangelii według świętego N.
 Równocześnie czyni znak krzyża na księdze oraz na czole, ustach i piersi.
 Wszyscy odpowiadają: Chwała Tobie, Panie.
-Jeżeli używa się kadzidła, diakon lub kapłan najpierw okadza księgę, a
-następnie głosi Ewangelię.
+Jeżeli używa się kadzidła, diakon lub kapłan najpierw okadza księgę, a następnie głosi Ewangelię.
 Po Ewangelii diakon lub kapłan mówi: Oto słowo Pańskie.
 Wszyscy odpowiadają: Chwała Tobie, Chryste.
 Po czym czytający całuje księgę mówiąc cicho: Niech słowa Ewangelii zgładzą nasze grzechy.
 Następuje homilia. Należy ją głosić we wszystkie niedziele i święta nakazane; w inne dni jest zalecona.
-Jeżeli jest to przepisane, po homilii
-składa się wyznanie wiary: Wierzę w jednego Boga, * Ojca Wszechmogącego, * Stworzyciela nieba i ziemi, * wszystkich rzeczy widzialnych i niewidzialnych. * I w jednego Pana Jezusa Chrystusa, * Syna Bożego Jednorodzonego, * który z Ojca jest zrodzony * przed wszystkimi wiekami. * Bóg z Boga, Światłość ze Światłości, * Bóg prawdziwy z Boga prawdziwego. * Zrodzony a nie stworzony, * współistotny Ojcu, * a przez Niego wszystko się stało. * On to dla nas ludzi i dla naszego zbawienia zstąpił z nieba.
+Jeżeli jest to przepisane, po homilii składa się wyznanie wiary: Wierzę w jednego Boga, * Ojca Wszechmogącego, * Stworzyciela nieba i ziemi, * wszystkich rzeczy widzialnych i niewidzialnych. * I w jednego Pana Jezusa Chrystusa, * Syna Bożego Jednorodzonego, * który z Ojca jest zrodzony * przed wszystkimi wiekami. * Bóg z Boga, Światłość ze Światłości, * Bóg prawdziwy z Boga prawdziwego. * Zrodzony a nie stworzony, * współistotny Ojcu, * a przez Niego wszystko się stało. * On to dla nas ludzi i dla naszego zbawienia zstąpił z nieba.
 W czasie następujących słów, aż do stał się człowiekiem, wszyscy się pochylają.
-I za sprawą Ducha Świętego * przyjął ciało z Maryi Dziewicy i stał się człowiekiem. * Ukrzyżowany również za nas, * pod Poncjuszem Piłatem został umęczony i pogrzebany. * I zmartwychwstał dnia trzeciego, * jak oznajmia Pismo. *
-I wstąpił do nieba; siedzi po prawicy Ojca. * I powtórnie przyjdzie w chwale * sądzić żywych i umarłych, * a Królestwu Jego nie będzie końca. * Wierzę w Ducha Świętego,
-Pana i Ożywiciela, * który od Ojca i Syna pochodzi. * Który z Ojcem i Synem wspólnie odbiera uwielbienie i chwałę; * który mówił przez Proroków. * Wierzę w jeden, święty, powszechny i apostolski Kościół. * Wyznaję jeden chrzest na odpuszczenie grzechów. * I oczekuję wskrzeszenia umarłych. * I życia wiecznego w przyszłym świecie. Amen.
+I za sprawą Ducha Świętego * przyjął ciało z Maryi Dziewicy i stał się człowiekiem. * Ukrzyżowany również za nas, * pod Poncjuszem Piłatem został umęczony i pogrzebany. * I zmartwychwstał dnia trzeciego, * jak oznajmia Pismo. * I wstąpił do nieba; siedzi po prawicy Ojca. * I powtórnie przyjdzie w chwale * sądzić żywych i umarłych, * a Królestwu Jego nie będzie końca. * Wierzę w Ducha Świętego, Pana i Ożywiciela, * który od Ojca i Syna pochodzi. * Który z Ojcem i Synem wspólnie odbiera uwielbienie i chwałę; * który mówił przez Proroków. * Wierzę w jeden, święty, powszechny i apostolski Kościół. * Wyznaję jeden chrzest na odpuszczenie grzechów. * I oczekuję wskrzeszenia umarłych. * I życia wiecznego w przyszłym świecie. Amen.
 Następuje modlitwa powszechna, którą kapłan kieruje z miejsca przewodniczenia lub z ambony.
-W modlitwie powszechnej, czyli modlitwie wiernych, lud spełniając swoje wspólne kapłaństwo modli się za wszystkich ludzi. Wypada tę modlitwę odmawiać w każdej Mszy z udziałem ludu, by w ten sposób zanoszono prośby za
-Kościół święty, za tych, którzy nami rządzą, za tych, którzy znajdują się w trudnych sytuacjach życiowych, za wszystkich ludzi i o zbawienie całego świata.
+W modlitwie powszechnej, czyli modlitwie wiernych, lud spełniając swoje wspólne kapłaństwo modli się za wszystkich ludzi. Wypada tę modlitwę odmawiać w każdej Mszy z udziałem ludu, by w ten sposób zanoszono prośby za Kościół święty, za tych, którzy nami rządzą, za tych, którzy znajdują się w trudnych sytuacjach życiowych, za wszystkich ludzi i o zbawienie całego świata.
 Zwykle należy zachować następującą kolejność intencji:
 
 a) w potrzebach Kościoła,
@@ -256,17 +244,14 @@ b) w potrzebach społeczności świeckiej,
 c) za tych, którzy się znajdują w trudnościach życiowych,
 
 d) za wspólnotę miejscową.
-Jednakże podczas niektórych obchodów o charakterze specjalnym, jak np.
-z okazji bierzmowania, zawarcia małżeństwa, pogrzebu, porządek intencji może w większym stopniu uwzględniać tę szczególną okazję.
+Jednakże podczas niektórych obchodów o charakterze specjalnym, jak np. z okazji bierzmowania, zawarcia małżeństwa, pogrzebu, porządek intencji może w większym stopniu uwzględniać tę szczególną okazję.
 Kapłan wzywa wiernych do modlitwy i odmawia formułę końcową. Intencje modlitwy powszechnej podaje diakon, kantor, lektor lub ktoś inny uprzednio wyznaczony. Wierni wyrażają swoje prośby albo w formie wspólnej inwokacji po intencjach, albo modląc się w milczeniu.
 Po liturgii słowa rozpoczyna się śpiew na przygotowanie darów. W tym czasie ministranci umieszczają na ołtarzu korporał (palkę), puryfikaterz, kielich i mszał.
 Wypada, aby wierni zaznaczyli swój udział w ofierze, przynosząc albo chleb i wino potrzebne do sprawowania Eucharystii, albo inne dary na potrzeby kościoła i ubogich. Ofiary wiernych może przyjmować kapłan przy pomocy ministrantów.
 Składa się je w odpowiednim miejscu. Natomiast chleb i wino przeznaczone do sprawowania Eucharystii zanosi się na ołtarz.
-Przyjmuje się także pieniądze lub inne dary na rzecz ubogich lub na potrzeby kościoła, przyniesione przez wiernych lub zebrane w kościele, dlatego dary te
-składa się w odpowiednim miejscu w prezbiterium, lecz poza ołtarzem.
+Przyjmuje się także pieniądze lub inne dary na rzecz ubogich lub na potrzeby kościoła, przyniesione przez wiernych lub zebrane w kościele, dlatego dary te składa się w odpowiednim miejscu w prezbiterium, lecz poza ołtarzem.
 Kapłan stojąc przy ołtarzu bierze patenę z chlebem, unosi ją nieco nad ołtarzem i mówi cicho: Błogosławiony jesteś, Panie Boże wszechświata, * bo dzięki Twojej hojności otrzymaliśmy chleb, * który jest owocem ziemi i pracy rąk ludzkich; * Tobie go przynosimy, * aby stał się dla nas chlebem życia.
-Następnie
-składa patenę z chlebem na korporale.
+Następnie składa patenę z chlebem na korporale.
 Jeżeli nie wykonuje się śpiewu, kapłan może odmówić te słowa głośno; wtedy wszyscy odpowiadają: Błogosławiony jesteś, Boże, teraz i na wieki.
 Diakon lub kapłan wlewa wino i nieco wody do kielicha, mówiąc:
 Przez to misterium wody i wina * daj nam, Boże, udział w bóstwie Chrystusa, * który przyjął nasze człowieczeństwo.
@@ -280,9 +265,7 @@ Obmyj mnie, Panie, z mojej winy * i oczyść mnie z grzechu mojego.
 Następnie stojąc przed środkiem ołtarza kapłan zwrócony do ludu, rozkładając i składając ręce, mówi:
 Módlcie się, * aby moją i waszą Ofiarę * przyjął Bóg, Ojciec wszechmogący.
 Wszyscy odpowiadają:
-**K.** Niech Pan przyjmie Ofiarę z rąk twoich
-* na cześć i chwałę swojego imienia,
-* a także na pożytek nasz i całego Kościoła świętego.
+**K.** Niech Pan przyjmie Ofiarę z rąk twoich * na cześć i chwałę swojego imienia, * a także na pożytek nasz i całego Kościoła świętego.
 W Mszach koncelebrowanych bez udziału ministrantów i ludu, główny celebrans mówi: Módlmy się, aby Bóg Ojciec wszechmogący * przyjął ofiarę Kościoła na swoją chwałę * i za zbawienie całego świata.
 Koncelebransi modlą się przez chwilę w ciszy.
 Następnie kapłan z rozłożonymi rękami odmawia modlitwę nad darami; po jej ukończeniu wszyscy odpowiadają: Amen.

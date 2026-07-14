@@ -11,10 +11,9 @@ languages:
 - pl
 section: owmr
 ---
+# ROZDZIAŁ V URZĄDZENIE I WYSTRÓJ KOŚCIOŁA DO SPRAWOWANIA EUCHARYSTII
 
-# OWMR — Rozdział V
-
-## ROZDZIAŁ V URZĄDZENIE I WYSTRÓJ KOŚCIOŁA DO SPRAWOWANIA EUCHARYSTII I. ZASADY OGÓLNE
+## I. ZASADY OGÓLNE
 
 253. Na sprawowanie Eucharystii lud Boży gromadzi się zwykle w kościele, lub gdy kościoła brak, w innym odpowiednim miejscu, godnym tak wielkiego misterium. Zarówno kościoły jak i te miejsca powinny być odpowiednio przystosowane do sprawowania czynności liturgicznych i osiągnięcia czynnego udziału wszystkich wiernych. Świątynie i przedmioty związane z kultem Bożym winny być prawdziwie godne i piękne stanowiąc jednocześnie znaki i symbole rzeczywistości nadprzyrodzonych[^72]
 
@@ -24,7 +23,7 @@ section: owmr
 
 256. Aby zapewnić właściwe budowanie kościołów, odnawianie ich i urządzanie, ci, do których z obowiązku należy troska o to, powinni zasięgnąć rady diecezjalnej Komisji Liturgicznej i Komisji Sztuki Kościelnej. Ordynariusz miejscowy powinien korzystać z rady i pomocy komisji zarówno wtedy, gdy idzie o ustalenie przepisów w tej dziedzinie, jak również przy zatwierdzaniu projektów nowych budowli, a także w każdej poważniejszej sprawie [^77] .
 
-### II. PRZYGOTOWANIE KOŚCIOŁA DO POTRZEB ZGROMADZENIA EUCHARYSTYCZNEGO
+## II. PRZYGOTOWANIE KOŚCIOŁA DO POTRZEB ZGROMADZENIA EUCHARYSTYCZNEGO
 
 257. Lud Boży zgromadzony na Mszę ma organiczną i hierarchiczną strukturę, której wyrazem są różne funkcje i różne czynności w poszczególnych częściach akcji liturgicznej. Dlatego ogólny plan budowli kościelnej winien być tak pomyślany, by wyrażał niejako obraz zgromadzonego ludu, umożliwiał zachowanie należytego porządku, a także ułatwiał każdemu prawidłowe wykonywanie jego funkcji. Wiernym i zespołowi śpiewaczemu należy zapewnić takie miejsce, które by ułatwiało ich czynny udział w liturgii. Kapłan i usługujący mu powinni zachować miejsce w prezbiterium, tj. w tej części kościoła, która uwydatnia ich funkcję, gdy przewodniczą w modlitwie, głoszą słowo Boże lub posługują przy ołtarzu.
 [^79]: Por. tamże, nr 91: AAS 56 (1964) 898

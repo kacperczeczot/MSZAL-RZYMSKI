@@ -11,7 +11,6 @@ languages:
 - pl
 section: proprium-de-tempore
 ---
-
 # Msze okresu Adwentu
 
 ## 1 NIEDZIELA ADWENTU
@@ -42,9 +41,7 @@ Ps 85(84), 13 Pan obdarzy błogosławieństwem, * a nasza ziemia wyda swój owoc
 
 Boże, nasz Ojcze, niech owocny będzie dla nas udział w tym Sakramencie, † przez który nas, pielgrzymujących na ziemi, podtrzymujesz w drodze do nieba * i uczysz całym sercem miłować to, co wieczne. Przez Chrystusa, Pana naszego. Pierwszy tydzień
 
-## PONIEDZIAŁEK
-
-PIERWSZEGO TYGODNIA ADWENTU
+## PONIEDZIAŁEK PIERWSZEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -68,9 +65,7 @@ Ps 106(105), 4-5; Iz [^38], 3 Przyjdź, Panie, i nawiedź nas w pokoju, * abyśm
 
 Boże, nasz Ojcze, niech owocny będzie dla nas udział w tym Sakramencie, † przez który nas, pielgrzymujących na ziemi, podtrzymujesz w drodze do nieba * i uczysz całym sercem miłować to, co wieczne. Przez Chrystusa, Pana naszego.
 
-## WTOREK
-
-PIERWSZEGO TYGODNIA ADWENTU
+## WTOREK PIERWSZEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -94,9 +89,7 @@ Bóg, sprawiedliwy Sędzia, * uwieńczy zbawieniem tych, którzy z miłością o
 
 Posileni Pokarmem duchowym, pokornie błagamy Cię, Boże, † spraw, abyśmy przez udział w Eucharystii nauczyli się mądrze oceniać dobra doczesne * i miłować wieczne. Przez Chrystusa, Pana naszego. Pierwszy tydzień
 
-## ŚRODA
-
-PIERWSZEGO TYGODNIA ADWENTU
+## ŚRODA PIERWSZEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -120,9 +113,7 @@ Iz [^40], 10; Por. 35, 5 Oto nasz Pan przyjdzie z mocą * i oświeci oczy sług 
 
 Prosimy Cię, najłaskawszy Boże, † abyś mocą tego Sakramentu oczyścił nas ze złych skłonności * i przygotował na zbliżające się święta. Przez Chrystusa, Pana naszego.
 
-## CZWARTEK
-
-PIERWSZEGO TYGODNIA ADWENTU
+## CZWARTEK PIERWSZEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -146,9 +137,7 @@ Tt [^2], 12-13 Żyjmy na tym świecie sprawiedliwie i pobożnie, * oczekując sp
 
 Boże, nasz Ojcze, niech owocny będzie dla nas udział w tym Sakramencie, † przez który nas, pielgrzymujących na ziemi, podtrzymujesz w drodze do nieba * i uczysz całym sercem miłować to, co wieczne. Przez Chrystusa, Pana naszego. Pierwszy tydzień
 
-## PIĄTEK
-
-PIERWSZEGO TYGODNIA ADWENTU
+## PIĄTEK PIERWSZEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -172,9 +161,7 @@ Oczekujemy naszego Zbawiciela, Jezusa Chrystusa, * który przekształci nasze ci
 
 Posileni Pokarmem duchowym, pokornie błagamy Cię, Boże, † spraw, abyśmy przez udział w Eucharystii nauczyli się mądrze oceniać dobra doczesne * i miłować wieczne. Przez Chrystusa, Pana naszego.
 
-## SOBOTA
-
-PIERWSZEGO TYGODNIA ADWENTU
+## SOBOTA PIERWSZEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -220,9 +207,7 @@ Ba [^5], 5; 4, 36 Powstań, Jeruzalem, i stań na miejscu wysokim, * i zobacz ra
 
 Posileni Pokarmem duchowym, pokornie błagamy Cię, Boże, † spraw, abyśmy przez udział w Eucharystii nauczyli się mądrze oceniać dobra doczesne * i miłować wieczne. Przez Chrystusa, Pana naszego.
 
-## PONIEDZIAŁEK
-
-DRUGIEGO TYGODNIA ADWENTU
+## PONIEDZIAŁEK DRUGIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -246,9 +231,7 @@ Przyjdź, Panie, i nawiedź nas w pokoju, * abyśmy się cieszyli wobec Ciebie z
 
 Boże, nasz Ojcze, niech owocny będzie dla nas udział w tym Sakramencie, † przez który nas, pielgrzymujących na ziemi, podtrzymujesz w drodze do nieba * i uczysz całym sercem miłować to, co wieczne. Przez Chrystusa, Pana naszego.
 
-## WTOREK
-
-DRUGIEGO TYGODNIA ADWENTU
+## WTOREK DRUGIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -272,9 +255,7 @@ Bóg, sprawiedliwy Sędzia, * uwieńczy zbawieniem tych, którzy z miłością o
 
 Posileni Pokarmem duchowym, pokornie błagamy Cię, Boże, † spraw, abyśmy przez udział w Eucharystii nauczyli się mądrze oceniać dobra doczesne * i miłować wieczne. Przez Chrystusa, Pana naszego.
 
-## ŚRODA
-
-DRUGIEGO TYGODNIA ADWENTU
+## ŚRODA DRUGIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -298,9 +279,7 @@ Iz [^40], 10; Por. 35, 5 Oto nasz Pan przyjdzie z mocą * i oświeci oczy sług 
 
 Prosimy Cię, najłaskawszy Boże, † abyś mocą tego Sakramentu oczyścił nas ze złych skłonności * i przygotował na zbliżające się święta. Przez Chrystusa, Pana naszego.
 
-## CZWARTEK
-
-DRUGIEGO TYGODNIA ADWENTU
+## CZWARTEK DRUGIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -324,9 +303,7 @@ Tt [^2], 12-13 Żyjmy na tym świecie sprawiedliwie i pobożnie, * oczekując sp
 
 Boże, nasz Ojcze, niech owocny będzie dla nas udział w tym Sakramencie, † przez który nas, pielgrzymujących na ziemi, podtrzymujesz w drodze do nieba * i uczysz całym sercem miłować to, co wieczne. Przez Chrystusa, Pana naszego.
 
-## PIĄTEK
-
-DRUGIEGO TYGODNIA ADWENTU
+## PIĄTEK DRUGIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -350,9 +327,7 @@ Oczekujemy naszego Zbawiciela, Jezusa Chrystusa, * który przekształci nasze ci
 
 Posileni Pokarmem duchowym, pokornie błagamy Cię, Boże, † spraw, abyśmy przez udział w Eucharystii nauczyli się mądrze oceniać dobra doczesne * i miłować wieczne. Przez Chrystusa, Pana naszego.
 
-## SOBOTA
-
-DRUGIEGO TYGODNIA ADWENTU
+## SOBOTA DRUGIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -402,9 +377,7 @@ Powiedźcie małodusznym: * Odwagi! Nie bójcie się! * Oto nasz Bóg przyjdzie,
 
 Prosimy Cię, najłaskawszy Boże, † abyś mocą tego Sakramentu oczyścił nas ze złych skłonności * i przygotował na zbliżające się święta. Przez Chrystusa, Pana naszego. Trzeci tydzień
 
-## PONIEDZIAŁEK
-
-TRZECIEGO TYGODNIA ADWENTU
+## PONIEDZIAŁEK TRZECIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -428,9 +401,7 @@ Przyjdź, Panie, i nawiedź nas w pokoju, * abyśmy się cieszyli wobec Ciebie z
 
 Boże, nasz Ojcze, niech owocny będzie dla nas udział w tym Sakramencie, † przez który nas, pielgrzymujących na ziemi, podtrzymujesz w drodze do nieba * i uczysz całym sercem miłować to, co wieczne. Przez Chrystusa, Pana naszego.
 
-## WTOREK
-
-TRZECIEGO TYGODNIA ADWENTU
+## WTOREK TRZECIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -454,9 +425,7 @@ Bóg, sprawiedliwy Sędzia, * uwieńczy zbawieniem tych, którzy z miłością o
 
 Posileni Pokarmem duchowym, pokornie błagamy Cię, Boże, † spraw, abyśmy przez udział w Eucharystii nauczyli się mądrze oceniać dobra doczesne * i miłować wieczne. Przez Chrystusa, Pana naszego. Trzeci tydzień
 
-## ŚRODA
-
-TRZECIEGO TYGODNIA ADWENTU
+## ŚRODA TRZECIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -480,9 +449,7 @@ Iz [^40], 10; Por. 35, 5 Oto nasz Pan przyjdzie z mocą * i oświeci oczy sług 
 
 Prosimy Cię, najłaskawszy Boże, † abyś mocą tego Sakramentu oczyścił nas ze złych skłonności * i przygotował na zbliżające się święta. Przez Chrystusa, Pana naszego.
 
-## CZWARTEK
-
-TRZECIEGO TYGODNIA ADWENTU
+## CZWARTEK TRZECIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 
@@ -506,9 +473,7 @@ Tt [^2], 12-13 Żyjmy na tym świecie sprawiedliwie i pobożnie, * oczekując sp
 
 Boże, nasz Ojcze, niech owocny będzie dla nas udział w tym Sakramencie, † przez który nas, pielgrzymujących na ziemi, podtrzymujesz w drodze do nieba * i uczysz całym sercem miłować to, co wieczne. Przez Chrystusa, Pana naszego. Trzeci tydzień
 
-## PIĄTEK
-
-TRZECIEGO TYGODNIA ADWENTU
+## PIĄTEK TRZECIEGO TYGODNIA ADWENTU
 
 ### Antyfona na wejście
 

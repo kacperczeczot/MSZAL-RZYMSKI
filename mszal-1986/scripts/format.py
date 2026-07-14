@@ -28,11 +28,13 @@ from common import (  # noqa: E402
     is_footnote_bleed_fragment,
     is_footnote_line,
     join_numbered_paragraphs,
+    split_merged_owmr_paragraphs,
     fix_line_spacing,
     polish_ordo_dialog_lines,
     convert_body_footnote_refs,
     ensure_footnote_periods,
     format_footnote_definition,
+    normalize_markdown_spacing,
 )
 
 SEGMENTS_JSON = ROOT / "data" / "raw" / "segments.json"
@@ -90,7 +92,7 @@ ORDO_RUBRIC_SPLIT = re.compile(
     re.I,
 )
 MSZA_BEZ_LUDU_ID = "05-ordo-missae/06-msza-bez-ludu"
-DECEASED_SECTION = "10-msze-za-zmarlych"
+DECEASED_SECTION = "11-msze-za-zmarlych"
 CHURCHES_HEADING_RE = re.compile(r"MSZE DLA NIEKT\u00d3RYCH KO\u015aCI.{2,4}W", re.I)
 INLINE_FN_TAIL = re.compile(
     r"(\d+)\s+(\d+)\.\s+(Por\.|Sesja|Tam\u017ce|Opuszczono|Konst\.|Dekret|Am )",
@@ -111,7 +113,7 @@ SYLLABLE_LINE_RE = re.compile(r"[\- ]{2,}|[a-z]\-[a-z]", re.I)
 
 
 def is_front_matter(section_id: str) -> bool:
-    return section_id == "00-wstep"
+    return section_id.startswith("00-wstep")
 
 
 def is_owmr(section_id: str) -> bool:
@@ -222,6 +224,9 @@ def preprocess_lines(lines: list[str], *, section_id: str) -> list[str]:
 
     if is_owmr(section_id) or is_front_matter(section_id):
         lines = join_numbered_paragraphs(lines)
+
+    if is_owmr(section_id):
+        lines = split_merged_owmr_paragraphs(lines)
 
     if is_owmr(section_id) or is_front_matter(section_id):
         lines = peel_body_footnote_bleed(lines)
@@ -386,9 +391,10 @@ def is_mass_content(section_id: str) -> bool:
         section_id.startswith("04-msze-czasu")
         or section_id.startswith("06-sanctorum")
         or section_id.startswith("07-msze-wspolne")
-        or section_id.startswith("08-msze-okolicznosciowe")
-        or section_id.startswith("09-msze-wotywne")
-        or section_id.startswith("10-msze-za-zmarlych")
+        or section_id.startswith("08-msze-obrzedowe")
+        or section_id.startswith("09-msze-okolicznosciowe")
+        or section_id.startswith("10-msze-wotywne")
+        or section_id.startswith("11-msze-za-zmarlych")
     )
 
 
@@ -545,7 +551,7 @@ def format_lines(
 ) -> list[str]:
     lines = preprocess_lines(lines, section_id=section_id)
     output: list[str] = []
-    in_ordo = section_id.startswith("05-ordo") or section_id.startswith("12-lacina")
+    in_ordo = section_id.startswith("05-ordo") or section_id.startswith("14-lacina")
     in_owmr = is_owmr(section_id)
     in_front = is_front_matter(section_id)
     enable_latin_blocks = in_ordo and not is_latin_doc
@@ -647,6 +653,32 @@ def format_lines(
                     output.append(convert_body_footnote_refs(f"### {line}"))
                     output.append("")
                     continue
+
+                if in_owmr:
+                    chapter_marker = owmr_chapter_marker(section_id)
+                    stripped_upper = line.strip().upper()
+                    if chapter_marker and stripped_upper == chapter_marker:
+                        continue
+                    if section_id == "01-owmr/01-wstep" and stripped_upper in {
+                        "OG\u00d3LNE WPROWADZENIE DO MSZA\u0141U RZYMSKIEGO",
+                        "WST\u0118P",
+                    }:
+                        continue
+                    if chapter_marker and stripped_upper.startswith(chapter_marker + " "):
+                        from post_patch import _normalize_owmr_h2_lines, _owmr_chapter_roman
+
+                        flush_body(force_paragraph=True)
+                        flush_latin()
+                        flush_rubric()
+                        for heading_line in _normalize_owmr_h2_lines(
+                            line.strip()[len(chapter_marker) :].strip(),
+                            section_id=section_id,
+                            chapter_roman=_owmr_chapter_roman(section_id),
+                        ) or []:
+                            if heading_line:
+                                output.append(heading_line)
+                        output.append("")
+                        continue
 
                 if in_owmr and OWMR_CHAPTER_TITLE_RE.match(line) and not line.startswith("ROZDZIA\u0141"):
                     flush_body(force_paragraph=True)
@@ -755,8 +787,33 @@ def format_lines(
 
     cleaned = dedupe_consecutive_headings(cleaned)
 
-    if section_id == DECEASED_SECTION:
+    if section_id.startswith(DECEASED_SECTION):
         cleaned = clean_deceased_output(cleaned)
+
+    if in_owmr:
+        from post_patch import fix_owmr_redundant_headings
+
+        cleaned, _ = fix_owmr_redundant_headings(cleaned, section_id=section_id)
+
+    if (
+        is_owmr(section_id)
+        or section_id.startswith("02-normy-roku-liturgicznego")
+        or section_id.startswith("03-kalendarz-diecezji-polskich")
+    ):
+        from post_patch import fix_heading_hierarchy, fix_movabl_feasts_table_text
+
+        body_text = "\n".join(cleaned)
+        fixed_body, _ = fix_heading_hierarchy(
+            body_text, rel=f"{section_id}.md"
+        )
+        if section_id.startswith("03-kalendarz-diecezji-polskich"):
+            fixed_body, _ = fix_movabl_feasts_table_text(fixed_body)
+        cleaned = fixed_body.rstrip("\n").splitlines()
+
+    if is_mass_content(section_id) or section_id.startswith("05-ordo") or section_id.startswith("13-dodatek"):
+        from post_patch import merge_split_heading_lines
+
+        cleaned, _ = merge_split_heading_lines(cleaned)
 
     return cleaned
 
@@ -809,7 +866,7 @@ def format_section(spec: dict, page_map: dict[int, dict]) -> str:
     if is_owmr(spec["id"]) and owmr_chapter_marker(spec["id"]):
         lines = trim_owmr_chapter(lines, spec["id"])
 
-    is_latin = spec["id"].startswith("12-lacina")
+    is_latin = spec["id"].startswith("14-lacina")
     is_sung = spec["id"] == "05-ordo-missae/03-prefacje-spiewane"
     body = format_lines(
         lines,
@@ -831,7 +888,9 @@ def format_section(spec: dict, page_map: dict[int, dict]) -> str:
     parts.extend(body)
     while parts and parts[-1] == "":
         parts.pop()
-    return "\n".join(parts) + "\n"
+    text = "\n".join(parts) + "\n"
+    text, _ = normalize_markdown_spacing(text)
+    return text
 
 
 def format_all() -> list[Path]:

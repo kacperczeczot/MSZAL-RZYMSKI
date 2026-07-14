@@ -11,7 +11,6 @@ languages:
 - pl
 section: ordo-missae
 ---
-
 # Msza święta bez udziału ludu
 
 ## OBRZĘDY WSTĘPNE
@@ -22,16 +21,7 @@ section: ordo-missae
 > Kapłan, zwrócony do ministranta, pozdrawia go mówiąc: Pan z wami.
 
 **W.** I z duchem twoim.
-> Można użyć innych formuł pozdrowienia. Kapłan i ministrant razem odmawiają wyznanie grzechów: Spowiadam się Bogu wszechmogącemu
-* i tobie, bracie,
-* że bardzo zgrzeszyłem
-* myślą, mową, uczynkiem, i zaniedbaniem: Bijąc się w piersi mówią: moja wina, moja wina, moja bardzo wielka wina. Dalej mówią: Przeto błagam Najświętszą Maryję, zawsze Dziewicę,
-* wszystkich Aniołów i Świętych,
-* i ciebie, bracie
-* o modlitwę za mnie
-* do Pana Boga naszego. Można użyć innych form aktu pokuty. Zaleca się to zwłaszcza wtedy, gdy odpowiada kobieta, albo gdy kapłan odprawia Mszę św. zupełnie sam. Kapłan prosi o odpuszczenie grzechów: Niech się zmiłuje nad nami Bóg wszechmogący
-* i odpuściwszy nam grzechy
-* doprowadzi nas do życia wiecznego.
+> Można użyć innych formuł pozdrowienia. Kapłan i ministrant razem odmawiają wyznanie grzechów: Spowiadam się Bogu wszechmogącemu * i tobie, bracie, * że bardzo zgrzeszyłem * myślą, mową, uczynkiem, i zaniedbaniem: Bijąc się w piersi mówią: moja wina, moja wina, moja bardzo wielka wina. Dalej mówią: Przeto błagam Najświętszą Maryję, zawsze Dziewicę, * wszystkich Aniołów i Świętych, * i ciebie, bracie * o modlitwę za mnie * do Pana Boga naszego. Można użyć innych form aktu pokuty. Zaleca się to zwłaszcza wtedy, gdy odpowiada kobieta, albo gdy kapłan odprawia Mszę św. zupełnie sam. Kapłan prosi o odpuszczenie grzechów: Niech się zmiłuje nad nami Bóg wszechmogący * i odpuściwszy nam grzechy * doprowadzi nas do życia wiecznego.
 
 **W.** Amen.
 > Kapłan podchodzi do ołtarza, całuje go na znak czci, podchodzi do mszału ustawionego po lewej stronie ołtarza i czyta antyfonę na wejście.

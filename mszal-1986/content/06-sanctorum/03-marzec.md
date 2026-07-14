@@ -9,14 +9,13 @@ languages:
 - pl
 section: proprium-sanctorum
 ---
-
 # Proprium sanctorum — marzec
 
 ## MARZEC
 
-## 4 marca
+## 4 marca ŚW. KAZIMIERZA, KRÓLEWICZA
 
-ŚW. KAZIMIERZA, KRÓLEWICZA Święto W archidiecezji w Białymstoku i diecezjach łomżyńskiej i w Drohiczynie: Głównego patrona prowincji - Uroczystość W Radomiu: Głównego patrona miasta - Uroczystość Św. Kazimierz, syn Kazimierza Jagiellończyka, króla Polski, urodził się w Krakowie 3 października 1458 roku. Odznaczał się wybitnymi zdolnościami, silną wolą i szlachetnym charakterem. Już jako dwudziestokilkuletni młodzieniec sprawował rządy namiestnika Polski, pozostawiając po sobie pamięć roztropnego rządcy z dużym poczuciem sprawiedliwości. Niezwykle pobożny, gorliwy czciciel Matki Najświętszej, był prawdziwym ojcem ubogich. Zmarł 4 marca 1484 roku. Jego relikwie spoczywają w Wilnie.
+Święto W archidiecezji w Białymstoku i diecezjach łomżyńskiej i w Drohiczynie: Głównego patrona prowincji - Uroczystość W Radomiu: Głównego patrona miasta - Uroczystość Św. Kazimierz, syn Kazimierza Jagiellończyka, króla Polski, urodził się w Krakowie 3 października 1458 roku. Odznaczał się wybitnymi zdolnościami, silną wolą i szlachetnym charakterem. Już jako dwudziestokilkuletni młodzieniec sprawował rządy namiestnika Polski, pozostawiając po sobie pamięć roztropnego rządcy z dużym poczuciem sprawiedliwości. Niezwykle pobożny, gorliwy czciciel Matki Najświętszej, był prawdziwym ojcem ubogich. Zmarł 4 marca 1484 roku. Jego relikwie spoczywają w Wilnie.
 
 ### Antyfona na wejście
 
@@ -40,25 +39,25 @@ Miłosierny Boże, wejrzyj na dary, które Ci składamy * rozważając w duchu m
 
 Miłosierny Boże, Ty nas posiliłeś Chlebem eucharystycznym, † spraw, abyśmy naśladując świętego Kazimierza * z radosnym sercem biegli drogą Twoich przykazań. Przez Chrystusa, Pana naszego.
 
-## 7 marca
+## 7 marca ŚWIĘTYCH MĘCZENNIC, PERPETUY I FELICYTY
 
-ŚWIĘTYCH MĘCZENNIC, PERPETUY I FELICYTY Wspomnienie obowiązkowe Święte Perpetua i Felicyta zostały uwięzione w Kartaginie w Północnej Afryce, jako chrześcijanki. Perpetua, licząc [^22] lata, miała małe dziecko, Felicyta urodziła córeczkę w więzieniu. Żadna z nich nie zawahała się przed męczeństwem, które poniosły w amfiteatrze w Kartaginie 7 marca 203 roku. Ich imiona wymienia się w Kanonie rzymskim. Msza wspólna o męczenicach, s. 13” – 17”, albo o świętych kobietach, s. 59” – 61”. Marzec 29’
+Wspomnienie obowiązkowe Święte Perpetua i Felicyta zostały uwięzione w Kartaginie w Północnej Afryce, jako chrześcijanki. Perpetua, licząc [^22] lata, miała małe dziecko, Felicyta urodziła córeczkę w więzieniu. Żadna z nich nie zawahała się przed męczeństwem, które poniosły w amfiteatrze w Kartaginie 7 marca 203 roku. Ich imiona wymienia się w Kanonie rzymskim. Msza wspólna o męczenicach, s. 13” – 17”, albo o świętych kobietach, s. 59” – 61”. Marzec 29’
 
 ### Kolekta
 
 Panie, nasz Boże, święte męczennice Perpetua i Felicyta w Twojej miłości znalazły moc do przeciwstawienia się prześladowcom i zniesienia męczeńskiej śmierci, † spraw przez ich modlitwy, * abyśmy stale wzrastali w miłości ku Tobie. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
 
-## 8 marca
+## 8 marca ŚW. JANA BOŻEGO, ZAKONNIKA
 
-ŚW. JANA BOŻEGO, ZAKONNIKA Wspomnienie dowolne Portugalczyk, Jan Ciudad, urodził się w roku 1495. Zanim poświęcił sie służbie Bożej, był kolejno pasterzem, zarządcą dóbr, wędrownym handlarzem, żołnierzem. Kazanie św. Jana z Avili było początkiem jego nawrócenia. Pod imieniem Jana Bożego założył szpital w Grenadzie. Początkowo sam pielęgnował chorych, starał się dla nich o jedzenie, przygotowywał konających na śmierć. Podczas pożaru szpitala wynosił chorych z płomieni z narażeniem życia. Jego uczniowie założyli zakon braci szpitalnych (bonifratrzy). Umarł w Grenadzie 8 marca 1550 roku. Leon XIII ogłosił go patronem chorych i pielegniarzy oraz polecił umieścić jego imię w litanii za konających. Msza wspólna o zakonnikach, s. 55” – 56”, albo o tych, którzy, pełnili dzieła miłosierdzia, s. 57”.
+Wspomnienie dowolne Portugalczyk, Jan Ciudad, urodził się w roku 1495. Zanim poświęcił sie służbie Bożej, był kolejno pasterzem, zarządcą dóbr, wędrownym handlarzem, żołnierzem. Kazanie św. Jana z Avili było początkiem jego nawrócenia. Pod imieniem Jana Bożego założył szpital w Grenadzie. Początkowo sam pielęgnował chorych, starał się dla nich o jedzenie, przygotowywał konających na śmierć. Podczas pożaru szpitala wynosił chorych z płomieni z narażeniem życia. Jego uczniowie założyli zakon braci szpitalnych (bonifratrzy). Umarł w Grenadzie 8 marca 1550 roku. Leon XIII ogłosił go patronem chorych i pielegniarzy oraz polecił umieścić jego imię w litanii za konających. Msza wspólna o zakonnikach, s. 55” – 56”, albo o tych, którzy, pełnili dzieła miłosierdzia, s. 57”.
 
 ### Kolekta
 
 Boże, Ty napełniłeś serce świętego Jana Bożego duchem miłosierdzia, † spraw, abyśmy okazywali czynną miłość bliźnim * i zasłużyli na przyjęcie do Twojego Królestwa. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. 30’ Msze własne o świętych
 
-## 9 marca
+## 9 marca ŚW. FRANCISZKI RZYMIANKI, ZAKONNICY
 
-ŚW. FRANCISZKI RZYMIANKI, ZAKONNICY Wspomnienie dowolne Św. Franciszka urodziła się w roku 1384 w Rzymie. Przez [^40] lat była wzorową żoną i matką trojga dzieci. Często oddawała się modlitwie i pielęgnowała chorych. W 1425 roku założyła zgromadzenie sióstr oblatek według reguły św. Benedykta, istniejące do dziś. Po śmierci męża została przełożoną tego zgromadzenia, w którym spędziła resztę życia, Umarła 9 marca 1440 roku. Msza wspólna o zakonnikach, s. 55” – 56”.
+Wspomnienie dowolne Św. Franciszka urodziła się w roku 1384 w Rzymie. Przez [^40] lat była wzorową żoną i matką trojga dzieci. Często oddawała się modlitwie i pielęgnowała chorych. W 1425 roku założyła zgromadzenie sióstr oblatek według reguły św. Benedykta, istniejące do dziś. Po śmierci męża została przełożoną tego zgromadzenia, w którym spędziła resztę życia, Umarła 9 marca 1440 roku. Msza wspólna o zakonnikach, s. 55” – 56”.
 
 ### Kolekta
 
@@ -76,25 +75,25 @@ Msza wspólna o pasterzach, s. 31”. Marzec 31’
 
 Najłaskawszy Boże, Ty z miłości do Twojego ludu obdarzyłeś świętego Klemensa Marię niezwykłą gorliwością o zbawienie ludzi i przez niego zwiastowałeś Królestwo Twojej łaski, † spraw abyśmy za jego wstawiennictwem zachowali wiarę, której nauczał, * i postępowali drogą przykazań, którą wskazał przykładem swojego życia. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
 
-## 17 marca
+## 17 marca ŚW. PATRYKA, BISKUPA
 
-ŚW. PATRYKA, BISKUPA Wspomnienie dowolne Św. Patryk urodził się w Wielkiej Brytanii około 385 roku. Gdy miał [^16] lat został porwany przez korsarzy irlandzkich i uprowadzony w niewolę do Irlandii. Po 6 latach zbiegł z niewoli i wstąpił do opactwa św. Germana w Auxerre we Francji. Po roku 432 udał się z powrotem do Irlandii jako biskup, pałając chęcią pozyskania tego kraju dla Chrystusa. Podczas swej 30-letniej pracy misyjnej, mimo różnych trudności, pokrył ten kraj siecią kościołów i klasztorów. Umarł 17 marca 461 roku w Północnej Irlandii. Jest patronem Irlandii oraz Islandii. Msza wspólna o misjonarzach, s. 37” – 38”, albo o biskupach, s. 27” – 31”.
+Wspomnienie dowolne Św. Patryk urodził się w Wielkiej Brytanii około 385 roku. Gdy miał [^16] lat został porwany przez korsarzy irlandzkich i uprowadzony w niewolę do Irlandii. Po 6 latach zbiegł z niewoli i wstąpił do opactwa św. Germana w Auxerre we Francji. Po roku 432 udał się z powrotem do Irlandii jako biskup, pałając chęcią pozyskania tego kraju dla Chrystusa. Podczas swej 30-letniej pracy misyjnej, mimo różnych trudności, pokrył ten kraj siecią kościołów i klasztorów. Umarł 17 marca 461 roku w Północnej Irlandii. Jest patronem Irlandii oraz Islandii. Msza wspólna o misjonarzach, s. 37” – 38”, albo o biskupach, s. 27” – 31”.
 
 ### Kolekta
 
 Boże, Ty posłałeś do ludów Irlandii świętego Patryka, biskupa, jako apostoła Ewangelii, † spraw przez jego zasługi i wstawiennictwo, * aby chrześcijanie zawsze oznajmiali ludziom cuda Twojej miłości. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. 32’ Msze własne o świętych
 
-## 18 marca
+## 18 marca ŚW. CYRYLA JEROZOLIMSKIEGO, BISKUPA I DOKTORA KOŚCIOŁA
 
-ŚW. CYRYLA JEROZOLIMSKIEGO, BISKUPA I DOKTORA KOŚCIOŁA Wspomnienie dowolne Św. Cyryl urodził się w Jerozolimie około roku 315. W roku 348 został biskupem rodzinnego miasta. Gorliwie bronił bóstwa Chrystusa. Sławne są jego katechezy, przez które wprowadzał nowo ochrzczonych w życie Kościoła. Umarł w roku 386. Msza wspólna o biskupach, s. 27” – 31”, albo o doktorach Kościoła, s. 41” – 42”.
+Wspomnienie dowolne Św. Cyryl urodził się w Jerozolimie około roku 315. W roku 348 został biskupem rodzinnego miasta. Gorliwie bronił bóstwa Chrystusa. Sławne są jego katechezy, przez które wprowadzał nowo ochrzczonych w życie Kościoła. Umarł w roku 386. Msza wspólna o biskupach, s. 27” – 31”, albo o doktorach Kościoła, s. 41” – 42”.
 
 ### Kolekta
 
 Boże, Ty przez nauczanie świętego Cyryla, biskupa Jerozolimy, doprowadziłeś Kościół do głębszego poznania misteriów zbawienia, † za jego wstawiennictwem daj nam tak poznać Twojego Syna, * abyśmy w pełni uczestniczyli w Jego życiu. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Marzec 33’
 
-## 19 marca
+## 19 marca ŚW. JÓZEFA, OBLUBIEŃCA NAJŚWIĘTSZEJ MARYI PANNY
 
-ŚW. JÓZEFA, OBLUBIEŃCA NAJŚWIĘTSZEJ MARYI PANNY Uroczystość Św. Józef, oblubieniec Najśw. Maryi Panny, był opiekunem i wychowawcą Jezusa Chrystusa. Obecnie jest opiekunem Kościoła.
+Uroczystość Św. Józef, oblubieniec Najśw. Maryi Panny, był opiekunem i wychowawcą Jezusa Chrystusa. Obecnie jest opiekunem Kościoła.
 
 ### Antyfona na wejście
 
@@ -118,17 +117,17 @@ Mt 25, 21 Sługo dobry i wierny, * wejdź do radości Twojego Pana 34’ Msze w�
 
 Boże, nasz Ojcze, w radosną uroczystość świętego Józefa zgromadziłeś nas przy Twoim ołtarzu i posiliłeś eucharystycznym Chlebem, † otaczaj nas zawsze swoją opieką * i strzeż w nas darów, które od Ciebie pochodzą. Przez Chrystusa, Pana naszego.
 
-## 23 marca
+## 23 marca ŚW. TURYBIUSZA Z MONGROVEJO, BISKUPA
 
-ŚW. TURYBIUSZA Z MONGROVEJO, BISKUPA Wspomnienie dowolne Św. Turybiusz urodził się w roku 1538 w Hiszpanii. W roku 1579 został arcybiskupem Limy w Peru. Widząc niski stan moralny i umysłowy prowincji, rozpoczął niestrudzoną pracę nad jej reformą. Wizytował parafie, zakładał seminaria, budował kościoły i szpitale, organizował synody. Synod prowincjonalny w roku 1582/83 stał się fundamentem dla odrodzenia całej Ameryki Łacińskiej. Reformę te kontynuowały synody diecezjalne (1591, 1601). Gdy św. Turybiusz umierał 23 marca 1606 roku, reforma jego prowincji była już zakończona. Msza wspólna o biskupach, s. 27” – 31”.
+Wspomnienie dowolne Św. Turybiusz urodził się w roku 1538 w Hiszpanii. W roku 1579 został arcybiskupem Limy w Peru. Widząc niski stan moralny i umysłowy prowincji, rozpoczął niestrudzoną pracę nad jej reformą. Wizytował parafie, zakładał seminaria, budował kościoły i szpitale, organizował synody. Synod prowincjonalny w roku 1582/83 stał się fundamentem dla odrodzenia całej Ameryki Łacińskiej. Reformę te kontynuowały synody diecezjalne (1591, 1601). Gdy św. Turybiusz umierał 23 marca 1606 roku, reforma jego prowincji była już zakończona. Msza wspólna o biskupach, s. 27” – 31”.
 
 ### Kolekta
 
 Boże, Ty chciałeś, aby apostolskie prace świętego Turybiusza i jego umiłowanie prawdy przyczyniły się do rozwoju Twojego Kościoła, * spraw, aby lud Tobie poświęcony, nieustannie wzrastał w wierze i miłości. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Marzec 35’
 
-## 25 marca
+## 25 marca ZWIASTOWANIE PAŃSKIE
 
-ZWIASTOWANIE PAŃSKIE Uroczystość Kościół czci tajemnice Wcielenia Syna Bożego osobnym świętem, 9 miesięcy przed Bożym Narodzeniem. Święto to obchodzono w Kościele Wschodnim
+Uroczystość Kościół czci tajemnice Wcielenia Syna Bożego osobnym świętem, 9 miesięcy przed Bożym Narodzeniem. Święto to obchodzono w Kościele Wschodnim
 
 ## 25 marca już w VI wieku. W Kościele Zachodnim wprowadzono je dopiero w VII wieku.
 
@@ -152,11 +151,11 @@ Wszechmogący Boże, wcielenie Twojego Syna dało początek Kościołowi, † pr
 
 ### Antyfona na Komunię
 
-Iz [^7], 14
-Oto Panna pocznie i porodzi Syna, * i nazwą Go imieniem Emmanuel.
+Iz [^7], 14 Oto Panna pocznie i porodzi Syna, * i nazwą Go imieniem Emmanuel.
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, przez ten Sakrament utwierdź w naszych sercach prawdziwą wiarę, † abyśmy wyznając, że Syn Maryi Dziewicy jest prawdziwym Bogiem i prawdziwym człowiekiem, * mocą Jego zmartwychwstania mogli dojść do wiekuistej radości. Przez Chrystusa, Pana naszego.

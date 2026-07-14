@@ -11,10 +11,9 @@ languages:
 - pl
 section: owmr
 ---
+# ROZDZIAŁ VIII MSZE I MODLITWY OKOLICZNOŚCIOWE ORAZ MSZE ZA ZMARŁYCH
 
-# OWMR — Rozdział VIII
-
-## ROZDZIAŁ VIII MSZE I MODLITWY OKOLICZNOŚCIOWE ORAZ MSZE ZA ZMARŁYCH I. MSZE I MODLITWY OKOLICZNOŚCIOWE
+## I. MSZE I MODLITWY OKOLICZNOŚCIOWE
 
 326. Ponieważ liturgia sakramentów i sakramentaliów sprawia, że łaska Boża wypływająca z misterium paschalnego uświęca prawie wszystkie wydarzenia życia wiernych należycie usposobionych [^95] i ponieważ Eucharystia jest najgodniejszym Sakramentem, dlatego Mszał podaje takie wzorce takich Mszy i modlitw, które można stosować w różnych okolicznościach życia chrześcijańskiego, w potrzebach całego świata, Kościoła powszechnego lub lokalnego.
 
@@ -40,7 +39,7 @@ c) Msze wotywne o Tajemnicach Pańskich lub ku czci Najśw. Maryi Panny, jakiego
 
 334. W zwykłe dni powszednie, w które wypadają wspomnienia dowolne albo oficjum dnia powszedniego, wolno odprawiać jakąkolwiek Mszę lub użyć jakiejkolwiek modlitwy okolicznościowej z wyjątkiem Mszy obrzędowych.
 
-### II. MSZE ZA ZMARŁYCH
+## II. MSZE ZA ZMARŁYCH
 
 335. Kościół składa za zmarłych eucharystyczną Ofiarę Paschy Chrystusa w tym celu, aby dzięki jedności wiążącej wszystkie członki Chrystusa jednym wypraszać pomoc duchową, a innym przynosić pociechę płynącą z nadziei.
 

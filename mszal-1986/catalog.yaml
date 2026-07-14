@@ -4,11 +4,11 @@ source:
   year: 1986
   copyright: Konferencja Episkopatu Polski
   pdf_pages: 1398
-section_count: 50
+section_count: 83
 sections:
-- id: 00-wstep
+- id: 00-wstep/01-wstep
   title: Dokumenty wstępne
-  path: content/00-wstep.md
+  path: content/00-wstep/01-wstep.md
   section: front-matter
   languages:
   - pl
@@ -18,7 +18,7 @@ sections:
   missal_pages:
   - '[12]'
   - '[13]'
-  parent: null
+  parent: 00-wstep
 - id: 01-owmr/01-wstep
   title: OWMR — Ogólne wprowadzenie (wstęp)
   path: content/01-owmr/01-wstep.md
@@ -136,9 +136,9 @@ sections:
   - '[62]'
   - '[63]'
   parent: 01-owmr
-- id: 02-normy-roku-liturgicznego
+- id: 02-normy-roku-liturgicznego/01-normy-roku-liturgicznego
   title: Ogólne normy roku liturgicznego
-  path: content/02-normy-roku-liturgicznego.md
+  path: content/02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md
   section: liturgical-norms
   languages:
   - pl
@@ -148,10 +148,10 @@ sections:
   missal_pages:
   - '[65]'
   - '[70]'
-  parent: null
-- id: 03-kalendarz-diecezji-polskich
+  parent: 02-normy-roku-liturgicznego
+- id: 03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich
   title: Kalendarz diecezji polskich
-  path: content/03-kalendarz-diecezji-polskich.md
+  path: content/03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md
   section: calendar
   languages:
   - pl
@@ -161,7 +161,7 @@ sections:
   missal_pages:
   - '[71]'
   - '2006'
-  parent: null
+  parent: 03-kalendarz-diecezji-polskich
 - id: 04-msze-czasu/01-adwent
   title: Msze okresu Adwentu
   path: content/04-msze-czasu/01-adwent.md
@@ -212,22 +212,35 @@ sections:
   - '62'
   - '105'
   parent: 04-msze-czasu
-- id: 04-msze-czasu/05-wielki-tydzien-i-triduum
-  title: Wielki Tydzień i Triduum Paschalne
-  path: content/04-msze-czasu/05-wielki-tydzien-i-triduum.md
+- id: 04-msze-czasu/05-wielki-tydzien
+  title: Wielki Tydzień
+  path: content/04-msze-czasu/05-wielki-tydzien.md
   section: proprium-de-tempore
   languages:
   - pl
   pdf_pages:
   - 198
-  - 241
+  - 217
   missal_pages:
   - '107'
+  - '125'
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/06-triduum-paschalne
+  title: Święte Triduum Paschalne
+  path: content/04-msze-czasu/06-triduum-paschalne.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 218
+  - 241
+  missal_pages:
+  - '127'
   - '148'
   parent: 04-msze-czasu
-- id: 04-msze-czasu/06-okres-wielkanocny
+- id: 04-msze-czasu/07-okres-wielkanocny
   title: Msze okresu Wielkanocnego
-  path: content/04-msze-czasu/06-okres-wielkanocny.md
+  path: content/04-msze-czasu/07-okres-wielkanocny.md
   section: proprium-de-tempore
   languages:
   - pl
@@ -238,9 +251,9 @@ sections:
   - '150'
   - '240'
   parent: 04-msze-czasu
-- id: 04-msze-czasu/07-okres-zwykly-po-zeslane
+- id: 04-msze-czasu/08-okres-zwykly-po-zeslane
   title: Msze okresu zwykłego po Zesłaniu Ducha Świętego
-  path: content/04-msze-czasu/07-okres-zwykly-po-zeslane.md
+  path: content/04-msze-czasu/08-okres-zwykly-po-zeslane.md
   section: proprium-de-tempore
   languages:
   - pl
@@ -251,9 +264,9 @@ sections:
   - '242'
   - '275'
   parent: 04-msze-czasu
-- id: 04-msze-czasu/08-uroczystosci-ruchome
+- id: 04-msze-czasu/09-uroczystosci-ruchome
   title: Uroczystości ruchome w okresie zwykłym
-  path: content/04-msze-czasu/08-uroczystosci-ruchome.md
+  path: content/04-msze-czasu/09-uroczystosci-ruchome.md
   section: proprium-de-tempore
   languages:
   - pl
@@ -488,20 +501,174 @@ sections:
   - 1034
   missal_pages: []
   parent: 06-sanctorum
-- id: 07-msze-wspolne
-  title: Msze wspólne (Commune sanctorum)
-  path: content/07-msze-wspolne.md
+- id: 07-msze-wspolne/01-poswiecenie-kosciola
+  title: Msze wspólne — poświęcenie kościoła
+  path: content/07-msze-wspolne/01-poswiecenie-kosciola.md
   section: commune
   languages:
   - pl
   pdf_pages:
   - 1035
+  - 1036
+  missal_pages: []
+  parent: 07-msze-wspolne
+- id: 07-msze-wspolne/02-maryja-panna
+  title: Msze wspólne — Najświętsza Maryja Panna
+  path: content/07-msze-wspolne/02-maryja-panna.md
+  section: commune
+  languages:
+  - pl
+  pdf_pages:
+  - 1037
+  - 1046
+  missal_pages: []
+  parent: 07-msze-wspolne
+- id: 07-msze-wspolne/03-meczennicy
+  title: Msze wspólne — męczennicy
+  path: content/07-msze-wspolne/03-meczennicy.md
+  section: commune
+  languages:
+  - pl
+  pdf_pages:
+  - 1047
+  - 1061
+  missal_pages: []
+  parent: 07-msze-wspolne
+- id: 07-msze-wspolne/04-pasterze
+  title: Msze wspólne — pasterze
+  path: content/07-msze-wspolne/04-pasterze.md
+  section: commune
+  languages:
+  - pl
+  pdf_pages:
+  - 1062
+  - 1075
+  missal_pages: []
+  parent: 07-msze-wspolne
+- id: 07-msze-wspolne/05-doktorzy
+  title: Msze wspólne — doktorzy Kościoła
+  path: content/07-msze-wspolne/05-doktorzy.md
+  section: commune
+  languages:
+  - pl
+  pdf_pages:
+  - 1076
+  - 1078
+  missal_pages: []
+  parent: 07-msze-wspolne
+- id: 07-msze-wspolne/06-dziewice
+  title: Msze wspólne — dziewice
+  path: content/07-msze-wspolne/06-dziewice.md
+  section: commune
+  languages:
+  - pl
+  pdf_pages:
+  - 1079
+  - 1082
+  missal_pages: []
+  parent: 07-msze-wspolne
+- id: 07-msze-wspolne/07-swieci-i-antyfony
+  title: Msze wspólne — święci i antyfony
+  path: content/07-msze-wspolne/07-swieci-i-antyfony.md
+  section: commune
+  languages:
+  - pl
+  pdf_pages:
+  - 1083
+  - 1096
+  missal_pages: []
+  parent: 07-msze-wspolne
+- id: 08-msze-obrzedowe/01-sakramenty-wtajemniczenia
+  title: Msze obrzędowe — sakramenty wtajemniczenia
+  path: content/08-msze-obrzedowe/01-sakramenty-wtajemniczenia.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1097
+  - 1108
+  missal_pages: []
+  parent: 08-msze-obrzedowe
+- id: 08-msze-obrzedowe/02-swiecenia
+  title: Msze obrzędowe — święcenia
+  path: content/08-msze-obrzedowe/02-swiecenia.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1109
+  - 1112
+  missal_pages: []
+  parent: 08-msze-obrzedowe
+- id: 08-msze-obrzedowe/03-wiatyk
+  title: Msze obrzędowe — Wiatyk
+  path: content/08-msze-obrzedowe/03-wiatyk.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1113
+  - 1114
+  missal_pages: []
+  parent: 08-msze-obrzedowe
+- id: 08-msze-obrzedowe/04-malzonkowie
+  title: Msze obrzędowe — małżonkowie
+  path: content/08-msze-obrzedowe/04-malzonkowie.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1115
+  - 1124
+  missal_pages: []
+  parent: 08-msze-obrzedowe
+- id: 08-msze-obrzedowe/05-blogoslawienstwo-opata
+  title: Msze obrzędowe — błogosławieństwo opata lub ksieni
+  path: content/08-msze-obrzedowe/05-blogoslawienstwo-opata.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1125
+  - 1126
+  missal_pages: []
+  parent: 08-msze-obrzedowe
+- id: 08-msze-obrzedowe/06-konsekracja-dziewic
+  title: Msze obrzędowe — konsekracja dziewic
+  path: content/08-msze-obrzedowe/06-konsekracja-dziewic.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1127
+  - 1128
+  missal_pages: []
+  parent: 08-msze-obrzedowe
+- id: 08-msze-obrzedowe/07-sluby-zakonne
+  title: Msze obrzędowe — śluby zakonne
+  path: content/08-msze-obrzedowe/07-sluby-zakonne.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1129
+  - 1142
+  missal_pages: []
+  parent: 08-msze-obrzedowe
+- id: 08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza
+  title: Msze obrzędowe — poświęcenie kościoła i ołtarza
+  path: content/08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza.md
+  section: ritual
+  languages:
+  - pl
+  pdf_pages:
+  - 1143
   - 1145
   missal_pages: []
-  parent: null
-- id: 08-msze-okolicznosciowe/01-zycie-kosciola
+  parent: 08-msze-obrzedowe
+- id: 09-msze-okolicznosciowe/01-zycie-kosciola
   title: Msze okolicznościowe — życie Kościoła
-  path: content/08-msze-okolicznosciowe/01-zycie-kosciola.md
+  path: content/09-msze-okolicznosciowe/01-zycie-kosciola.md
   section: occasional
   languages:
   - pl
@@ -509,10 +676,10 @@ sections:
   - 1146
   - 1178
   missal_pages: []
-  parent: 08-msze-okolicznosciowe
-- id: 08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej
+  parent: 09-msze-okolicznosciowe
+- id: 09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej
   title: Msze okolicznościowe — życie wspólnoty świeckiej
-  path: content/08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md
+  path: content/09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md
   section: occasional
   languages:
   - pl
@@ -520,10 +687,10 @@ sections:
   - 1179
   - 1186
   missal_pages: []
-  parent: 08-msze-okolicznosciowe
-- id: 08-msze-okolicznosciowe/03-zycie-publiczne
+  parent: 09-msze-okolicznosciowe
+- id: 09-msze-okolicznosciowe/03-zycie-publiczne
   title: Msze okolicznościowe — życie publiczne
-  path: content/08-msze-okolicznosciowe/03-zycie-publiczne.md
+  path: content/09-msze-okolicznosciowe/03-zycie-publiczne.md
   section: occasional
   languages:
   - pl
@@ -531,10 +698,10 @@ sections:
   - 1187
   - 1205
   missal_pages: []
-  parent: 08-msze-okolicznosciowe
-- id: 08-msze-okolicznosciowe/04-potrzeby-szczegolne
+  parent: 09-msze-okolicznosciowe
+- id: 09-msze-okolicznosciowe/04-potrzeby-szczegolne
   title: Msze okolicznościowe — szczególne potrzeby
-  path: content/08-msze-okolicznosciowe/04-potrzeby-szczegolne.md
+  path: content/09-msze-okolicznosciowe/04-potrzeby-szczegolne.md
   section: occasional
   languages:
   - pl
@@ -542,10 +709,10 @@ sections:
   - 1206
   - 1214
   missal_pages: []
-  parent: 08-msze-okolicznosciowe
-- id: 09-msze-wotywne
+  parent: 09-msze-okolicznosciowe
+- id: 10-msze-wotywne/00-index
   title: Msze wotywne
-  path: content/09-msze-wotywne.md
+  path: content/10-msze-wotywne/00-index.md
   section: votive
   languages:
   - pl
@@ -553,10 +720,10 @@ sections:
   - 1215
   - 1236
   missal_pages: []
-  parent: null
-- id: 10-msze-za-zmarlych
+  parent: 10-msze-wotywne
+- id: 11-msze-za-zmarlych/00-index
   title: Msze za zmarłych
-  path: content/10-msze-za-zmarlych.md
+  path: content/11-msze-za-zmarlych/00-index.md
   section: deceased
   languages:
   - pl
@@ -564,10 +731,142 @@ sections:
   - 1237
   - 1284
   missal_pages: []
-  parent: null
-- id: 11-dodatek
+  parent: 11-msze-za-zmarlych
+- id: 10-msze-wotywne/01-chrystus-i-tajemnice
+  title: Msze wotywne — Chrystus i tajemnice wiary
+  path: content/10-msze-wotywne/01-chrystus-i-tajemnice.md
+  section: votive
+  languages:
+  - pl
+  pdf_pages:
+  - 1215
+  - 1224
+  missal_pages: []
+  parent: 10-msze-wotywne
+- id: 10-msze-wotywne/02-maryja-panna
+  title: Msze wotywne — Najświętsza Maryja Panna
+  path: content/10-msze-wotywne/02-maryja-panna.md
+  section: votive
+  languages:
+  - pl
+  pdf_pages:
+  - 1225
+  - 1228
+  missal_pages: []
+  parent: 10-msze-wotywne
+- id: 10-msze-wotywne/03-anioly-i-jozef
+  title: Msze wotywne — Aniołowie i św. Józef
+  path: content/10-msze-wotywne/03-anioly-i-jozef.md
+  section: votive
+  languages:
+  - pl
+  pdf_pages:
+  - 1229
+  - 1231
+  missal_pages: []
+  parent: 10-msze-wotywne
+- id: 10-msze-wotywne/04-apostolowie
+  title: Msze wotywne — Apostołowie
+  path: content/10-msze-wotywne/04-apostolowie.md
+  section: votive
+  languages:
+  - pl
+  pdf_pages:
+  - 1232
+  - 1234
+  missal_pages: []
+  parent: 10-msze-wotywne
+- id: 10-msze-wotywne/05-swieci-i-milosierdzie
+  title: Msze wotywne — Święci i Miłosierdzie Boże
+  path: content/10-msze-wotywne/05-swieci-i-milosierdzie.md
+  section: votive
+  languages:
+  - pl
+  pdf_pages:
+  - 1235
+  - 1236
+  missal_pages: []
+  parent: 10-msze-wotywne
+- id: 11-msze-za-zmarlych/01-msze-pogrzebowe
+  title: Msze pogrzebowe
+  path: content/11-msze-za-zmarlych/01-msze-pogrzebowe.md
+  section: deceased
+  languages:
+  - pl
+  pdf_pages:
+  - 1237
+  - 1248
+  missal_pages: []
+  parent: 11-msze-za-zmarlych
+- id: 11-msze-za-zmarlych/02-rocznica-smierci
+  title: Msze w rocznicę śmierci lub pogrzebu
+  path: content/11-msze-za-zmarlych/02-rocznica-smierci.md
+  section: deceased
+  languages:
+  - pl
+  pdf_pages:
+  - 1249
+  - 1256
+  missal_pages: []
+  parent: 11-msze-za-zmarlych
+- id: 11-msze-za-zmarlych/03-wspomnienia-zmarlych
+  title: Msze w różne wspomnienia zmarłych
+  path: content/11-msze-za-zmarlych/03-wspomnienia-zmarlych.md
+  section: deceased
+  languages:
+  - pl
+  pdf_pages:
+  - 1257
+  - 1264
+  missal_pages: []
+  parent: 11-msze-za-zmarlych
+- id: 11-msze-za-zmarlych/04-modlitwy-za-zmarlych
+  title: Modlitwy mszalne za zmarłych
+  path: content/11-msze-za-zmarlych/04-modlitwy-za-zmarlych.md
+  section: deceased
+  languages:
+  - pl
+  pdf_pages:
+  - 1265
+  - 1276
+  missal_pages: []
+  parent: 11-msze-za-zmarlych
+- id: 11-msze-za-zmarlych/05-pogrzeby-dzieci
+  title: Msze w czasie pogrzebów dzieci
+  path: content/11-msze-za-zmarlych/05-pogrzeby-dzieci.md
+  section: deceased
+  languages:
+  - pl
+  pdf_pages:
+  - 1277
+  - 1280
+  missal_pages: []
+  parent: 11-msze-za-zmarlych
+- id: 12-msze-dla-kosciolow/00-index
+  title: Msze dla niektórych kościołów
+  path: content/12-msze-dla-kosciolow/00-index.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 1281
+  - 1284
+  missal_pages: []
+  parent: 12-msze-dla-kosciolow
+- id: 12-msze-dla-kosciolow/01-dla-niektorych-kosciolow
+  title: Msze dla niektórych kościołów
+  path: content/12-msze-dla-kosciolow/01-dla-niektorych-kosciolow.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 1281
+  - 1284
+  missal_pages: []
+  parent: 12-msze-dla-kosciolow
+- id: 13-dodatek/00-index
   title: Dodatek
-  path: content/11-dodatek.md
+  path: content/13-dodatek/00-index.md
   section: appendix
   languages:
   - pl
@@ -575,21 +874,76 @@ sections:
   - 1285
   - 1320
   missal_pages: []
-  parent: null
-- id: 99-spis-tresci
-  title: Spis treści
-  path: content/99-spis-tresci.md
-  section: index
+  parent: 13-dodatek
+- id: 13-dodatek/01-poswiecenie-wody
+  title: Obrzęd poświęcenia wody i pokropienia wiernych
+  path: content/13-dodatek/01-poswiecenie-wody.md
+  section: appendix
   languages:
   - pl
   pdf_pages:
-  - 1321
-  - 1334
+  - 1285
+  - 1291
   missal_pages: []
-  parent: null
-- id: 12-lacina/01-ordo-cum-populo
+  parent: 13-dodatek
+- id: 13-dodatek/02-upowaznienie-komunii
+  title: Upoważnienie do jednorazowego rozdawania Komunii świętej
+  path: content/13-dodatek/02-upowaznienie-komunii.md
+  section: appendix
+  languages:
+  - pl
+  pdf_pages:
+  - 1290
+  - 1291
+  missal_pages: []
+  parent: 13-dodatek
+- id: 13-dodatek/03-melodie-mszalne
+  title: Melodie mszalne
+  path: content/13-dodatek/03-melodie-mszalne.md
+  section: appendix
+  languages:
+  - pl
+  pdf_pages:
+  - 1292
+  - 1308
+  missal_pages: []
+  parent: 13-dodatek
+- id: 13-dodatek/04-melodie-do-wyboru
+  title: Melodie do wyboru
+  path: content/13-dodatek/04-melodie-do-wyboru.md
+  section: appendix
+  languages:
+  - pl
+  pdf_pages:
+  - 1309
+  - 1310
+  missal_pages: []
+  parent: 13-dodatek
+- id: 13-dodatek/05-skorowidz
+  title: Alfabetyczny skorowidz dni liturgicznych
+  path: content/13-dodatek/05-skorowidz.md
+  section: appendix
+  languages:
+  - pl
+  pdf_pages:
+  - 1311
+  - 1317
+  missal_pages: []
+  parent: 13-dodatek
+- id: 13-dodatek/06-wykaz-prefacji
+  title: Wykaz prefacji
+  path: content/13-dodatek/06-wykaz-prefacji.md
+  section: appendix
+  languages:
+  - pl
+  pdf_pages:
+  - 1318
+  - 1320
+  missal_pages: []
+  parent: 13-dodatek
+- id: 14-lacina/01-ordo-cum-populo
   title: Ordo Missae cum populo (łacina)
-  path: content/12-lacina/01-ordo-cum-populo.md
+  path: content/14-lacina/01-ordo-cum-populo.md
   section: latin
   languages:
   - la
@@ -597,10 +951,10 @@ sections:
   - 1335
   - 1346
   missal_pages: []
-  parent: 12-lacina
-- id: 12-lacina/02-ordo-sine-populo
+  parent: 14-lacina
+- id: 14-lacina/02-ordo-sine-populo
   title: Ordo Missae sine populo (łacina)
-  path: content/12-lacina/02-ordo-sine-populo.md
+  path: content/14-lacina/02-ordo-sine-populo.md
   section: latin
   languages:
   - la
@@ -608,17 +962,21 @@ sections:
   - 1347
   - 1397
   missal_pages: []
-  parent: 12-lacina
+  parent: 14-lacina
+- id: 99-spis-tresci/01-spis-tresci
+  title: Spis treści
+  path: content/99-spis-tresci/01-spis-tresci.md
+  section: index
+  languages:
+  - pl
+  pdf_pages:
+  - 1321
+  - 1334
+  missal_pages: []
+  parent: 99-spis-tresci
 tree:
-  root:
-  - 00-wstep
-  - 02-normy-roku-liturgicznego
-  - 03-kalendarz-diecezji-polskich
-  - 07-msze-wspolne
-  - 09-msze-wotywne
-  - 10-msze-za-zmarlych
-  - 11-dodatek
-  - 99-spis-tresci
+  00-wstep:
+  - 00-wstep/01-wstep
   01-owmr:
   - 01-owmr/01-wstep
   - 01-owmr/02-rozdzial-i
@@ -629,15 +987,20 @@ tree:
   - 01-owmr/07-rozdzial-vi
   - 01-owmr/08-rozdzial-vii
   - 01-owmr/09-rozdzial-viii
+  02-normy-roku-liturgicznego:
+  - 02-normy-roku-liturgicznego/01-normy-roku-liturgicznego
+  03-kalendarz-diecezji-polskich:
+  - 03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich
   04-msze-czasu:
   - 04-msze-czasu/01-adwent
   - 04-msze-czasu/02-narodzenie-i-oktawa
   - 04-msze-czasu/03-okres-zwykly-przed-postem
   - 04-msze-czasu/04-wielki-post
-  - 04-msze-czasu/05-wielki-tydzien-i-triduum
-  - 04-msze-czasu/06-okres-wielkanocny
-  - 04-msze-czasu/07-okres-zwykly-po-zeslane
-  - 04-msze-czasu/08-uroczystosci-ruchome
+  - 04-msze-czasu/05-wielki-tydzien
+  - 04-msze-czasu/06-triduum-paschalne
+  - 04-msze-czasu/07-okres-wielkanocny
+  - 04-msze-czasu/08-okres-zwykly-po-zeslane
+  - 04-msze-czasu/09-uroczystosci-ruchome
   05-ordo-missae:
   - 05-ordo-missae/01-obrzedy-wstepne-i-slowo
   - 05-ordo-missae/02-prefacje-czytane
@@ -659,11 +1022,55 @@ tree:
   - 06-sanctorum/10-pazdziernik
   - 06-sanctorum/11-listopad
   - 06-sanctorum/12-grudzien
-  08-msze-okolicznosciowe:
-  - 08-msze-okolicznosciowe/01-zycie-kosciola
-  - 08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej
-  - 08-msze-okolicznosciowe/03-zycie-publiczne
-  - 08-msze-okolicznosciowe/04-potrzeby-szczegolne
-  12-lacina:
-  - 12-lacina/01-ordo-cum-populo
-  - 12-lacina/02-ordo-sine-populo
+  07-msze-wspolne:
+  - 07-msze-wspolne/01-poswiecenie-kosciola
+  - 07-msze-wspolne/02-maryja-panna
+  - 07-msze-wspolne/03-meczennicy
+  - 07-msze-wspolne/04-pasterze
+  - 07-msze-wspolne/05-doktorzy
+  - 07-msze-wspolne/06-dziewice
+  - 07-msze-wspolne/07-swieci-i-antyfony
+  08-msze-obrzedowe:
+  - 08-msze-obrzedowe/01-sakramenty-wtajemniczenia
+  - 08-msze-obrzedowe/02-swiecenia
+  - 08-msze-obrzedowe/03-wiatyk
+  - 08-msze-obrzedowe/04-malzonkowie
+  - 08-msze-obrzedowe/05-blogoslawienstwo-opata
+  - 08-msze-obrzedowe/06-konsekracja-dziewic
+  - 08-msze-obrzedowe/07-sluby-zakonne
+  - 08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza
+  09-msze-okolicznosciowe:
+  - 09-msze-okolicznosciowe/01-zycie-kosciola
+  - 09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej
+  - 09-msze-okolicznosciowe/03-zycie-publiczne
+  - 09-msze-okolicznosciowe/04-potrzeby-szczegolne
+  10-msze-wotywne:
+  - 10-msze-wotywne/00-index
+  - 10-msze-wotywne/01-chrystus-i-tajemnice
+  - 10-msze-wotywne/02-maryja-panna
+  - 10-msze-wotywne/03-anioly-i-jozef
+  - 10-msze-wotywne/04-apostolowie
+  - 10-msze-wotywne/05-swieci-i-milosierdzie
+  11-msze-za-zmarlych:
+  - 11-msze-za-zmarlych/00-index
+  - 11-msze-za-zmarlych/01-msze-pogrzebowe
+  - 11-msze-za-zmarlych/02-rocznica-smierci
+  - 11-msze-za-zmarlych/03-wspomnienia-zmarlych
+  - 11-msze-za-zmarlych/04-modlitwy-za-zmarlych
+  - 11-msze-za-zmarlych/05-pogrzeby-dzieci
+  12-msze-dla-kosciolow:
+  - 12-msze-dla-kosciolow/00-index
+  - 12-msze-dla-kosciolow/01-dla-niektorych-kosciolow
+  13-dodatek:
+  - 13-dodatek/00-index
+  - 13-dodatek/01-poswiecenie-wody
+  - 13-dodatek/02-upowaznienie-komunii
+  - 13-dodatek/03-melodie-mszalne
+  - 13-dodatek/04-melodie-do-wyboru
+  - 13-dodatek/05-skorowidz
+  - 13-dodatek/06-wykaz-prefacji
+  14-lacina:
+  - 14-lacina/01-ordo-cum-populo
+  - 14-lacina/02-ordo-sine-populo
+  99-spis-tresci:
+  - 99-spis-tresci/01-spis-tresci

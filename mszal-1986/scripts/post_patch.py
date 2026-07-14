@@ -12,16 +12,29 @@ import fitz
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
     PDF_PATH,
+    MASS_PARTS,
     fix_line_spacing,
     convert_file_footnotes,
     convert_body_footnote_refs,
     format_footnote_definition,
+    fix_merged_footnote_definitions_in_text,
+    audit_file_footnotes,
     polish_ordo_dialog_lines,
     normalize_missal_symbols,
+    VERSE_BREAK_INLINE,
+    split_merged_owmr_paragraphs,
+    split_merged_owmr_paragraph_line,
+    fix_digit_paren_sublist_punctuation,
+    normalize_markdown_spacing,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
+CONTENT_PATHS = {
+    "wstep": Path("00-wstep/01-wstep.md"),
+    "spis": Path("99-spis-tresci/01-spis-tresci.md"),
+    "zmarli": Path("11-msze-za-zmarlych/04-modlitwy-za-zmarlych.md"),
+}
 FOOTNOTE_Y = 655
 FN_START = re.compile(r"^(\d+)\.\s+")
 CHAPTER_PAGES = {
@@ -389,6 +402,21 @@ def patch_lettered_sublists() -> tuple[int, int]:
     return files_changed, splits_total
 
 
+def patch_digit_paren_sublists() -> tuple[int, int]:
+    """Fix inline 1)/2)/3) sublists merged onto one line during OCR extraction."""
+    paths = sorted((CONTENT / "01-owmr").glob("*.md"))
+    files_changed = 0
+    splits_total = 0
+    for path in paths:
+        original = path.read_text(encoding="utf-8")
+        fixed, splits = fix_digit_paren_sublist_punctuation(original)
+        if fixed != original:
+            path.write_text(fixed + ("\n" if not fixed.endswith("\n") else ""), encoding="utf-8")
+            files_changed += 1
+            splits_total += splits
+    return files_changed, splits_total
+
+
 def patch_bible_citations() -> int:
     """Fix footnote markers merged into Bible verse numbers during PDF extraction."""
     patterns = _bible_citation_patterns()
@@ -413,6 +441,157 @@ def patch_owmr_footnotes() -> None:
         path = CONTENT / "01-owmr" / CHAPTER_FILES[chapter]
         if path.exists():
             sanitize_przypisy_block(path)
+
+
+NORMY_PATH = CONTENT / "02-normy-roku-liturgicznego" / "01-normy-roku-liturgicznego.md"
+KALENDARZ_PATH = CONTENT / "03-kalendarz-diecezji-polskich" / "01-kalendarz-diecezji-polskich.md"
+
+ORPHAN_FN_LINE_RE = re.compile(
+    r"^\d+\.\s+(?:Por\.|KL\b|Św\.)",
+    re.I,
+)
+ORPHAN_FN_BLEED_RE = re.compile(
+    r"^\d+\.\s+Por\.\s+KL\s+nr\s+\[\^",
+    re.I,
+)
+KALENDARZ_INLINE_FN_RE = re.compile(
+    r"^\d+\.\s+Por\.\s+Św\.\s+Kongr\.\s+Kultu\s+Bożego,\s+Instr\.\s+Calendaria",
+    re.I,
+)
+
+
+def _remove_orphan_footnote_lines(lines: list[str]) -> tuple[list[str], int]:
+    """Drop standalone footnote-definition lines wrongly left in body text."""
+    kept: list[str] = []
+    removed = 0
+    for line in lines:
+        stripped = line.strip()
+        if ORPHAN_FN_LINE_RE.match(stripped) or ORPHAN_FN_BLEED_RE.match(stripped):
+            removed += 1
+            continue
+        kept.append(line)
+    return kept, removed
+
+
+def patch_kalendarz_footnotes() -> int:
+    """Move inline Calendaria-particularia footnote blob into ## Przypisy."""
+    if not KALENDARZ_PATH.exists():
+        return 0
+    text = KALENDARZ_PATH.read_text(encoding="utf-8")
+    if "## Przypisy" in text and "[^15]:" in text:
+        return 0
+    lines = text.splitlines()
+    fixed: list[str] = []
+    moved = 0
+    fn_def = (
+        "[^15]: Por. Św. Kongr. Kultu Bożego, Instr. Calendaria particularia, "
+        "24 czerwca 1970: AAS 62 (1970) 651-663."
+    )
+    for line in lines:
+        if KALENDARZ_INLINE_FN_RE.match(line.strip()):
+            moved += 1
+            before, _sep, after = line.partition(". b)")
+            if after:
+                fixed.append(before.rstrip(". ") + ".")
+                fixed.append("")
+                fixed.append("b)" + after)
+            continue
+        fixed.append(line)
+    if not moved:
+        return 0
+    while fixed and not fixed[-1].strip():
+        fixed.pop()
+    if "## Przypisy" not in "\n".join(fixed):
+        fixed.extend(["", "## Przypisy", "", fn_def])
+    KALENDARZ_PATH.write_text("\n".join(fixed) + "\n", encoding="utf-8")
+    return moved
+
+
+def patch_normy_footnotes() -> int:
+    """Convert inline normy/kalendarz footnote blobs to [^n] refs + Przypisy blocks."""
+    moved = patch_kalendarz_footnotes()
+    if not NORMY_PATH.exists():
+        return moved
+    text = NORMY_PATH.read_text(encoding="utf-8")
+    if "## Przypisy — Pismo apostolskie" in text:
+        return moved
+    lines, removed = _remove_orphan_footnote_lines(text.splitlines())
+    text = "\n".join(lines)
+
+    # §16: attach [^4][^5] to item a), split b)/c)
+    text = re.sub(
+        r"(dniami liturgicznymi)\.\s*\n\s*\n(?:4\. Por\. KL nr 103-104\.\s*\n\s*\n)?"
+        r"5\. Por\. KL nr 111\.\s+b\)",
+        r"\1.[^4][^5]\n\nb)",
+        text,
+    )
+    text = re.sub(
+        r"(dniami liturgicznymi)\.\s*\n\s*4\. Por\. KL nr 103-104\.\s*\n\s*"
+        r"5\. Por\. KL nr 111\.\s+b\)",
+        r"\1.[^4][^5]\n\nb)",
+        text,
+    )
+    if "dniami liturgicznymi." in text and "[^4][^5]" not in text:
+        text = text.replace(
+            "dniami liturgicznymi.",
+            "dniami liturgicznymi.[^4][^5]",
+            1,
+        )
+
+    # Remove mid-body footnote bleed after §25
+    text = re.sub(
+        r"\(por\. nr 7\)\.\s+ty 1966, II, § 3: AAS 58 \(1966\) 184\.\s*",
+        "(por. nr 7).\n\n",
+        text,
+    )
+
+    # Fix date ranges mis-converted to footnote refs
+    text = re.sub(
+        r"między \[\^2\] a (\d+) stycznia",
+        r"między 2 a \1 stycznia",
+        text,
+    )
+    text = re.sub(
+        r"dni od \[\^17\] do",
+        "dni od 17 do",
+        text,
+    )
+
+    # Strip errant footnote markers from headings
+    text = re.sub(
+        r"^(#{1,3}\s+.+?)\[\^(?:3|4|8|17)\]\s*$",
+        r"\1",
+        text,
+        flags=re.M,
+    )
+
+    # Remove zakonnym footnote bleed on §9
+    text = re.sub(r"(zakonnym)\[\^2\]", r"\1", text)
+
+    # Split §9 / §10 merged line
+    text = re.sub(
+        r"(zakonnym)\.\s*\n\s*10\.",
+        r"\1.\n\n10.",
+        text,
+    )
+    text = re.sub(r"(zakonnym)\[\^2\]\s+10\.", r"\1.\n\n10.", text)
+
+    # Detach footnote 3 bleed from §6 item d)
+    text = re.sub(
+        r"3\. Por\. KL nr 106\.\s+d\)",
+        "d)",
+        text,
+    )
+    text = re.sub(
+        r"3\. Por\. KL nr \[\^3\]\.\s+d\)",
+        "d)",
+        text,
+    )
+
+    if removed:
+        moved += removed
+    NORMY_PATH.write_text(text.rstrip() + "\n", encoding="utf-8")
+    return moved
 
 
 def _split_markdown_frontmatter(text: str) -> tuple[str, str]:
@@ -534,10 +713,177 @@ def patch_blogoslawienstwa_heading_order() -> int:
     return fixes
 
 
+LACINA_SKIP_LINE = re.compile(
+    r"^(#{1,6}\s|>\s|\*\*[KW]\.\*\*|---|id:|title:|missal_|pdf_|languages:|section:)"
+)
+LACINA_PAGE_MARKER = re.compile(r"^\d+\*\*$")
+LACINA_PAGE_NUM_MERGE = re.compile(r"^(\d+\*\*)\s+(\d+\.)\s*(.*)$")
+LACINA_PAGE_TEXT_MERGE = re.compile(r"^(\d+\*\*)\s+(.+)$")
+LACINA_TRAILING_PAGE = re.compile(r"^(.+?)\s+(\d+\*\*)\s*$")
+LACINA_GLUED_ITEM = re.compile(r"(.+?[.!?])\s+(\d{1,2})\.\s+(.+)$")
+LACINA_TRAILING_ITEM = re.compile(r"(.+?[.!?])\s+(\d{1,2})\.\s*$")
+LACINA_MID_PAGE_NUM = re.compile(r"^(.+?)\s+(\d+\*\*)\s+(\d+\.)\s*(.*)$")
+LACINA_INLINE_PAGE_TEXT = re.compile(r"(.+?)\s+(\d+\*\*)\s+([A-ZÁÉÍÓÚÀÈÌÒÙÂÊÎÔÛÄËÏÖÜÑ].+)$")
+
+
+def _lacina_should_split_item(num: str, rest: str) -> bool:
+    """Heuristic: ordo step numbers vs. OCR noise in Latin ordo files."""
+    try:
+        value = int(num)
+    except ValueError:
+        return False
+    if value < 1 or value > 60:
+        return False
+    if not rest:
+        return True
+    # New rubric paragraphs usually start with a capital letter or a label.
+    return bool(re.match(r"[A-ZÁÉÍÓÚÀÈÌÒÙÂÊÎÔÛÄËÏÖÜÑĂĂ]", rest))
+
+
+def _apply_lacina_verse_breaks(line: str) -> list[str]:
+    stripped = line.strip()
+    if not stripped or LACINA_SKIP_LINE.match(stripped) or " * " not in stripped:
+        return [line.rstrip("\n")] if line.endswith("\n") else [line]
+    prefix = ""
+    body = stripped
+    numbered = re.match(r"^(\d+\.\s+)(.*)$", stripped)
+    if numbered:
+        prefix = numbered.group(1)
+        body = numbered.group(2)
+    split_body = VERSE_BREAK_INLINE.sub("\n* ", body)
+    if "\n" not in split_body:
+        return [line.rstrip("\n")] if line.endswith("\n") else [line]
+    parts = split_body.split("\n")
+    out = [prefix + parts[0]] if prefix else [parts[0]]
+    out.extend(parts[1:])
+    return out
+
+
+def _split_lacina_numbered_line(line: str) -> tuple[list[str], int]:
+    """Split one lacina ordo line on page markers and glued step numbers."""
+    stripped = line.strip()
+    if not stripped or LACINA_SKIP_LINE.match(stripped):
+        return [line.rstrip("\n")] if line.endswith("\n") else [line], 0
+
+    splits = 0
+    pieces: list[str] = [stripped]
+
+    def emit(parts: list[str]) -> list[str]:
+        nonlocal splits
+        out: list[str] = []
+        for piece in parts:
+            piece = piece.strip()
+            if not piece:
+                continue
+            match = LACINA_PAGE_NUM_MERGE.match(piece)
+            if match:
+                splits += 1
+                out.append(match.group(1))
+                remainder = match.group(2)
+                if match.group(3):
+                    remainder += " " + match.group(3)
+                out.extend(emit([remainder]))
+                continue
+            match = LACINA_MID_PAGE_NUM.match(piece)
+            if match:
+                splits += 1
+                out.append(match.group(1).rstrip())
+                out.append(match.group(2))
+                remainder = match.group(3)
+                if match.group(4):
+                    remainder += " " + match.group(4)
+                out.extend(emit([remainder]))
+                continue
+            match = LACINA_INLINE_PAGE_TEXT.match(piece)
+            if match:
+                splits += 1
+                out.append(match.group(1).rstrip())
+                out.append(match.group(2))
+                out.extend(emit([match.group(3)]))
+                continue
+            match = LACINA_PAGE_TEXT_MERGE.match(piece)
+            if match and not re.match(r"^\d+\.", match.group(2)):
+                splits += 1
+                out.append(match.group(1))
+                out.extend(emit([match.group(2)]))
+                continue
+            match = LACINA_TRAILING_PAGE.match(piece)
+            if match:
+                splits += 1
+                out.extend(emit([match.group(1)]))
+                out.append(match.group(2))
+                continue
+
+            changed = True
+            while changed:
+                changed = False
+                trailing = LACINA_TRAILING_ITEM.match(piece)
+                if trailing and _lacina_should_split_item(trailing.group(2), ""):
+                    splits += 1
+                    out.append(trailing.group(1))
+                    out.append(f"{trailing.group(2)}.")
+                    changed = False
+                    piece = ""
+                    break
+                glued = LACINA_GLUED_ITEM.match(piece)
+                if glued and _lacina_should_split_item(glued.group(2), glued.group(3)):
+                    splits += 1
+                    out.append(glued.group(1))
+                    piece = f"{glued.group(2)}. {glued.group(3)}"
+                    changed = True
+                    continue
+                out.append(piece)
+                piece = ""
+        return out
+
+    result = emit(pieces)
+    expanded: list[str] = []
+    for piece in result:
+        expanded.extend(_apply_lacina_verse_breaks(piece))
+    return expanded, splits
+
+
+def patch_lacina_numbering() -> tuple[int, int]:
+    """Split merged ordo step numbers and page markers in Latin ordo files."""
+    paths = [
+        CONTENT / "14-lacina" / "01-ordo-cum-populo.md",
+        CONTENT / "14-lacina" / "02-ordo-sine-populo.md",
+    ]
+    files_changed = 0
+    splits_total = 0
+    for path in paths:
+        if not path.exists():
+            continue
+        original = path.read_text(encoding="utf-8")
+        frontmatter, content = _split_markdown_frontmatter(original)
+        out_lines: list[str] = []
+        file_splits = 0
+        for _ in range(6):
+            round_splits = 0
+            out_lines = []
+            for line in content.splitlines():
+                split_lines, n = _split_lacina_numbered_line(line)
+                round_splits += n
+                out_lines.extend(split_lines)
+            file_splits += round_splits
+            content = "\n".join(out_lines)
+            if round_splits == 0:
+                break
+        updated_body = content
+        if updated_body and not updated_body.endswith("\n"):
+            updated_body += "\n"
+        updated = frontmatter + updated_body
+        if updated != original:
+            path.write_text(updated, encoding="utf-8")
+            files_changed += 1
+            splits_total += file_splits
+    return files_changed, splits_total
+
+
 def patch_ordo_missal_formatting() -> tuple[int, int]:
     """Fix PUA cross glyphs, verse-break spacing, and orphan K./W. lines in Ordo."""
     paths = sorted((CONTENT / "05-ordo-missae").glob("*.md"))
-    paths.extend(sorted((CONTENT / "12-lacina").glob("*.md")))
+    paths.extend(sorted((CONTENT / "14-lacina").glob("*.md")))
     files_changed = 0
     fixes = 0
     for path in paths:
@@ -583,7 +929,7 @@ def patch_ordo_files() -> None:
         text = text.replace("\n\nwyznanie wiary.\n", "\n")
         msza.write_text(text, encoding="utf-8")
 
-    zmarli = CONTENT / "10-msze-za-zmarlych.md"
+    zmarli = CONTENT / CONTENT_PATHS["zmarli"]
     if zmarli.exists():
         text = zmarli.read_text(encoding="utf-8")
         text = re.sub(
@@ -605,6 +951,34 @@ def patch_ordo_files() -> None:
         text = re.sub(r"\s+Dla niektórych kościołów\s+\d+\"\s*", "\n\n### ", text)
         text = re.sub(r"\s+(\d{3})\"\s*(?=[A-ZŚ])", " ", text)
         zmarli.write_text(text, encoding="utf-8")
+
+
+def patch_owmr_paragraph_structure() -> tuple[int, int]:
+    """Split merged OWMR numbered paragraphs and restore missing chapter ## titles."""
+    files_changed = 0
+    splits_total = 0
+    for path in sorted((CONTENT / "01-owmr").glob("*.md")):
+        original = path.read_text(encoding="utf-8")
+        marker = "### Przypisy"
+        if marker in original:
+            head, tail = original.split(marker, 1)
+            przypisy = marker + tail
+        else:
+            head, przypisy = original, ""
+
+        body_lines = head.splitlines()
+        split_lines = split_merged_owmr_paragraphs(body_lines)
+        splits_total += max(0, len(split_lines) - len(body_lines))
+        head = "\n".join(split_lines)
+        if przypisy:
+            head = head.rstrip() + "\n\n" + przypisy.lstrip("\n")
+        else:
+            head = head.rstrip() + "\n"
+
+        if head != original:
+            path.write_text(head, encoding="utf-8")
+            files_changed += 1
+    return files_changed, splits_total
 
 
 def patch_owmr_body_fixes() -> None:
@@ -689,6 +1063,18 @@ def patch_00_wstep(path: Path) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def fix_merged_footnote_definitions() -> int:
+    """Split lines with multiple [^N]: footnote definitions onto separate lines."""
+    fixed_files = 0
+    for path in sorted(CONTENT.rglob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        updated, changes = fix_merged_footnote_definitions_in_text(text)
+        if changes:
+            path.write_text(updated, encoding="utf-8")
+            fixed_files += 1
+    return fixed_files
+
+
 def patch_all_footnote_format() -> None:
     """Ensure OWMR chapter files use [^n] refs and [^n]: definitions."""
     for path in sorted((CONTENT / "01-owmr").glob("rozdzial-*.md")):
@@ -732,6 +1118,131 @@ TOC_MAJOR = {
     "MSZE ZA ZMARŁYCH",
     "MSZE DLA NIEKTÓRYCH KOŚCIOŁÓW",
     "DODATEK",
+    "ORDO MISSAE (łacina)",
+}
+TOC_OWMR_INTRO = "Ogólne wprowadzenie do Mszału rzymskiego"
+TOC_OWMR_MAJOR = "OGÓLNE WPROWADZENIE DO MSZAŁU RZYMSKIEGO"
+TOC_NORMY_HEADER = "Ogólne normy roku liturgicznego i kalendarza"
+TOC_NORMY_MAJOR = "OGÓLNE NORMY ROKU LITURGICZNEGO I KALENDARZ"
+ROZDZIAL_RE = re.compile(r"^Rozdział\s+", re.I)
+ROMAN_SECTION_RE = re.compile(r"^[IVX]+\.?\s+")
+TOC_NUMBERED_ENTRY_RE = re.compile(r"^\d+\.\s+")
+
+TOC_MAJOR_LINKS = {
+    "DOKUMENTY WSTĘPNE": "../00-wstep/01-wstep.md",
+    "MSZE ROKU LITURGICZNEGO": "../04-msze-czasu/00-index.md",
+    "OBRZĘDY MSZY ŚWIĘTEJ": "../05-ordo-missae/00-index.md",
+    "MSZE WŁASNE O ŚWIĘTYCH": "../06-sanctorum/00-index.md",
+    "MSZE WSPÓLNE": "../07-msze-wspolne/00-index.md",
+    "MSZE OBRZĘDOWE": "../08-msze-obrzedowe/00-index.md",
+    "MSZE I MODLITWY W RÓŻNYCH POTRZEBACH": "../09-msze-okolicznosciowe/00-index.md",
+    "MSZE WOTYWNE": "../10-msze-wotywne/00-index.md",
+    "MSZE ZA ZMARŁYCH": "../11-msze-za-zmarlych/00-index.md",
+    "MSZE DLA NIEKTÓRYCH KOŚCIOŁÓW": "../12-msze-dla-kosciolow/00-index.md",
+    "DODATEK": "../13-dodatek/00-index.md",
+    "ORDO MISSAE (łacina)": "../14-lacina/00-index.md",
+}
+
+OWMR_ROZDZIAL_PATHS = {
+    "I": "../01-owmr/02-rozdzial-i.md",
+    "II": "../01-owmr/03-rozdzial-ii.md",
+    "III": "../01-owmr/04-rozdzial-iii.md",
+    "IV": "../01-owmr/05-rozdzial-iv.md",
+    "V": "../01-owmr/06-rozdzial-v.md",
+    "VI": "../01-owmr/07-rozdzial-vi.md",
+    "VII": "../01-owmr/08-rozdzial-vii.md",
+    "VIII": "../01-owmr/09-rozdzial-viii.md",
+}
+
+TOC_TEMPORAL_LINKS = {
+    "Okres Adwentu": "../04-msze-czasu/01-adwent.md",
+    "Okres Narodzenia Pańskiego": "../04-msze-czasu/02-narodzenie-i-oktawa.md",
+    "Okres zwykły przed Wielkim Postem": "../04-msze-czasu/03-okres-zwykly-przed-postem.md",
+    "Okres Wielkiego Postu": "../04-msze-czasu/04-wielki-post.md",
+    "Wielki Tydzień": "../04-msze-czasu/05-wielki-tydzien.md",
+    "Święte Triduum Paschalne": "../04-msze-czasu/06-triduum-paschalne.md",
+    "Okres Wielkanocny": "../04-msze-czasu/07-okres-wielkanocny.md",
+    "Okres Zwykły": "../04-msze-czasu/08-okres-zwykly-po-zeslane.md",
+    "Uroczystości Pańskie w Okresie Zwykłym": "../04-msze-czasu/09-uroczystosci-ruchome.md",
+}
+
+TOC_MONTH_LINKS = {
+    "Styczeń": "../06-sanctorum/01-styczen.md",
+    "Luty": "../06-sanctorum/02-luty.md",
+    "Marzec": "../06-sanctorum/03-marzec.md",
+    "Kwiecień": "../06-sanctorum/04-kwiecien.md",
+    "Maj": "../06-sanctorum/05-maj.md",
+    "Czerwiec": "../06-sanctorum/06-czerwiec.md",
+    "Lipiec": "../06-sanctorum/07-lipiec.md",
+    "Sierpień": "../06-sanctorum/08-sierpien.md",
+    "Wrzesień": "../06-sanctorum/09-wrzesien.md",
+    "Październik": "../06-sanctorum/10-pazdziernik.md",
+    "Listopad": "../06-sanctorum/11-listopad.md",
+    "Grudzień": "../06-sanctorum/12-grudzien.md",
+}
+
+TOC_COMMUNE_LINKS = {
+    "I": "../07-msze-wspolne/01-poswiecenie-kosciola.md",
+    "II": "../07-msze-wspolne/02-maryja-panna.md",
+    "III": "../07-msze-wspolne/03-meczennicy.md",
+    "IV": "../07-msze-wspolne/04-pasterze.md",
+    "V": "../07-msze-wspolne/05-doktorzy.md",
+    "VI": "../07-msze-wspolne/06-dziewice.md",
+    "VII": "../07-msze-wspolne/07-swieci-i-antyfony.md",
+}
+
+TOC_OBRZEDOWE_LINKS = {
+    "I": "../08-msze-obrzedowe/01-sakramenty-wtajemniczenia.md",
+    "II": "../08-msze-obrzedowe/02-swiecenia.md",
+    "III": "../08-msze-obrzedowe/03-wiatyk.md",
+    "IV": "../08-msze-obrzedowe/04-malzonkowie.md",
+    "V": "../08-msze-obrzedowe/05-blogoslawienstwo-opata.md",
+    "VI": "../08-msze-obrzedowe/06-konsekracja-dziewic.md",
+    "VII": "../08-msze-obrzedowe/07-sluby-zakonne.md",
+    "VIII": "../08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza.md",
+}
+
+TOC_OKOLICZNOSCI_LINKS = {
+    "I": "../09-msze-okolicznosciowe/01-zycie-kosciola.md",
+    "II": "../09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md",
+    "III": "../09-msze-okolicznosciowe/03-zycie-publiczne.md",
+    "VI": "../09-msze-okolicznosciowe/04-potrzeby-szczegolne.md",
+}
+
+TOC_ZMARLI_LINKS = {
+    "I": "../11-msze-za-zmarlych/01-msze-pogrzebowe.md",
+    "II": "../11-msze-za-zmarlych/02-rocznica-smierci.md",
+    "III": "../11-msze-za-zmarlych/03-wspomnienia-zmarlych.md",
+    "IV": "../11-msze-za-zmarlych/04-modlitwy-za-zmarlych.md",
+    "V": "../11-msze-za-zmarlych/05-pogrzeby-dzieci.md",
+}
+
+TOC_ORDO_LINKS = (
+    ("Obrzędy Mszy świętej z ludem", "../05-ordo-missae/01-obrzedy-wstepne-i-slowo.md"),
+    ("Prefacje", "../05-ordo-missae/02-prefacje-czytane.md"),
+    ("Prefacje śpiewane", "../05-ordo-missae/03-prefacje-spiewane.md"),
+    ("Pierwsza Modlitwa eucharystyczna", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Modlitwa eucharystyczna o tajemnicy pojednania", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Modlitwy eucharystyczne w Mszach z udziałem dzieci", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Modlitwa eucharystyczna w Mszy z udziałem dzieci", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Obrzędy Komunii", "../05-ordo-missae/05-obrzedy-komunii-i-zakonczenia.md"),
+    ("Obrzędy Mszy świętej bez ludu", "../05-ordo-missae/06-msza-bez-ludu.md"),
+    ("Uroczyste błogosławieństwa", "../05-ordo-missae/07-uroczyste-blogoslawienstwa.md"),
+    ("Modlitwy nad ludem", "../05-ordo-missae/07-uroczyste-blogoslawienstwa.md"),
+)
+
+TOC_DODATEK_LINKS = {
+    "Obrzęd poświęcenia wody": "../13-dodatek/01-poswiecenie-wody.md",
+    "Upoważnienie do jednorazowego rozdawania Komunii": "../13-dodatek/02-upowaznienie-komunii.md",
+    "Melodie mszalne": "../13-dodatek/03-melodie-mszalne.md",
+    "Melodie do wyboru": "../13-dodatek/04-melodie-do-wyboru.md",
+    "Alfabetyczny skorowidz dni liturgicznych": "../13-dodatek/05-skorowidz.md",
+    "Wykaz prefacji": "../13-dodatek/06-wykaz-prefacji.md",
+}
+
+TOC_LACINA_LINKS = {
+    "Ordo Missae cum populo": "../14-lacina/01-ordo-cum-populo.md",
+    "Ordo Missae sine populo": "../14-lacina/02-ordo-sine-populo.md",
 }
 
 
@@ -744,8 +1255,11 @@ def _toc_clean_title(title: str) -> str:
 def _toc_page_ref(page: str) -> str:
     page = page.strip()
     if len(page) >= 2 and page[0] in "[(" and page[-1] in "])":
-        return f"s. {page[1:-1]}"
-    return f"s. {page}"
+        inner = page[1:-1]
+    else:
+        inner = page
+    inner = re.sub(r'[\u201d"]+$', "", inner)
+    return f"s. {inner}"
 
 
 def _toc_parse_entry(line: str) -> tuple[str, str] | None:
@@ -772,16 +1286,404 @@ def _toc_is_subsection(line: str) -> bool:
     return bool(re.match(r"^[IVX]+\.?\s+", s))
 
 
-def _toc_heading_level(heading: str) -> str:
-    """Roman-numeral subsections (###); letter subsections A./B. (####)."""
-    if TOC_LETTER_SUB_RE.match(heading):
+def _toc_normalize_title(title: str) -> str:
+    title = re.sub(r"^IV\s+Ołtarz", "IV. Ołtarz", title)
+    title = re.sub(r"^Rozdział VIII\s+", "Rozdział VIII: ", title)
+    if title == "Wstęp.":
+        return "Wstęp"
+    return title.rstrip(".")
+
+
+def _toc_entry_title(s: str) -> str:
+    entry = _toc_parse_entry(s)
+    if entry:
+        return _toc_normalize_title(entry[0])
+    return _toc_normalize_title(s.rstrip(":"))
+
+
+TOC_BODY_LINK_RE = re.compile(
+    r"^((?:(?:#{2,4})\s+|-\s+)?)\[([^\]]+)\]\((\.\./[^)]+)\)(.*)$"
+)
+TOC_LINK_PRIORITIES = {"##": 4, "###": 3, "####": 2, "-": 1}
+
+
+def _toc_line_link_level(line: str) -> str | None:
+    if line.startswith("## "):
+        return "##"
+    if line.startswith("### "):
+        return "###"
+    if line.startswith("#### "):
         return "####"
-    return "###"
+    if line.startswith("- ") or TOC_BODY_LINK_RE.match(line):
+        return "-"
+    return None
+
+
+def _toc_dedupe_links(body: list[str]) -> tuple[list[str], int, list[str]]:
+    """Keep one markdown link per relative target path (higher heading wins)."""
+    winners: dict[str, tuple[int, int]] = {}
+    for index, line in enumerate(body):
+        match = TOC_BODY_LINK_RE.match(line)
+        if not match:
+            continue
+        path = match.group(3)
+        level = _toc_line_link_level(line)
+        if not level:
+            continue
+        priority = TOC_LINK_PRIORITIES[level]
+        current = winners.get(path)
+        if current is None or priority > current[0] or (
+            priority == current[0] and index < current[1]
+        ):
+            winners[path] = (priority, index)
+
+    deduped: list[str] = []
+    removed = 0
+    dup_files: set[str] = set()
+    for index, line in enumerate(body):
+        match = TOC_BODY_LINK_RE.match(line)
+        if not match:
+            deduped.append(line)
+            continue
+        prefix, text, path, suffix = match.groups()
+        if winners.get(path, (-1, -1))[1] != index:
+            deduped.append(f"{prefix}{text}{suffix}")
+            removed += 1
+            dup_files.add(path)
+            continue
+        deduped.append(line)
+
+    return deduped, removed, sorted(dup_files)
+
+
+def _toc_md_link(text: str, target: str | None) -> str:
+    if not target:
+        return text
+    return f"[{text}]({target})"
+
+
+def _toc_heading_with_page(title: str, page: str, level: str, target: str | None = None) -> str:
+    norm = _toc_normalize_title(title)
+    return f"{level} {_toc_md_link(norm, target)} ({page})"
+
+
+def _toc_roman_prefix(text: str) -> str | None:
+    match = re.match(r"^([IVXLC]+)\.?\s+", text)
+    return match.group(1) if match else None
+
+
+def _toc_votive_path(norm: str) -> str:
+    match = re.match(r"^(\d+)\.", norm)
+    if not match:
+        return "../10-msze-wotywne/00-index.md"
+    number = int(match.group(1))
+    if number <= 10:
+        return "../10-msze-wotywne/01-chrystus-i-tajemnice.md"
+    if number <= 14:
+        return "../10-msze-wotywne/02-maryja-panna.md"
+    if number <= 16:
+        return "../10-msze-wotywne/03-anioly-i-jozef.md"
+    if number <= 21:
+        return "../10-msze-wotywne/04-apostolowie.md"
+    return "../10-msze-wotywne/05-swieci-i-milosierdzie.md"
+
+
+def _toc_resolve_path(s: str, state: dict) -> str | None:
+    norm = _toc_entry_title(s)
+    major = state.get("major", "")
+
+    if _toc_is_major(s):
+        return TOC_MAJOR_LINKS.get(s.rstrip(":"))
+
+    if s == f"{TOC_OWMR_INTRO}:":
+        return "../01-owmr/01-wstep.md"
+
+    if norm == "Wstęp":
+        return "../01-owmr/01-wstep.md"
+
+    roz_match = re.match(r"^Rozdział\s+([IVXLC]+)", norm, re.I)
+    if roz_match:
+        if state.get("in_normy"):
+            return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+        return OWMR_ROZDZIAL_PATHS.get(roz_match.group(1).upper())
+
+    if norm.startswith(TOC_NORMY_HEADER):
+        return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+
+    if norm.startswith("Pismo Apostolskie"):
+        return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+
+    if "Tabela pierwszeństwa" in norm:
+        return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+
+    if norm == "Kalendarz diecezji polskich":
+        return "../03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md"
+
+    if "Tabela świąt ruchomych" in norm:
+        return "../03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md"
+
+    if major == "DOKUMENTY WSTĘPNE" and not state.get("in_owmr_intro"):
+        if any(norm.startswith(prefix) for prefix in ("Dekret", "Konstytucja")):
+            return "../00-wstep/01-wstep.md"
+
+    if major == "MSZE ROKU LITURGICZNEGO":
+        for key, path in TOC_TEMPORAL_LINKS.items():
+            if norm.startswith(key):
+                return path
+
+    if major == "OBRZĘDY MSZY ŚWIĘTEJ":
+        for key, path in TOC_ORDO_LINKS:
+            if norm.startswith(key):
+                return path
+
+    if major == "MSZE WŁASNE O ŚWIĘTYCH":
+        return TOC_MONTH_LINKS.get(norm)
+
+    if major == "MSZE WSPÓLNE":
+        roman = _toc_roman_prefix(norm)
+        if roman and roman in TOC_COMMUNE_LINKS:
+            return TOC_COMMUNE_LINKS[roman]
+
+    if major == "MSZE OBRZĘDOWE":
+        roman = _toc_roman_prefix(norm)
+        if roman and roman in TOC_OBRZEDOWE_LINKS:
+            return TOC_OBRZEDOWE_LINKS[roman]
+
+    if major == "MSZE I MODLITWY W RÓŻNYCH POTRZEBACH":
+        roman = _toc_roman_prefix(norm)
+        if roman and roman in TOC_OKOLICZNOSCI_LINKS:
+            return TOC_OKOLICZNOSCI_LINKS[roman]
+
+    if major == "MSZE WOTYWNE":
+        return _toc_votive_path(norm)
+
+    if major == "MSZE ZA ZMARŁYCH":
+        roman = _toc_roman_prefix(norm)
+        if roman and roman in TOC_ZMARLI_LINKS:
+            return TOC_ZMARLI_LINKS[roman]
+        return state.get("current_file")
+
+    if major == "MSZE DLA NIEKTÓRYCH KOŚCIOŁÓW":
+        if norm.startswith("Najświętszej") or norm.startswith("Katarzyny") or norm.startswith("Wincentego"):
+            return "../12-msze-dla-kosciolow/01-dla-niektorych-kosciolow.md"
+        return "../12-msze-dla-kosciolow/00-index.md"
+
+    if major == "DODATEK":
+        for key, path in TOC_DODATEK_LINKS.items():
+            if norm.startswith(key):
+                return path
+        return "../13-dodatek/00-index.md"
+
+    if major == "ORDO MISSAE (łacina)":
+        for key, path in TOC_LACINA_LINKS.items():
+            if key.lower() in norm.lower():
+                return path
+        return "../14-lacina/00-index.md"
+
+    if s.startswith("Missae pro"):
+        return "../14-lacina/02-ordo-sine-populo.md"
+
+    if (
+        state.get("after_rozdzial")
+        and state.get("in_owmr_intro")
+        and ROMAN_SECTION_RE.match(norm)
+    ):
+        if "okolicznościowe" in norm.lower():
+            return "../09-msze-okolicznosciowe/01-zycie-kosciola.md"
+        if "za zmarłych" in norm.lower():
+            return "../11-msze-za-zmarlych/00-index.md"
+        return state.get("current_rozdzial_file")
+
+    return state.get("current_file")
+
+
+def _toc_store_path(state: dict, path: str | None) -> None:
+    if path:
+        state["current_file"] = path
+
+
+def _toc_skip_link(s: str, state: dict, path: str | None) -> bool:
+    """Suppress links on subsections that share a file with a parent heading."""
+    if not path:
+        return True
+    norm = _toc_entry_title(s)
+    if state.get("in_owmr_intro") and (
+        norm == "Wstęp" or ROMAN_SECTION_RE.match(norm)
+    ):
+        return True
+    if state.get("in_normy") and ROZDZIAL_RE.match(norm):
+        return True
+    return False
+
+
+def _toc_is_roman_chapter(s: str, state: dict) -> bool:
+    """Roman-numeraled divisions that map to their own content files."""
+    norm = _toc_entry_title(s)
+    roman = _toc_roman_prefix(norm)
+    if not roman:
+        return False
+    major = state.get("major", "")
+    if major == "MSZE WSPÓLNE":
+        return roman in TOC_COMMUNE_LINKS
+    if major == "MSZE OBRZĘDOWE":
+        return roman in TOC_OBRZEDOWE_LINKS
+    if major == "MSZE I MODLITWY W RÓŻNYCH POTRZEBACH":
+        return roman in TOC_OKOLICZNOSCI_LINKS
+    if major == "MSZE ZA ZMARŁYCH":
+        return roman in TOC_ZMARLI_LINKS
+    return False
+
+
+def _toc_heading_level(s: str, state: dict) -> str | None:
+    """Return markdown TOC line prefix: ##, ###, ####, -, or None to skip."""
+    if _toc_is_major(s):
+        return "##"
+    if s == f"{TOC_OWMR_INTRO}:":
+        return "###"
+    if s.startswith(TOC_NORMY_HEADER):
+        return "###"
+    if ROZDZIAL_RE.match(s):
+        if state.get("in_normy"):
+            return "-"
+        return "###"
+    if TOC_LETTER_SUB_RE.match(s):
+        return "####"
+    if _toc_is_roman_chapter(s, state):
+        return "###"
+    if (
+        state.get("after_rozdzial")
+        and state.get("in_owmr_intro")
+        and ROMAN_SECTION_RE.match(_toc_entry_title(s))
+    ):
+        return "-"
+    if _toc_is_subsection(s):
+        return "-"
+    if _toc_parse_entry(s):
+        return "-"
+    return None
+
+
+def _toc_render_list_line(norm: str, link_path: str | None, page: str | None = None) -> str:
+    linked = _toc_md_link(norm, link_path)
+    body = f"{linked} ({page})" if page else linked
+    if TOC_NUMBERED_ENTRY_RE.match(norm) or ROMAN_SECTION_RE.match(norm):
+        return body
+    return f"- {body}"
+
+
+def _toc_render_line(s: str, state: dict) -> list[str]:
+    """Assign heading levels and relative file links for the table of contents.
+
+    Duplicate targets are linked on every matching line here; patch_spis_tresci()
+    runs _toc_dedupe_links() afterward so each relative path is linked once
+    (highest heading level wins, then earliest line).
+    """
+    path = _toc_resolve_path(s, state)
+
+    if _toc_is_major(s):
+        major = s.rstrip(":")
+        state["major"] = major
+        state["in_owmr_intro"] = False
+        state["in_normy"] = False
+        state["after_rozdzial"] = False
+        state["current_file"] = path
+        state["current_rozdzial_file"] = None
+        return [f"## {_toc_md_link(major, path)}"]
+
+    if s == f"{TOC_OWMR_INTRO}:":
+        state["in_owmr_intro"] = True
+        state["in_normy"] = False
+        state["after_rozdzial"] = False
+        _toc_store_path(state, path)
+        return [
+            f"## {_toc_md_link(TOC_OWMR_MAJOR, '../01-owmr/00-index.md')}",
+            f"### {_toc_md_link(TOC_OWMR_INTRO, path)}",
+        ]
+
+    if s.startswith(TOC_NORMY_HEADER):
+        state["in_normy"] = True
+        state["in_owmr_intro"] = False
+        state["after_rozdzial"] = False
+        entry = _toc_parse_entry(s)
+        _toc_store_path(state, path)
+        lines = [
+            f"## {_toc_md_link(TOC_NORMY_MAJOR, '../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md')}",
+        ]
+        if entry:
+            title, page = entry
+            lines.append(_toc_heading_with_page(title, page, "###", path))
+        else:
+            lines.append(f"### {_toc_md_link(TOC_NORMY_HEADER, path)}")
+        return lines
+
+    if ROZDZIAL_RE.match(s):
+        entry = _toc_parse_entry(s)
+        state["after_rozdzial"] = state["in_owmr_intro"] or state["in_normy"]
+        if path and state["in_owmr_intro"]:
+            state["current_rozdzial_file"] = path
+        _toc_store_path(state, path)
+        level = _toc_heading_level(s, state)
+        if entry:
+            title, page = entry
+            norm = _toc_normalize_title(title)
+            link_path = None if _toc_skip_link(s, state, path) else path
+            if level == "-":
+                return [_toc_render_list_line(norm, link_path, page)]
+            return [_toc_heading_with_page(title, page, level or "###", link_path)]
+        heading = _toc_normalize_title(s)
+        link_path = None if _toc_skip_link(s, state, path) else path
+        if level == "-":
+            return [_toc_render_list_line(heading, link_path)]
+        return [f"### {_toc_md_link(heading, link_path)}"]
+
+    level = _toc_heading_level(s, state)
+    if level is None:
+        if s.startswith("Missae pro"):
+            link_path = path or "../13-dodatek/00-index.md"
+            return [f"- {_toc_md_link(s, link_path)}"]
+        return []
+
+    if level == "####":
+        heading = s.rstrip(":")
+        link_path = path or state.get("current_file")
+        _toc_store_path(state, link_path)
+        return [f"#### {_toc_md_link(heading, link_path)}"]
+
+    if level == "###" and _toc_is_roman_chapter(s, state):
+        heading = _toc_normalize_title(s.rstrip(":"))
+        link_path = path or state.get("current_file")
+        _toc_store_path(state, link_path)
+        return [f"### {_toc_md_link(heading, link_path)}"]
+
+    entry = _toc_parse_entry(s)
+    if entry:
+        title, page = entry
+        norm = _toc_normalize_title(title)
+        if norm.startswith("Pismo Apostolskie"):
+            state["in_owmr_intro"] = False
+            state["after_rozdzial"] = False
+        link_path = path or state.get("current_file")
+        _toc_store_path(state, link_path)
+        if state["in_owmr_intro"] and norm == "Wstęp":
+            state["after_rozdzial"] = False
+        if _toc_skip_link(s, state, link_path):
+            link_path = None
+        return [_toc_render_list_line(norm, link_path, page)]
+
+    if _toc_is_subsection(s):
+        heading = _toc_normalize_title(s.rstrip(":"))
+        link_path = path or state.get("current_file")
+        _toc_store_path(state, link_path)
+        if _toc_skip_link(s, state, link_path):
+            link_path = None
+        return [_toc_render_list_line(heading, link_path)]
+
+    return []
 
 
 def patch_spis_tresci() -> None:
     """Rebuild table of contents from PDF pages 1321-1328 (manual QA format)."""
-    path = CONTENT / "99-spis-tresci.md"
+    path = CONTENT / CONTENT_PATHS["spis"]
     doc = fitz.open(str(PDF_PATH))
     raw_lines: list[str] = []
     for pdf_page in range(1320, 1328):
@@ -825,31 +1727,27 @@ def patch_spis_tresci() -> None:
     if buf:
         merged.append(buf)
 
-    body: list[str] = ["# Spis treści"]
+    body: list[str] = ["# SPIS TREŚCI"]
+    state: dict = {
+        "major": "",
+        "in_owmr_intro": False,
+        "in_normy": False,
+        "after_rozdzial": False,
+        "current_file": None,
+        "current_rozdzial_file": None,
+    }
     for line in merged:
-        s = line.strip()
-        if _toc_is_major(s):
-            if len(body) > 1:
-                body.append("")
-            body.append(f"## {s.rstrip(':')}")
+        rendered = _toc_render_line(line.strip(), state)
+        if not rendered:
             continue
-        if s == "Ogólne wprowadzenie do Mszału rzymskiego:":
-            body.append("### Ogólne wprowadzenie do Mszału rzymskiego")
-            continue
-        if _toc_is_subsection(s):
-            heading = s.rstrip(":")
-            body.append(f"{_toc_heading_level(heading)} {heading}")
-            continue
-        entry = _toc_parse_entry(s)
-        if entry:
-            title, page = entry
-            body.append(f"- {title} ({page})")
-            continue
-        if s.startswith("Missae pro"):
-            body.append(f"- {s}")
+        if rendered[0].startswith("## ") and len(body) > 1:
+            body.append("")
+        body.extend(rendered)
+
+    body, _, _ = _toc_dedupe_links(body)
 
     frontmatter = """---
-id: 99-spis-tresci
+id: 99-spis-tresci/01-spis-tresci
 title: Spis treści
 missal_pages: []
 pdf_pages:
@@ -862,6 +1760,252 @@ section: index
 
 """
     path.write_text(frontmatter + "\n".join(body).rstrip() + "\n", encoding="utf-8")
+
+
+SPLIT_HEADING_PREFIXES = (
+    "04-msze-czasu/",
+    "05-ordo-missae/",
+    "06-sanctorum/",
+    "07-msze-wspolne/",
+    "08-msze-obrzedowe/",
+    "09-msze-okolicznosciowe/",
+    "10-msze-wotywne/",
+    "11-msze-za-zmarlych/",
+    "12-msze-dla-kosciolow/",
+    "13-dodatek/",
+)
+HEADING_LINE_RE = re.compile(r"^(#{1,6})\s+(.+)$")
+FN_DEF_RE = re.compile(r"^\[\^\d+\]:")
+WEEKDAYS = frozenset({"PONIEDZIAŁEK", "WTOREK", "ŚRODA", "CZWARTEK", "PIĄTEK", "SOBOTA"})
+TITLE_BODY_SPLIT_RE = re.compile(
+    r"^((?:[A-ZĄĆĘŁŃÓŚŹŻ0-9][A-ZĄĆĘŁŃÓŚŹŻ0-9 .,\-–—\[\]()/]*?))\s+([A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż].*)$"
+)
+OWMR_PARAGRAPH_RE = re.compile(r"^\d+\.\s+[a-ząćęłńóśźż]")
+INCOMPLETE_HEADING_END = re.compile(
+    r"\b(W|NA|ZA|PO|PRZY|I|LUB|ALBO|O|DO|OD|DLA|Z|ZE|,)\s*$",
+    re.I,
+)
+HEADING_MASS_PARTS = {name.upper() for name in MASS_PARTS} | {
+    part.upper() for part in MASS_PARTS.values()
+}
+HEADING_MASS_PARTS |= {
+    "ŁACINA",
+    "PRZYPISY",
+    "ANTYFONA NA WEJŚCIE",
+    "ANTYFONA NA KOMUNIĘ",
+    "MODLITWA NAD DARAMI",
+    "MODLITWA PO KOMUNII",
+}
+
+
+def _uppercase_ratio(text: str) -> float:
+    letters = [c for c in text if c.isalpha()]
+    if not letters:
+        return 0.0
+    return sum(1 for c in letters if c.isupper()) / len(letters)
+
+
+def _split_title_body(line: str) -> tuple[str, str | None]:
+    """Split 'ALL CAPS TITLE Body sentence…' into title and body."""
+    stripped = line.strip()
+    match = TITLE_BODY_SPLIT_RE.match(stripped)
+    if not match:
+        return stripped, None
+    title = match.group(1).strip()
+    body = match.group(2).strip()
+    if len(title) < 5 or _uppercase_ratio(title) < 0.75:
+        return stripped, None
+    return title, body
+
+
+def _is_pure_caps_fragment(text: str) -> bool:
+    title_part, body = _split_title_body(text)
+    fragment = title_part if body else text.strip()
+    return _uppercase_ratio(fragment) >= 0.9 and len(fragment) <= 80
+
+
+def _heading_looks_incomplete(text: str) -> bool:
+    stripped = text.strip()
+    upper = stripped.upper()
+    if upper in WEEKDAYS:
+        return True
+    if upper in {"UROCZYSTOŚĆ", "WSPOMNIENIE", "MSZA WOTYWNA"}:
+        return True
+    if INCOMPLETE_HEADING_END.search(stripped):
+        return True
+    if re.match(r"^PREFACJA ", stripped, re.I) and stripped.rstrip().endswith(","):
+        return True
+    if re.match(r"^\d+\.\s+MODLITWA EUCHARYSTYCZNA$", stripped, re.I):
+        return True
+    if upper == "WSPOMNIENIE TAJEMNICY DNIA":
+        return True
+    if re.match(r"^WIELKI CZWARTEK", stripped, re.I) and "WIECZORNA" not in upper:
+        return True
+    if re.match(r"^[IVX]+\.\s+MSZE", stripped, re.I) and not re.search(
+        r"\b(MĘŻCZYZNACH|KOBIETACH|MAŁŻONKÓW)\b", upper
+    ):
+        return False
+    return False
+
+
+def _is_title_fragment(text: str) -> bool:
+    text = text.strip()
+    if not text or OWMR_PARAGRAPH_RE.match(text):
+        return False
+    if re.match(r"^(LUB|ALBO)\b", text, re.I):
+        return True
+    title_part, body = _split_title_body(text)
+    if body:
+        return len(title_part) >= 3 and _uppercase_ratio(title_part) >= 0.75
+    if len(text) > 120:
+        return False
+    if _uppercase_ratio(text) >= 0.85:
+        return True
+    if re.match(r"^[A-Z]\.\s+", text) and _uppercase_ratio(text) >= 0.7 and len(text) <= 80:
+        return True
+    return False
+
+
+def _is_mass_part_heading(text: str) -> bool:
+    stripped = text.strip()
+    upper = stripped.upper()
+    if upper in HEADING_MASS_PARTS or upper == "ŁACINA":
+        return True
+    return stripped in MASS_PARTS.values()
+
+
+def _should_merge_heading_continuation(heading_text: str, cont: str) -> bool:
+    cont = cont.strip()
+    if _is_mass_part_heading(heading_text):
+        return False
+    if cont[0].islower() or re.match(r"^Albo\b", cont):
+        return False
+    if cont.startswith((">", "**", "-", "*", "`")):
+        return False
+    if cont.upper() in HEADING_MASS_PARTS:
+        return False
+    if not _is_title_fragment(cont):
+        return False
+    if re.match(r"^(LUB|ALBO)\b", cont, re.I):
+        return True
+    if heading_text.strip().upper() in WEEKDAYS and "TYGODN" in cont.upper():
+        return True
+    title_part, _body = _split_title_body(cont)
+    if re.match(r"^\d+\.\s+", title_part):
+        return False
+    if _heading_looks_incomplete(heading_text) or _is_pure_caps_fragment(cont):
+        return True
+    if re.match(r"^[A-Z]\.\s+", title_part) and re.match(r"^[IVX]+\.", heading_text):
+        return True
+    return False
+
+
+def _promote_split_continuation(heading_text: str, cont: str) -> str | None:
+    cont = cont.strip()
+    title_part, body = _split_title_body(cont)
+    if re.match(r"^\d+\.\s+", title_part):
+        if len(title_part) > 90 or _uppercase_ratio(title_part) < 0.65:
+            return None
+        if OWMR_PARAGRAPH_RE.match(cont) or len(title_part.split()) > 12:
+            return None
+        return f"## {title_part}"
+    if re.match(r"^[A-Z]\.\s+", title_part) and re.match(r"^[IVX]+\.", heading_text):
+        if len(title_part) > 80:
+            return None
+        return f"### {title_part}"
+    return None
+
+
+def merge_split_heading_lines(
+    lines: list[str],
+) -> tuple[list[str], list[tuple[str, str, str]]]:
+    """Merge or promote heading lines split across a blank line by PDF extraction."""
+    out: list[str] = []
+    changes: list[tuple[str, str, str]] = []
+    idx = 0
+    while idx < len(lines):
+        line = lines[idx]
+        match = HEADING_LINE_RE.match(line)
+        if not match:
+            out.append(line)
+            idx += 1
+            continue
+
+        level, heading_text = match.group(1), match.group(2)
+        if heading_text.strip().upper() == "PRZYPISY":
+            out.append(line)
+            idx += 1
+            continue
+
+        j = idx + 1
+        while j < len(lines) and not lines[j].strip():
+            j += 1
+
+        if j < len(lines) and not HEADING_LINE_RE.match(lines[j]):
+            cont = lines[j].strip()
+            if _should_merge_heading_continuation(heading_text, cont):
+                title_part, body = _split_title_body(cont)
+                merged = f"{level} {heading_text} {title_part}".strip()
+                out.append(merged)
+                changes.append(("merge", heading_text, f"{heading_text} {title_part}"))
+                if body:
+                    out.append("")
+                    out.append(body)
+                idx = j + 1
+                continue
+
+            promoted = _promote_split_continuation(heading_text, cont)
+            if promoted:
+                out.append(line)
+                out.append("")
+                out.append(promoted)
+                title_part, body = _split_title_body(cont)
+                if body:
+                    out.append("")
+                    out.append(body)
+                changes.append(("promote", title_part, promoted))
+                idx = j + 1
+                continue
+
+        out.append(line)
+        idx += 1
+
+    return out, changes
+
+
+def _split_heading_target(path: Path) -> bool:
+    rel = path.relative_to(CONTENT).as_posix()
+    if "/" not in rel or path.name == "00-index.md":
+        return False
+    return rel.startswith(SPLIT_HEADING_PREFIXES)
+
+
+def patch_split_headings() -> tuple[int, int, list[tuple[str, list[tuple[str, str, str]]]]]:
+    """Fix headings whose titles were split onto the following line."""
+    files_changed = 0
+    total_fixes = 0
+    all_changes: list[tuple[str, list[tuple[str, str, str]]]] = []
+    for path in sorted(CONTENT.rglob("*.md")):
+        if not _split_heading_target(path):
+            continue
+        text = path.read_text(encoding="utf-8")
+        if not text.startswith("---"):
+            continue
+        fm_end = text.index("---", 3) + 3
+        frontmatter = text[:fm_end]
+        body = text[fm_end:].lstrip("\n")
+        new_lines, changes = merge_split_heading_lines(body.splitlines())
+        if not changes:
+            continue
+        rel = path.relative_to(ROOT).as_posix()
+        all_changes.append((rel, changes))
+        path.write_text(
+            frontmatter + "\n\n" + "\n".join(new_lines).rstrip() + "\n",
+            encoding="utf-8",
+        )
+        files_changed += 1
+        total_fixes += len(changes)
+    return files_changed, total_fixes, all_changes
 
 
 def patch_00_konstytucja_refs(path: Path) -> None:
@@ -882,6 +2026,1219 @@ def patch_00_konstytucja_refs(path: Path) -> None:
     path.write_text(head + mid + tail, encoding="utf-8")
 
 
+OWMR_ROMAN_BY_SLUG = {
+    "i": "I",
+    "ii": "II",
+    "iii": "III",
+    "iv": "IV",
+    "v": "V",
+    "vi": "VI",
+    "vii": "VII",
+    "viii": "VIII",
+}
+OWMR_CHAPTER_H1: dict[str, str] = {
+    "02-rozdzial-i": "ROZDZIA\u0141 I ZNACZENIE I GODNO\u015a\u0106 SPRAWOWANIA EUCHARYSTII",
+    "03-rozdzial-ii": "ROZDZIA\u0141 II STRUKTURA, ELEMENTY I CZ\u0118\u015aCI MSZY \u015aWI\u0118TEJ",
+    "04-rozdzial-iii": "ROZDZIA\u0141 III ZADANIA I FUNKCJE W CZASIE MSZY \u015aW.",
+    "05-rozdzial-iv": "ROZDZIA\u0141 IV R\u00d3\u017bNE FORMY SPRAWOWANIA MSZY \u015aWI\u0118TEJ",
+    "06-rozdzial-v": (
+        "ROZDZIA\u0141 V URZ\u0104DZENIE I WYSTR\u00d3J KO\u015aCIO\u0141A "
+        "DO SPRAWOWANIA EUCHARYSTII"
+    ),
+    "07-rozdzial-vi": "ROZDZIA\u0141 VI RZECZY POTRZEBNE DO SPRAWOWANIA MSZY \u015aWI\u0118TEJ",
+    "08-rozdzial-vii": "ROZDZIA\u0141 VII WYB\u00d3R MSZY I JEJ CZ\u0118\u015aCI",
+    "09-rozdzial-viii": (
+        "ROZDZIA\u0141 VIII MSZE I MODLITWY OKOLICZNO\u015aCIOWE ORAZ MSZE ZA ZMAR\u0141YCH"
+    ),
+}
+OWMR_H2_ROZDZIAL_RE = re.compile(r"^ROZDZIA\u0141\s+([IVX]+)(?:\s+(.*))?$", re.I)
+OWMR_ROMAN_SUBSECTION_TAIL_RE = re.compile(
+    r"^(.*)\s((?:I{1,3}|IV|VI{0,3}|IX|X+))\.\s+([A-Z\u0104\u0106\u0118\u0141\u0143\u00d3\u015a\u0179\u017b].+)$"
+)
+OWMR_CHAPTER_ROMAN_H3_RE = re.compile(
+    r"^###\s+((?:I{1,3}|IV|VI{0,3}|IX|X+|[IVX]+)\.\s+.+)$"
+)
+OWMR_MERGED_UWAGI_RE = re.compile(
+    r"^##?\s+((?:I{1,3}|IV|VI{0,3}|IX|X+|[IVX]+)\.\s+.+?)\s+Uwagi wst\u0119pne\s*$",
+    re.I,
+)
+OWMR_MERGED_SKLADANIE_RE = re.compile(
+    r"^##?\s+(IV\.\s+NIEKT\u00d3RE PRZEPISY OG\u00d3LNE DOTYCZ\u0104CE WSZYSTKICH MSZY)\s+"
+    r"(Sk\u0142adanie czci o\u0142tarzowi i ksi\u0119dze Ewangelii)\s*$",
+    re.I,
+)
+OWMR_WSTEP_SKIP_H2 = {
+    "OG\u00d3LNE WPROWADZENIE DO MSZA\u0141U RZYMSKIEGO",
+    "WST\u0118P",
+}
+OWMR_WSTEP_INDEX_LABEL = "OWMR \u2014 Og\u00f3lne wprowadzenie (wst\u0119p)"
+OWMR_CHAPTER_FILE_ORDER = (
+    "01-wstep.md",
+    "02-rozdzial-i.md",
+    "03-rozdzial-ii.md",
+    "04-rozdzial-iii.md",
+    "05-rozdzial-iv.md",
+    "06-rozdzial-v.md",
+    "07-rozdzial-vi.md",
+    "08-rozdzial-vii.md",
+    "09-rozdzial-viii.md",
+)
+OWMR_THEME_DISPLAY_FIXES = (
+    (r"\bmszy\b", "Mszy"),
+    (r"\bmsze\b", "Msze"),
+    (r"\bmsza\b", "Msza"),
+    (r"\beucharystii\b", "Eucharystii"),
+)
+
+
+def _owmr_chapter_roman(section_id: str) -> str | None:
+    match = re.search(r"rozdzial-([iv]+)$", section_id)
+    if not match:
+        return None
+    return OWMR_ROMAN_BY_SLUG.get(match.group(1))
+
+
+def _split_owmr_theme_subsection(text: str) -> tuple[str, str | None, str | None]:
+    match = OWMR_ROMAN_SUBSECTION_TAIL_RE.match(text.strip())
+    if not match:
+        return text, None, None
+    return match.group(1).strip(), match.group(2), match.group(3).strip()
+
+
+def _normalize_owmr_h2_lines(
+    heading: str,
+    *,
+    section_id: str,
+    chapter_roman: str | None,
+) -> list[str] | None:
+    """Return replacement lines for a merged/redundant H2, or None to drop it."""
+    upper = heading.upper()
+    if section_id == "01-owmr/01-wstep" and upper in OWMR_WSTEP_SKIP_H2:
+        return None
+
+    uwagi = OWMR_MERGED_UWAGI_RE.match(f"## {heading}")
+    if uwagi:
+        return [f"## {uwagi.group(1).strip()}", "", "Uwagi wstępne", ""]
+
+    skladanie = OWMR_MERGED_SKLADANIE_RE.match(f"## {heading}")
+    if skladanie:
+        return [
+            f"## {skladanie.group(1).strip()}",
+            "",
+            f"### {skladanie.group(2).strip()}",
+            "",
+        ]
+
+    text = heading
+    rozdzial = OWMR_H2_ROZDZIAL_RE.match(text)
+    if rozdzial:
+        roman, rest = rozdzial.group(1).upper(), rozdzial.group(2)
+        if chapter_roman and roman == chapter_roman:
+            if not rest:
+                return None
+            text = rest.strip()
+
+    theme, sub_roman, sub_title = _split_owmr_theme_subsection(text)
+    if sub_roman and sub_title:
+        return [f"## {sub_roman}. {sub_title}", ""]
+
+    if text != heading:
+        return [f"## {text}", ""]
+    return [f"## {text}", ""]
+
+
+def fix_owmr_merged_chapter_headings(
+    lines: list[str],
+    *,
+    section_id: str,
+    stem: str,
+) -> tuple[list[str], int]:
+    """Normalize OWMR chapter H1 and split merged chapter/Roman headings."""
+    if not section_id.startswith("01-owmr/"):
+        return lines, 0
+
+    fixes = 0
+    out: list[str] = []
+    h1_set = False
+
+    for line in lines:
+        h1_match = re.match(r"^#\s+(.+)$", line)
+        if h1_match and not h1_set:
+            h1_set = True
+            if stem in OWMR_CHAPTER_H1:
+                canonical = OWMR_CHAPTER_H1[stem]
+                if h1_match.group(1).strip() != canonical:
+                    fixes += 1
+                out.append(f"# {canonical}")
+                continue
+            if section_id == "01-owmr/01-wstep":
+                out.append(line)
+                continue
+            out.append(line)
+            continue
+
+        h2_match = re.match(r"^##\s+(.+)$", line)
+        if h2_match:
+            replacement = _normalize_owmr_h2_lines(
+                h2_match.group(1).strip(),
+                section_id=section_id,
+                chapter_roman=_owmr_chapter_roman(section_id),
+            )
+            if replacement is None:
+                fixes += 1
+                continue
+            if replacement != [f"## {h2_match.group(1).strip()}", ""]:
+                fixes += 1
+            out.extend(replacement)
+            continue
+
+        roman_h3 = OWMR_CHAPTER_ROMAN_H3_RE.match(line)
+        if roman_h3 and stem in OWMR_CHAPTER_H1:
+            fixes += 1
+            out.append(f"## {roman_h3.group(1)}")
+            continue
+
+        out.append(line)
+
+    return out, fixes
+
+
+def fix_owmr_redundant_headings(
+    lines: list[str],
+    *,
+    section_id: str,
+) -> tuple[list[str], int]:
+    """Backward-compatible alias for OWMR chapter heading normalization."""
+    stem = section_id.rsplit("/", 1)[-1]
+    return fix_owmr_merged_chapter_headings(lines, section_id=section_id, stem=stem)
+
+
+def _owmr_theme_display_title(theme: str) -> str:
+    """Readable title case for OWMR thematic ## headings."""
+    text = theme.strip().lower()
+    if not text:
+        return text
+    text = text[0].upper() + text[1:]
+    for pattern, replacement in OWMR_THEME_DISPLAY_FIXES:
+        text = re.sub(pattern, replacement, text, flags=re.I)
+    return text
+
+
+def _first_owmr_chapter_theme(body: str, *, stem: str) -> str | None:
+    if stem in OWMR_CHAPTER_H1:
+        title = OWMR_CHAPTER_H1[stem]
+        match = re.match(r"^ROZDZIA\u0141\s+[IVX]+\s+(.+)$", title, re.I)
+        return match.group(1).strip() if match else title
+    for line in body.splitlines():
+        match = re.match(r"^##\s+(.+)$", line)
+        if not match:
+            continue
+        heading = match.group(1).strip()
+        if heading.upper() in OWMR_WSTEP_SKIP_H2:
+            continue
+        return heading
+    return None
+
+
+def _owmr_chapter_roman_from_stem(stem: str) -> str | None:
+    match = re.match(r"\d+-rozdzial-([iv]+)$", stem)
+    if not match:
+        return None
+    return OWMR_ROMAN_BY_SLUG.get(match.group(1))
+
+
+def build_owmr_index_links() -> list[str]:
+    links: list[str] = []
+    owmr_dir = CONTENT / "01-owmr"
+    for filename in OWMR_CHAPTER_FILE_ORDER:
+        path = owmr_dir / filename
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        if filename == "01-wstep.md":
+            links.append(f"- [{OWMR_WSTEP_INDEX_LABEL}]({filename})")
+            continue
+        roman = _owmr_chapter_roman_from_stem(path.stem)
+        if not roman:
+            continue
+        body = text
+        if text.startswith("---"):
+            fm_end = text.index("---", 3) + 3
+            body = text[fm_end:].lstrip("\n")
+        theme = _first_owmr_chapter_theme(body, stem=path.stem)
+        if not theme:
+            links.append(f"- [Rozdzia\u0142 {roman}]({filename})")
+            continue
+        display = _owmr_theme_display_title(theme)
+        links.append(f"- [Rozdzia\u0142 {roman} \u2014 {display}]({filename})")
+    return links
+
+
+MSZE_WSPOLNE_INTRO_MARKER = "1. Ze względu na wygodę"
+
+
+def format_msze_wspolne_intro_blob(raw: str) -> str:
+    """Split merged OCR intro rubrics into readable paragraphs (points 1-6)."""
+    text = re.sub(r"\s+", " ", raw.strip())
+    text = re.sub(r'["""\u201d]+\s*$', "", text)
+
+    points = [part.strip() for part in re.split(r"\s+(?=(?:[1-6])\.\s+)", text) if part.strip()]
+    out: list[str] = []
+    for point in points:
+        if not point.startswith("1."):
+            point = re.sub(r's\.\s*62["\u201d]*\s*$', "s. 62", point)
+            out.append(point)
+            continue
+
+        body = re.sub(r"^1\.\s*", "", point).strip()
+        body = re.sub(r"^>\s*", "", body)
+        if "Kapłan może" in body:
+            before, kaplan_rest = body.split("Kapłan może", 1)
+            kaplan = ("Kapłan może" + kaplan_rest.split(".", 1)[0] + ".").strip()
+            tail = kaplan_rest.split(".", 1)[1].strip() if "." in kaplan_rest else ""
+            out.append(f"1. {before.strip()}")
+            out.append(f"> {kaplan}")
+            body = tail
+        else:
+            out.append(point)
+            body = ""
+
+        if body.startswith("Ponadto"):
+            out.append(body)
+        elif "Ponadto" in body:
+            out.append(body[body.index("Ponadto") :].strip())
+    return "\n\n".join(out)
+
+
+def _parse_md_sections(text: str) -> tuple[str, str]:
+    if text.startswith("---"):
+        fm_end = text.index("---", 3) + 3
+        return text[:fm_end], text[fm_end:].lstrip("\n")
+    return "", text
+
+
+def fix_msze_wspolne_intro() -> int:
+    """Move section-wide Msze wspólne rubrics from the first commune file to 00-index."""
+    index_path = CONTENT / "07-msze-wspolne" / "00-index.md"
+    first_path = CONTENT / "07-msze-wspolne" / "01-poswiecenie-kosciola.md"
+    if not index_path.exists() or not first_path.exists():
+        return 0
+
+    index_fm, index_body = _parse_md_sections(index_path.read_text(encoding="utf-8"))
+    first_fm, first_body = _parse_md_sections(first_path.read_text(encoding="utf-8"))
+    fixes = 0
+    intro_in_index = MSZE_WSPOLNE_INTRO_MARKER in index_body
+
+    intro_match = re.search(
+        rf"(^# .+?\n\n)({re.escape(MSZE_WSPOLNE_INTRO_MARKER)}.+?)(?=\n\n##\s+I\.\s+MSZE WSPÓLNE)",
+        first_body,
+        re.S | re.I,
+    )
+    formatted_intro = None
+    if intro_match:
+        formatted_intro = format_msze_wspolne_intro_blob(intro_match.group(2))
+        h1_match = re.match(r"(# .+?\n\n)", first_body, re.S)
+        if not h1_match:
+            return 0
+        new_first_body = h1_match.group(1) + first_body[intro_match.end() :].lstrip("\n")
+        first_path.write_text(
+            first_fm + "\n\n" + new_first_body.rstrip() + "\n",
+            encoding="utf-8",
+        )
+        fixes += 1
+    elif not intro_in_index:
+        return 0
+
+    if intro_in_index or not formatted_intro:
+        return fixes
+
+    h1_match = re.match(r"(# .+?\n\n)", index_body, re.S)
+    if not h1_match:
+        return fixes
+    h1 = h1_match.group(1)
+    rest = index_body[len(h1) :]
+    link_match = re.search(r"\n(- \[[^\]]+\]\([^\)]+\))", rest)
+    if link_match:
+        links = rest[link_match.start() :].lstrip("\n")
+        new_index_body = h1 + formatted_intro + "\n\n" + links
+    else:
+        new_index_body = h1 + formatted_intro + "\n\n" + rest.lstrip("\n")
+    index_path.write_text(
+        index_fm + "\n\n" + new_index_body.rstrip() + "\n",
+        encoding="utf-8",
+    )
+    fixes += 1
+    return fixes
+
+
+def patch_owmr_index() -> bool:
+    """Refresh 01-owmr/00-index.md links with thematic chapter titles."""
+    path = CONTENT / "01-owmr" / "00-index.md"
+    text = path.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return False
+    fm_end = text.index("---", 3) + 3
+    frontmatter = text[:fm_end]
+    rest = text[fm_end:].lstrip("\n")
+    h1_match = re.match(r"(# .+?\n\n)", rest, re.S)
+    if not h1_match:
+        return False
+    h1 = h1_match.group(1)
+    links = build_owmr_index_links()
+    new_body = h1 + "\n".join(links) + "\n"
+    new_text = frontmatter + "\n\n" + new_body
+    if new_text == text:
+        return False
+    path.write_text(new_text, encoding="utf-8")
+    return True
+
+
+def build_folder_indexes() -> int:
+    """Rebuild section 00-index.md files that can be derived from content."""
+    updated = 0
+    if patch_owmr_index():
+        updated += 1
+    return updated
+
+
+def patch_owmr_redundant_titles() -> int:
+    """Strip H2 headings that repeat OWMR chapter titles already present in H1."""
+    fixes = 0
+    for path in sorted((CONTENT / "01-owmr").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        if not text.startswith("---"):
+            continue
+        fm_end = text.index("---", 3) + 3
+        frontmatter = text[:fm_end]
+        body_lines = text[fm_end:].lstrip("\n").splitlines()
+        section_id = re.search(r"^id:\s+(.+)$", frontmatter, re.M)
+        if not section_id:
+            continue
+        new_lines, changed = fix_owmr_merged_chapter_headings(
+            body_lines,
+            section_id=section_id.group(1).strip(),
+            stem=path.stem,
+        )
+        if not changed:
+            continue
+        fixes += changed
+        path.write_text(
+            frontmatter + "\n\n" + "\n".join(new_lines).rstrip() + "\n",
+            encoding="utf-8",
+        )
+    return fixes
+
+
+NUMBERED_HEADING_RE = re.compile(r"^(#{1,6})\s+(\d+)\.\s+(.+)$")
+MASS_TITLE_HEADING_RE = re.compile(r"^\d+\.\s+(?:MSZA|MSZE)\b", re.I)
+BLESSING_TITLE_RE = re.compile(r"^\d+\.\s+(?:W |O |NA )", re.I)
+SPIS_INDEX_LINE_RE = re.compile(r"^\d+\.\s+\d+\.\s+O zmarłych", re.I)
+EMBEDDED_SECTION_TITLE_RE = re.compile(
+    r"\s+(TYTUŁ\s+[IVX]+\s+[A-ZĄĆĘŁŃÓŚŹŻ][^.\n]+?)(?:\s+(\[\^\d+\]))?\.\s+(.+)$"
+)
+ROMAN_NUMBERED_HEADING_RE = re.compile(
+    r"^(#{1,6})\s+((?:I{1,3}|IV|VI{0,3}|IX|X+)\.\s+.+?)\s+(\d+\.\s+.+)$"
+)
+SECTION_TITLE_BODY_HEADING_RE = re.compile(
+    r"^(## TYTUŁ\s+[IVX]+\s+[A-ZĄĆĘŁŃÓŚŹŻ][^.\n]+?)(?:\s+(\[\^\d+\]))(?:\.\s+|\s+)(.+)$"
+)
+PREFACE_O_ERRANT_GT_RE = re.compile(r"^(## PREFACJA (?:O|NA))\s*>\s*", re.I)
+PREFACE_TITLE_SUBTITLE_RE = re.compile(
+    r"^(## PREFACJA .+?)\s+>\s+(.+)$",
+    re.I,
+)
+PREFACE_BLOCKQUOTE_MERGED_RE = re.compile(
+    r"^>\s+(.+?)\s*>\s*(Następującą.+)$",
+    re.I,
+)
+PREFACE_SUBTITLE_RUBRIC_RE = re.compile(
+    r"^([A-ZĄĆĘŁŃÓŚŹŻ][^>]{5,}?)\s*>\s*(Następującą.+)$",
+    re.I,
+)
+PREFACE_SUBTITLE_ONLY_RE = re.compile(
+    r"^([A-ZĄĆĘŁŃÓŚŹŻ][^>]{5,}?)\s+(Następującą prefację.+)$",
+    re.I,
+)
+HAGIOGRAPHY_HEADING_RE = re.compile(
+    r"^##\s+\d{1,2}\s+\w+\s+\d{4}\s+roku\b",
+    re.I,
+)
+MOVABLE_FEASTS_PDF_PAGE = 91  # PDF page 92 / missal p. 88
+MOVABLE_FEASTS_TABLE_MARKER = "TABELA \u015aWI\u0104T RUCHOMYCH"
+MOVABLE_FEASTS_OCR_FIXES = {"lutgeo": "lutego", "majja": "maja"}
+POLISH_DATE_RE = re.compile(
+    r"\d{1,2}\s+(?:stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|"
+    r"sierpnia|wrze\u015bnia|pa\u017adziernika|listopada|grudnia)",
+    re.I,
+)
+KALENDARZ_MOVABLE_FEASTS_MERGED_RE = re.compile(
+    r"(?P<prefix>.*?)\s+TABELA\s+\u015aWI\u0104T\s+RUCHOMYCH.*",
+    re.I | re.S,
+)
+KALENDARZ_MSZE_ROKU_BLEED_RE = re.compile(r"^MSZE\s+ROKU\s+LITURGICZNEGO\s*$", re.I)
+
+KALENDARZ_TABLE_HEADING_RE = re.compile(
+    r"^##\s+(?=(?:\d{1,2}\s+\w+\s+){3,})"
+)
+LONG_HEADING_RE = re.compile(r"^#{1,6}\s+.{120,}")
+MULTI_SENTENCE_HEADING_RE = re.compile(r"^#{1,6}\s+[^.]+\.[^#].+\.")
+
+NORMY_KALENDARZ_OWMR_PREFIXES = (
+    "01-owmr/",
+    "02-normy-roku-liturgicznego/",
+    "03-kalendarz-diecezji-polskich/",
+)
+
+
+def _fix_movabl_feasts_ocr(text: str) -> str:
+    for wrong, right in MOVABLE_FEASTS_OCR_FIXES.items():
+        text = text.replace(wrong, right)
+    return re.sub(r"\s{2,}", " ", text.strip())
+
+
+def _split_polish_dates(text: str) -> list[str]:
+    cleaned = _fix_movabl_feasts_ocr(text)
+    return [match.group(0) for match in POLISH_DATE_RE.finditer(cleaned)]
+
+
+def extract_movabl_feasts_table_rows() -> tuple[list[tuple[str, list[str]]], list[str]]:
+    """Extract Tabela \u015bwi\u0105t ruchomych (1986\u20132010) from the missal PDF."""
+    doc = fitz.open(PDF_PATH)
+    try:
+        tables = doc[MOVABLE_FEASTS_PDF_PAGE].find_tables().tables
+        if not tables:
+            raise RuntimeError("movable feasts table not found on PDF page 92")
+        data = tables[0].extract()
+    finally:
+        doc.close()
+
+    years = [
+        "2007" if year == "5007" else year
+        for year in re.findall(r"\b\d{4}\b", data[10][3] or "")
+    ]
+    rows: list[tuple[str, list[str]]] = [
+        ("Pierwsza niedziela Adwentu", _split_polish_dates(data[0][3] or "")),
+        (
+            "Tygodnie zwyk\u0142e po Wielkanocy (tygodnia)",
+            re.findall(r"\b\d+\b", data[1][3] or ""),
+        ),
+        ("Tygodnie zwyk\u0142e \u2014 od dnia", _split_polish_dates(data[2][3] or "")),
+        (
+            "Tygodnie zwyk\u0142e przed Wielkim Postem (tygodnia)",
+            re.findall(r"\b\d+\b", data[3][3] or ""),
+        ),
+        ("Tygodnie zwyk\u0142e \u2014 a\u017c do dnia", _split_polish_dates(data[4][3] or "")),
+        ("Cia\u0142a i Krwi Pa\u0144skiej", _split_polish_dates(data[5][3] or "")),
+        ("Zes\u0142anie Ducha \u015awi\u0119tego", _split_polish_dates(data[6][3] or "")),
+        ("Wniebowst\u0105pienie", _split_polish_dates(data[7][3] or "")),
+        ("Wielkanoc", _split_polish_dates(data[8][3] or "")),
+        ("Popielec", _split_polish_dates(data[9][3] or "")),
+    ]
+    for label, values in rows:
+        if len(values) != len(years):
+            raise RuntimeError(
+                f"movable feasts row {label!r}: expected {len(years)} values, got {len(values)}"
+            )
+    return rows, years
+
+
+def format_movabl_feasts_table_md() -> str:
+    """Render the movable-feasts table as a markdown table."""
+    rows, years = extract_movabl_feasts_table_rows()
+    header = "| Obch\u00f3d | " + " | ".join(years) + " |"
+    separator = "| --- | " + " | ".join("---" for _ in years) + " |"
+    body = [
+        f"| {label} | " + " | ".join(values) + " |"
+        for label, values in rows
+    ]
+    return "\n".join(
+        [
+            "## TABELA \u015aWI\u0104T RUCHOMYCH",
+            "",
+            "> Daty obchod\u00f3w ruchomych w latach 1986\u20132010 (PDF str. 92, s. msz. 88).",
+            "",
+            header,
+            separator,
+            *body,
+        ]
+    )
+
+
+def fix_movabl_feasts_table_text(text: str) -> tuple[str, bool]:
+    """Replace OCR-flattened Tabela \u015bwi\u0105t ruchomych with a PDF-extracted markdown table."""
+    if MOVABLE_FEASTS_TABLE_MARKER not in text:
+        return text, False
+    if text.startswith("---"):
+        fm_end = text.index("---", 3) + 3
+        frontmatter, body = text[:fm_end], text[fm_end:].lstrip("\n")
+    else:
+        frontmatter, body = "", text
+
+    if re.search(r"^## TABELA\s+\u015aWI\u0104T\s+RUCHOMYCH\s*$", body, re.M) and "| Obch\u00f3d |" in body:
+        return text, False
+
+    match = KALENDARZ_MOVABLE_FEASTS_MERGED_RE.search(body)
+    if not match:
+        return text, False
+
+    prefix = match.group("prefix").rstrip()
+    tail_lines = body[match.end() :].splitlines()
+    kept_tail: list[str] = []
+    for line in tail_lines:
+        if KALENDARZ_MSZE_ROKU_BLEED_RE.match(line.strip()):
+            break
+        if line.strip() and not line.startswith("|"):
+            if re.search(
+                r"(?:listopada|lutego|marca|maja|czerwca|kwietnia|Wielkanoc|Popielec|"
+                r"Wniebowst|Zes\u0142anie|Cia\u0142a|Tygodnie|Rok Pa\u0144ski)",
+                line,
+                re.I,
+            ):
+                continue
+        kept_tail.append(line)
+
+    new_body = prefix.rstrip() + "\n\n" + format_movabl_feasts_table_md()
+    if kept_tail:
+        trimmed = "\n".join(line for line in kept_tail if line.strip())
+        if trimmed:
+            new_body += "\n\n" + trimmed
+    new_body = new_body.rstrip() + "\n"
+    fixed = (frontmatter + "\n\n" + new_body) if frontmatter else new_body
+    return fixed, True
+
+
+def patch_kalendarz_movable_feasts_table() -> bool:
+    """Replace OCR-flattened Tabela \u015bwi\u0105t ruchomych with a PDF-extracted markdown table."""
+    path = CONTENT / "03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md"
+    text = path.read_text(encoding="utf-8")
+    fixed, changed = fix_movabl_feasts_table_text(text)
+    if changed:
+        path.write_text(fixed, encoding="utf-8")
+    return changed
+
+
+def _rel_content_path(path: Path) -> str:
+    return path.relative_to(CONTENT).as_posix()
+
+
+def _is_instruction_text(rel: str) -> bool:
+    return rel.startswith(NORMY_KALENDARZ_OWMR_PREFIXES)
+
+
+def _keep_numbered_heading(rel: str, text: str) -> bool:
+    stripped = text.strip()
+    if MASS_TITLE_HEADING_RE.match(stripped):
+        return True
+    if rel == "05-ordo-missae/07-uroczyste-blogoslawienstwa.md" and BLESSING_TITLE_RE.match(
+        stripped
+    ):
+        return True
+    if rel.startswith("09-msze-okolicznosciowe/") and MASS_TITLE_HEADING_RE.match(stripped):
+        return True
+    if (
+        rel.startswith(("07-msze-wspolne/", "08-msze-obrzedowe/", "10-msze-wotywne/", "11-msze-za-zmarlych/"))
+        and MASS_TITLE_HEADING_RE.match(stripped)
+    ):
+        return True
+    if SPIS_INDEX_LINE_RE.match(stripped):
+        return False
+    return False
+
+
+def _should_demote_numbered_heading(level: str, text: str, rel: str) -> bool:
+    if _keep_numbered_heading(rel, text):
+        return False
+    if _is_instruction_text(rel):
+        return True
+    if rel.startswith("13-dodatek/") and re.match(r"^\d+\.\s+\d+\.", text):
+        return True
+    if level in {"##", "###"} and (
+        len(text) > 120 or text.count(". ") >= 2 or OWMR_PARAGRAPH_RE.match(text)
+    ):
+        if MASS_TITLE_HEADING_RE.match(text.strip()):
+            return False
+        return True
+    return False
+
+
+def _split_embedded_section_titles(line: str) -> list[str]:
+    """Pull TYTUŁ I … out of a paragraph or heading blob."""
+    if "TYTUŁ " not in line:
+        return [line]
+    match = EMBEDDED_SECTION_TITLE_RE.search(line)
+    if not match:
+        return [line]
+    before = line[: match.start()].rstrip()
+    title = match.group(1).strip()
+    footnote = match.group(2) or ""
+    after = match.group(3).strip()
+    out: list[str] = []
+    if before:
+        out.append(before)
+    out.append(f"## {title}{(' ' + footnote) if footnote else ''}")
+    if after:
+        out.append(after)
+    return out
+
+
+def _split_roman_numbered_heading(line: str) -> list[str]:
+    match = ROMAN_NUMBERED_HEADING_RE.match(line)
+    if not match:
+        return [line]
+    level, roman_part, numbered_part = match.group(1), match.group(2), match.group(3)
+    return [f"{level} {roman_part}", numbered_part]
+
+
+def _split_section_title_body_heading(line: str) -> list[str]:
+    match = SECTION_TITLE_BODY_HEADING_RE.match(line)
+    if not match:
+        return [line]
+    title = match.group(1)
+    footnote = match.group(2) or ""
+    body = match.group(3)
+    return [f"{title}{(' ' + footnote) if footnote else ''}", body]
+
+
+def _fix_preface_spiewane_line(line: str) -> list[str]:
+    if PREFACE_O_ERRANT_GT_RE.match(line):
+        line = PREFACE_O_ERRANT_GT_RE.sub(r"\1 ", line)
+    merged_bq = PREFACE_BLOCKQUOTE_MERGED_RE.match(line)
+    if merged_bq:
+        return [
+            f"> {merged_bq.group(1).strip()}",
+            f"> {merged_bq.group(2).strip()}",
+        ]
+    if line.startswith("## PREFACJA") and " > " in line:
+        title_sub = PREFACE_TITLE_SUBTITLE_RE.match(line)
+        if title_sub:
+            title, rest = title_sub.group(1).strip(), title_sub.group(2).strip()
+            pieces = [title]
+            for segment in rest.split(" > "):
+                segment = segment.strip()
+                if segment:
+                    pieces.append(f"> {segment}")
+            return pieces
+    if not line.startswith("#"):
+        body = line[2:].strip() if line.startswith("> ") else line
+        for pattern in (PREFACE_SUBTITLE_RUBRIC_RE, PREFACE_SUBTITLE_ONLY_RE):
+            sub = pattern.match(body)
+            if sub:
+                return [f"> {sub.group(1).strip()}", f"> {sub.group(2).strip()}"]
+    return [line]
+
+
+def demote_numbered_paragraph_headings(
+    lines: list[str],
+    *,
+    rel: str,
+) -> tuple[list[str], int]:
+    """Demote KL norm / rubric numbered paragraphs wrongly marked as headings."""
+    out: list[str] = []
+    fixes = 0
+    for line in lines:
+        match = NUMBERED_HEADING_RE.match(line)
+        if match and _should_demote_numbered_heading(match.group(1), match.group(3), rel):
+            fixes += 1
+            out.append(f"{match.group(2)}. {match.group(3)}")
+            continue
+        out.append(line)
+    return out, fixes
+
+
+def fix_instruction_text_headings(lines: list[str], *, rel: str) -> tuple[list[str], int]:
+    """Split and demote merged normy / kalendarz / OWMR heading blobs."""
+    lines, fixes = demote_numbered_paragraph_headings(lines, rel=rel)
+    expanded: list[str] = []
+    for line in lines:
+        if line.startswith("## TYTUŁ "):
+            title_split = _split_section_title_body_heading(line)
+            if len(title_split) > 1:
+                fixes += 1
+                expanded.extend(title_split)
+                continue
+        if line.startswith("## ") and "TYTUŁ " in line:
+            pieces = _split_embedded_section_titles(line[3:])
+            if len(pieces) > 1:
+                fixes += 1
+                for piece in pieces:
+                    if piece.startswith("TYTUŁ "):
+                        expanded.append(f"## {piece}")
+                    else:
+                        expanded.extend(split_merged_owmr_paragraph_line(piece))
+                continue
+        if line.startswith("#"):
+            roman_split = _split_roman_numbered_heading(line)
+            if len(roman_split) > 1:
+                fixes += 1
+                for piece in roman_split:
+                    if piece.startswith("#"):
+                        expanded.append(piece)
+                    else:
+                        expanded.extend(split_merged_owmr_paragraph_line(piece))
+                continue
+            expanded.append(line)
+            continue
+        if "TYTUŁ " in line:
+            for piece in _split_embedded_section_titles(line):
+                if piece.startswith("TYTUŁ "):
+                    fixes += 1
+                    expanded.append(f"## {piece}")
+                else:
+                    expanded.extend(split_merged_owmr_paragraph_line(piece))
+            continue
+        expanded.extend(split_merged_owmr_paragraph_line(line))
+    if _is_instruction_text(rel):
+        expanded = split_merged_owmr_paragraphs(expanded)
+    return expanded, fixes
+
+
+def fix_misc_heading_issues(lines: list[str], *, rel: str) -> tuple[list[str], int]:
+    """Demote hagiography, kalendarz table garbage, split preface rubrics."""
+    out: list[str] = []
+    fixes = 0
+    for line in lines:
+        if rel == "05-ordo-missae/03-prefacje-spiewane.md":
+            pieces = _fix_preface_spiewane_line(line)
+            if pieces != [line]:
+                fixes += 1
+                out.extend(pieces)
+                continue
+        if rel.startswith("06-sanctorum/") and HAGIOGRAPHY_HEADING_RE.match(line):
+            fixes += 1
+            out.append(line[3:].lstrip())
+            continue
+        if rel.startswith("03-kalendarz-diecezji-polskich/") and KALENDARZ_TABLE_HEADING_RE.match(
+            line
+        ):
+            fixes += 1
+            out.append(line[3:].lstrip())
+            continue
+        if rel.startswith("13-dodatek/") and NUMBERED_HEADING_RE.match(line):
+            text = NUMBERED_HEADING_RE.match(line).group(3)  # type: ignore[union-attr]
+            if re.search(r"\.\s+\.\s+\.\s+\.", text) or SPIS_INDEX_LINE_RE.match(
+                f"86. {text}"
+            ):
+                fixes += 1
+                out.append(line[3:].lstrip())
+                continue
+        out.append(line)
+    return out, fixes
+
+
+# --- Ordo Missae heading hierarchy (manual QA conventions) ---
+
+ORDO_MAJOR_PARTS = frozenset(
+    {
+        "OBRZĘDY MSZY ŚWIĘTEJ",
+        "OBRZĘDY KOMUNII",
+        "OBRZĘDY ZAKOŃCZENIA",
+        "OBRZĘDY WSTĘPNE",
+        "LITURGIA SŁOWA",
+        "LITURGIA EUCHARYSTYCZNA",
+        "LITURGIA EUCHARYSTYCZNA I KOMUNIA",
+    }
+)
+ORDO_WSTEPNE_RITES = frozenset({"WEJŚCIE", "KOLEKTA"})
+ORDO_WSTEPNE_RITES |= {p.upper() for p in MASS_PARTS} | {p.upper() for p in MASS_PARTS.values()}
+CANON_SECTIONS = frozenset(
+    {
+        "WSPOMNIENIE ŻYJĄCYCH",
+        "WSPOMNIENIE ŚWIĘTYCH",
+        "WSPOMNIENIE TAJEMNICY DNIA W NIEDZIELE",
+        "WSPOMNIENIE ZMARŁYCH",
+        "MODLITWA WSTAWIENNICZA ZA KOŚCIÓŁ",
+    }
+)
+PREFACE_RUBRIC_HEADING_RE = re.compile(
+    r"^\d{1,2}\s+(?:grudnia|stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|"
+    r"sierpnia|września|października|listopada)\s+oraz\b",
+    re.I,
+)
+PREFACE_TITLE_PAGE_BLEED_RE = re.compile(r"(\d{1,3})\s*$")
+ORDO_BLESSING_ROMAN_H_RE = re.compile(
+    r"^#{1,6}\s+((?:I{1,3}|IV|VI{0,3}|IX|X+)\.\s+[A-ZĄĆĘŁŃÓŚŹŻ].+)$"
+)
+ORDO_BLESSING_NUMBERED_H_RE = re.compile(
+    r"^#{1,6}\s+(\d+\.\s+(?:W |O |NA |PRZY |PO ).+)$", re.I
+)
+
+
+def fix_ordo_obrzedy_wstepne_headings(lines: list[str]) -> tuple[list[str], int]:
+    """Fix flat ## siblings in 01-obrzedy-wstepne-i-slowo.md."""
+    fixes = 0
+    out: list[str] = []
+    in_ordo_wrapper = False
+    in_wstepne = False
+    wstepne_depth = 0  # 3 = ### wstepne, 4 = #### rite
+    for line in lines:
+        match = HEADING_LINE_RE.match(line)
+        if not match:
+            out.append(line)
+            continue
+        level, text = match.group(1), match.group(2).strip()
+        upper = text.upper()
+        if upper == "OBRZĘDY MSZY ŚWIĘTEJ":
+            in_ordo_wrapper = True
+            in_wstepne = False
+            wstepne_depth = 0
+            out.append(f"## {text}")
+            continue
+        if in_ordo_wrapper and upper == "OBRZĘDY WSTĘPNE":
+            in_wstepne = True
+            wstepne_depth = 3
+            if level == "##":
+                fixes += 1
+                out.append(f"### {text}")
+                continue
+        if in_wstepne and upper in ORDO_WSTEPNE_RITES:
+            wstepne_depth = 4
+            if level == "##":
+                fixes += 1
+                out.append(f"#### {text}")
+                continue
+        if in_wstepne and upper == "ŁACINA" and level == "###" and wstepne_depth >= 4:
+            fixes += 1
+            out.append("#### Łacina")
+            continue
+        if in_ordo_wrapper and upper == "LITURGIA SŁOWA":
+            in_wstepne = False
+            wstepne_depth = 0
+            if level == "##":
+                fixes += 1
+                out.append(f"### {text}")
+                continue
+        if upper == "LITURGIA SŁOWA":
+            in_wstepne = False
+            wstepne_depth = 0
+        out.append(line)
+    return out, fixes
+
+
+def fix_ordo_blogoslawienstwa_headings(lines: list[str]) -> tuple[list[str], int]:
+    """Promote Roman divisions to ## and demote numbered blessings to ###."""
+    fixes = 0
+    out: list[str] = []
+    in_roman_section = False
+    for line in lines:
+        roman = ORDO_BLESSING_ROMAN_H_RE.match(line)
+        if roman:
+            title = roman.group(1)
+            if line.startswith("### "):
+                fixes += 1
+                in_roman_section = True
+                out.append(f"## {title}")
+                continue
+            in_roman_section = True
+            out.append(line)
+            continue
+        numbered = ORDO_BLESSING_NUMBERED_H_RE.match(line)
+        if numbered and in_roman_section and line.startswith("## "):
+            fixes += 1
+            out.append(f"### {numbered.group(1)}")
+            continue
+        if line.strip() == "### Łacina" and in_roman_section:
+            fixes += 1
+            out.append("#### Łacina")
+            continue
+        out.append(line)
+    return out, fixes
+
+
+def fix_ordo_modlitwy_eucharystyczne_headings(lines: list[str]) -> tuple[list[str], int]:
+    """Demote canon subtitle and promote canon sections under H1."""
+    fixes = 0
+    out: list[str] = []
+    for line in lines:
+        match = HEADING_LINE_RE.match(line)
+        if not match:
+            out.append(line)
+            continue
+        level, text = match.group(1), match.group(2).strip()
+        upper = text.upper()
+        if upper == "CZYLI KANON RZYMSKI" and level == "##":
+            fixes += 1
+            out.append(f"*{text}*")
+            continue
+        if upper in CANON_SECTIONS and level == "##":
+            fixes += 1
+            out.append(f"### {text}")
+            continue
+        out.append(line)
+    return out, fixes
+
+
+def fix_preface_rubric_headings(lines: list[str]) -> tuple[list[str], int]:
+    """Demote preface usage rubrics wrongly marked as ## headings."""
+    fixes = 0
+    out: list[str] = []
+    idx = 0
+    while idx < len(lines):
+        line = lines[idx]
+        match = HEADING_LINE_RE.match(line)
+        if match and match.group(1) == "##":
+            text = match.group(2).strip()
+            if PREFACE_RUBRIC_HEADING_RE.match(text):
+                fixes += 1
+                out.append(f"> Następującą prefację odmawia się {text[0].lower()}{text[1:]}")
+                idx += 1
+                continue
+            page_bleed = PREFACE_TITLE_PAGE_BLEED_RE.search(text)
+            if text.upper().startswith("PREFACJA ") and page_bleed:
+                clean = PREFACE_TITLE_PAGE_BLEED_RE.sub("", text).strip()
+                if clean != text:
+                    fixes += 1
+                    out.append(f"## {clean}")
+                    idx += 1
+                    continue
+            split_pref = re.match(r"^(PREFACJA NA \d+)\.\s*$", text, re.I)
+            if split_pref and idx + 1 < len(lines):
+                j = idx + 1
+                while j < len(lines) and not lines[j].strip():
+                    j += 1
+                if j < len(lines):
+                    cont = lines[j].strip()
+                    if cont.startswith("> ") and not cont.lower().startswith("> następującą"):
+                        subtitle = cont[2:].strip()
+                        if _uppercase_ratio(subtitle) >= 0.85 and len(subtitle) < 80:
+                            fixes += 1
+                            out.append(f"## {split_pref.group(1)}. {subtitle}")
+                            idx = j + 1
+                            continue
+        out.append(line)
+        idx += 1
+    return out, fixes
+
+
+COLLECTION_ROMAN_PREFIXES = (
+    "07-msze-wspolne/",
+    "08-msze-obrzedowe/",
+    "09-msze-okolicznosciowe/",
+    "11-msze-za-zmarlych/",
+)
+COLLECTION_FLAT_PREFIXES = ("10-msze-wotywne/",)
+COLLECTION_ROMAN_DIV_RE = re.compile(
+    r"^#{1,6}\s+((?:I{1,3}|IV|VI{0,3}|IX|X+)\.\s+[A-ZĄĆĘŁŃÓŚŹŻ].+)$"
+)
+
+
+def _is_mass_part_heading_text(text: str) -> bool:
+    stripped = text.strip()
+    upper = stripped.upper()
+    return upper in HEADING_MASS_PARTS or stripped in MASS_PARTS.values()
+
+
+def fix_collection_heading_hierarchy(lines: list[str], *, rel: str) -> tuple[list[str], int]:
+    """Normalize ##/###/#### in mass collection files (07–10)."""
+    if rel.endswith("00-index.md"):
+        return lines, 0
+    is_roman = rel.startswith(COLLECTION_ROMAN_PREFIXES)
+    is_flat = rel.startswith(COLLECTION_FLAT_PREFIXES)
+    if not is_roman and not is_flat:
+        return lines, 0
+
+    fixes = 0
+    out: list[str] = []
+    in_roman = False
+    in_mass = False
+
+    for line in lines:
+        match = HEADING_LINE_RE.match(line)
+        if not match:
+            out.append(line)
+            continue
+
+        level = len(match.group(1))
+        text = match.group(2).strip()
+        roman = COLLECTION_ROMAN_DIV_RE.match(line)
+
+        if is_roman and roman and level == 3:
+            in_roman = True
+            in_mass = False
+            fixes += 1
+            out.append(f"## {roman.group(1)}")
+            continue
+
+        if MASS_TITLE_HEADING_RE.match(text):
+            if is_roman and level == 2:
+                in_mass = True
+                fixes += 1
+                out.append(f"### {text}")
+                continue
+            if is_flat and level == 3:
+                in_mass = True
+                fixes += 1
+                out.append(f"## {text}")
+                continue
+            in_mass = True
+
+        if _is_mass_part_heading_text(text):
+            if is_roman and in_roman and level == 3:
+                fixes += 1
+                out.append(f"#### {text}")
+                continue
+            if is_roman and in_mass and level == 3:
+                fixes += 1
+                out.append(f"#### {text}")
+                continue
+            if is_flat and in_mass and level == 3:
+                out.append(line)
+                continue
+
+        if is_roman and roman and level == 2:
+            in_roman = True
+            in_mass = False
+        if MASS_TITLE_HEADING_RE.match(text) and level == 3 and is_roman:
+            in_mass = True
+
+        out.append(line)
+
+    return out, fixes
+
+
+def fix_ordo_missae_heading_hierarchy(lines: list[str], *, rel: str) -> tuple[list[str], int]:
+    """Apply Ordo Missae-specific heading level corrections."""
+    total = 0
+    if rel == "05-ordo-missae/01-obrzedy-wstepne-i-slowo.md":
+        lines, n = fix_ordo_obrzedy_wstepne_headings(lines)
+        total += n
+    elif rel == "05-ordo-missae/07-uroczyste-blogoslawienstwa.md":
+        lines, n = fix_ordo_blogoslawienstwa_headings(lines)
+        total += n
+    elif rel == "05-ordo-missae/04-modlitwy-eucharystyczne.md":
+        lines, n = fix_ordo_modlitwy_eucharystyczne_headings(lines)
+        total += n
+    if rel in {
+        "05-ordo-missae/02-prefacje-czytane.md",
+        "05-ordo-missae/03-prefacje-spiewane.md",
+    }:
+        lines, n = fix_preface_rubric_headings(lines)
+        total += n
+    return lines, total
+
+
+def fix_heading_hierarchy(text: str, *, rel: str) -> tuple[str, int]:
+    """Apply all surgical heading fixes for one markdown file body."""
+    if text.startswith("---"):
+        fm_end = text.index("---", 3) + 3
+        frontmatter, body = text[:fm_end], text[fm_end:].lstrip("\n")
+    else:
+        frontmatter, body = "", text
+
+    lines = body.splitlines()
+    total = 0
+    if _is_instruction_text(rel):
+        lines, n = fix_instruction_text_headings(lines, rel=rel)
+        total += n
+    else:
+        lines, n = demote_numbered_paragraph_headings(lines, rel=rel)
+        total += n
+    lines, n = fix_misc_heading_issues(lines, rel=rel)
+    total += n
+    if rel.startswith(COLLECTION_ROMAN_PREFIXES + COLLECTION_FLAT_PREFIXES):
+        lines, n = fix_collection_heading_hierarchy(lines, rel=rel)
+        total += n
+    if rel.startswith("05-ordo-missae/"):
+        lines, n = fix_ordo_missae_heading_hierarchy(lines, rel=rel)
+        total += n
+    new_body = "\n".join(lines).rstrip() + "\n"
+    if frontmatter:
+        return frontmatter + "\n\n" + new_body, total
+    return new_body, total
+
+
+def audit_heading_issues() -> tuple[list[dict], int]:
+    """Scan content/*.md and return suspicious headings with line numbers."""
+    findings: list[dict] = []
+    for path in sorted(CONTENT.rglob("*.md")):
+        rel = _rel_content_path(path)
+        text = path.read_text(encoding="utf-8")
+        body = text
+        if text.startswith("---"):
+            body = text[text.index("---", 3) + 3 :].lstrip("\n")
+        for idx, line in enumerate(body.splitlines(), start=1):
+            issues: list[str] = []
+            if rel.startswith("99-spis-tresci/"):
+                continue
+            if rel.startswith("13-dodatek/") and "WIECZORNA MSZA" in line:
+                continue
+            num_match = NUMBERED_HEADING_RE.match(line)
+            if num_match and _should_demote_numbered_heading(
+                num_match.group(1), num_match.group(3), rel
+            ):
+                issues.append("numbered_paragraph_as_heading")
+            if "TYTUŁ " in line and not re.match(r"^##\s+TYTUŁ\s+", line):
+                issues.append("embedded_section_title")
+            if ROMAN_NUMBERED_HEADING_RE.match(line):
+                issues.append("roman_section_merged_with_numbered_paragraph")
+            if PREFACE_O_ERRANT_GT_RE.match(line) or (
+                line.startswith("## PREFACJA")
+                and " > " in line
+                and re.search(r">\s+[a-ząćęłńóśźż]", line)
+            ):
+                issues.append("preface_title_merged_with_rubric")
+            if HAGIOGRAPHY_HEADING_RE.match(line):
+                issues.append("hagiography_as_heading")
+            if rel.startswith("03-kalendarz") and KALENDARZ_TABLE_HEADING_RE.match(line):
+                issues.append("kalendarz_table_garbage_heading")
+            if LONG_HEADING_RE.match(line) and not line.startswith("# "):
+                if not MASS_TITLE_HEADING_RE.search(line):
+                    issues.append("heading_too_long")
+            if issues:
+                findings.append(
+                    {
+                        "file": rel,
+                        "line": idx,
+                        "level": num_match.group(1) if num_match else line.split()[0],
+                        "text": line[:140],
+                        "issues": issues,
+                    }
+                )
+    return findings, len(findings)
+
+
+def patch_heading_hierarchy() -> tuple[int, int, dict[str, int]]:
+    """Apply heading hierarchy fixes across content/."""
+    per_file: dict[str, int] = {}
+    files_changed = 0
+    total_fixes = 0
+    for path in sorted(CONTENT.rglob("*.md")):
+        rel = _rel_content_path(path)
+        original = path.read_text(encoding="utf-8")
+        fixed, fixes = fix_heading_hierarchy(original, rel=rel)
+        if fixes:
+            fixed, spacing_fixes = normalize_markdown_spacing(fixed)
+            fixes += spacing_fixes
+        if fixed != original:
+            path.write_text(fixed, encoding="utf-8")
+            files_changed += 1
+            per_file[rel] = fixes
+            total_fixes += fixes
+    return files_changed, total_fixes, per_file
+
+
+def patch_markdown_spacing() -> tuple[int, int]:
+    """Normalize blank-line spacing and orphan numbered paragraphs across content/."""
+    files_changed = 0
+    fixes_total = 0
+    for path in sorted(CONTENT.rglob("*.md")):
+        original = path.read_text(encoding="utf-8")
+        fixed, fixes = normalize_markdown_spacing(original)
+        if fixed != original:
+            path.write_text(fixed, encoding="utf-8")
+            files_changed += 1
+            fixes_total += fixes
+    return files_changed, fixes_total
+
+
+def patch_dodatek_formatting() -> tuple[int, int]:
+    """Rebuild and split appendix (dodatek) markdown from PDF OCR."""
+    from build_dodatek import main as build_main
+
+    build_main()
+    files = list((CONTENT / "13-dodatek").glob("0*.md"))
+    return len(files), 1
+
+
 def rebuild_rozdzial_ii() -> None:
     from rebuild_rozdzial_ii import main as rebuild_main
 
@@ -890,26 +3247,50 @@ def rebuild_rozdzial_ii() -> None:
 
 def main() -> None:
     rebuild_rozdzial_ii()
-    patch_00_wstep(CONTENT / "00-wstep.md")
+    patch_00_wstep(CONTENT / CONTENT_PATHS["wstep"])
+    owmr_para_files, owmr_para_splits = patch_owmr_paragraph_structure()
     patch_owmr_body_fixes()
+    owmr_title_fixes = patch_owmr_redundant_titles()
+    lacina_files, lacina_splits = patch_lacina_numbering()
     ordo_files, ordo_fixes = patch_ordo_missal_formatting()
+    dodatek_files, dodatek_fixes = patch_dodatek_formatting()
     blessing_heading_fixes = patch_blogoslawienstwa_heading_order()
     patch_ordo_files()
     patch_owmr_footnotes()
+    patch_normy_footnotes()
+    fix_merged_footnote_definitions()
     patch_all_footnote_format()
     patch_wstep_body_refs()
-    patch_00_konstytucja_refs(CONTENT / "00-wstep.md")
+    patch_00_konstytucja_refs(CONTENT / CONTENT_PATHS["wstep"])
     patch_spis_tresci()
-    replace_przypisy_block(CONTENT / "00-wstep.md", KONSTYTUCJA_PRZYPISY)
+    msze_wspolne_intro_fixes = fix_msze_wspolne_intro()
+    index_updates = build_folder_indexes()
+    split_files, split_fixes, _ = patch_split_headings()
+    heading_files, heading_fixes, _ = patch_heading_hierarchy()
+    movable_feasts_patched = patch_kalendarz_movable_feasts_table()
+    replace_przypisy_block(CONTENT / CONTENT_PATHS["wstep"], KONSTYTUCJA_PRZYPISY)
     replace_przypisy_block(CONTENT / "01-owmr" / "01-wstep.md", OWMR_WSTEP_PRZYPISY)
     sublist_files, sublist_splits = patch_lettered_sublists()
+    digit_paren_files, digit_paren_splits = patch_digit_paren_sublists()
+    spacing_files, spacing_fixes = patch_markdown_spacing()
     fixed_files = patch_bible_citations()
     print(
         f"Applied post-format content patches "
-        f"({sublist_files} files / {sublist_splits} sublist splits; "
+        f"({owmr_para_files} OWMR files / {owmr_para_splits} paragraph splits; "
+        f"{sublist_files} files / {sublist_splits} sublist splits; "
+        f"{digit_paren_files} files / {digit_paren_splits} digit-paren splits; "
+        f"{spacing_files} files / {spacing_fixes} spacing fixes; "
         f"{fixed_files} files with Bible citation fixes; "
+        f"{owmr_title_fixes} OWMR redundant-title fixes; "
+        f"{lacina_files} lacina files / {lacina_splits} numbering splits; "
+        f"{split_files} files / {split_fixes} split-heading fixes; "
+        f"{heading_files} files / {heading_fixes} heading-hierarchy fixes; "
+        f"movable-feasts table patched={movable_feasts_patched}; "
         f"{ordo_files} Ordo files / ~{ordo_fixes} missal-format fixes; "
-        f"{blessing_heading_fixes} blessing heading-order fixes)"
+        f"{dodatek_files} dodatek files / ~{dodatek_fixes} formatting fixes; "
+        f"{blessing_heading_fixes} blessing heading-order fixes; "
+        f"{msze_wspolne_intro_fixes} msze-wspolne intro fixes; "
+        f"{index_updates} folder index updates)"
     )
 
 

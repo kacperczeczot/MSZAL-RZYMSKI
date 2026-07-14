@@ -11,12 +11,7 @@ languages:
 - pl
 section: owmr
 ---
-
 # OWMR — Ogólne wprowadzenie (wstęp)
-
-## OGÓLNE WPROWADZENIE DO MSZAŁU RZYMSKIEGO
-
-## WSTĘP
 
 1. Chrystus Pan, mając sprawować z uczniami ucztę paschalną, na której ustanowił Ofiarę swego Ciała i Krwi, polecił przygotować przestronną komnatę, usłaną (Łk 22, 12). Kościół zawsze uważał, że polecenie to odnosi się również do niego, gdy ustanawiał przepisy dotyczące sprawowania Najświętszej Eucharystii, co do przygotowania dusz ludzkich, miejsc, obrzędów i tekstów. Również obecne normy, wydane w oparciu o wolę Drugiego Powszechnego Soboru Watykańskiego, oraz nowy mszał, którym Kościół obrządku rzymskiego będzie się odtąd posługiwać przy sprawowaniu Mszy, są nowym dowodem tej troski Kościoła, jego wiary i niezmienionej miłości ku najwyższej tajemnicy eucharystycznej oraz świadczą o nieprzerwanej i ciągłej jego tradycji, mimo wprowadzenia pewnych rzeczy nowych.
 

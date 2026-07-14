@@ -9,7 +9,6 @@ languages:
 - pl
 section: proprium-sanctorum
 ---
-
 # Proprium sanctorum — czerwiec
 
 ## CZERWIEC
@@ -18,11 +17,11 @@ section: proprium-sanctorum
 
 ### Antyfona na wejście
 
-Ps 119(118), 85. 46
-Bezbożni opowiadali mi baśnie, * lecz one są niczym wobec Twojego
+Ps 119(118), 85. 46 Bezbożni opowiadali mi baśnie, * lecz one są niczym wobec Twojego
 
 **K.** Prawa. * Ja zaś świadczyłem o Twoich Rozkazach wobec królów, * a nie wstydziłem się. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty przez szaleństwo krzyża dałeś świętemu Justynowi, męczennikowi, głębokie poznanie Jezusa Chrystusa, † spraw, za jego wstawiennictwem, abyśmy odrzucili otaczające nas błędy * i utwierdzili się w wierze. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -37,6 +36,7 @@ Wszechmogący Boże, spraw, abyśmy godnie uczestniczyli w Misterium eucharystyc
 
 **K.** Postanowiłem, będąc wśród was, nie znać niczego więcej, * jak tylko Jezusa Chrystusa i to ukrzyżowanego. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Pokrzepieni Pokarmem eucharystycznym pokornie błagamy Cię, Boże, † abyśmy posłuszni naukom świętego Justyna, męczennika, * zawsze składali dziękczynienie za otrzymane dary. Przez Chrystusa, Pana naszego. 2 czerwca ŚWIĘTYCH MĘCZENNIKÓW MARCELINA I PIOTRA Wspomnienie dowolne Święci Marcelin i Piotr ponieśli śmierć męczeńską w czasie prześladowania chrześcijan za cesarza Dioklecjana. Dokładny opis ich śmierci przekazał papież Damazy. Nad grobem przy Via Labicana wzniesiono bazylikę. Msza wspólna o męczennikach, s. 13” – 17” lub s. 20” – 22”
@@ -49,6 +49,7 @@ Boże, Ty przez świętych męczenników Marcelina i Piotra, którzy mężnie wy
 
 **K.** W niebie radują się błogosławieni, * którzy poszli w ślady Chrystusa, * przelali swoją krew z miłości do Niego, * dlatego weselą się z Chrystusem bez końca. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Wszechmogący, wieczny Boże, Ty dałeś błogosławionym, Sadokowi i jego Towarzyszom, udział w męce Chrystusa, † wspomóż swoją łaską naszą słabość, abyśmy naśladując męczenników, którzy nie wahali się umrzeć za Ciebie, * odważnie wyznawali Cię naszym życiem. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -73,6 +74,7 @@ Panie, nasz Boże, w życiu błogosławionych męczenników Sadoka i Towarzyszy 
 
 **K.** Na ziemi święci męczennicy przelali krew za Chrystusa, * dlatego osiągnęli wieczną nagrodę w niebie. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty sprawiłeś, że krew męczenników stała się nasieniem chrześcijan, † daj aby rola Twojego Kościoła zroszona krwią świętych, Karola Lwangi i jego Towarzyszy, * przyniosła obfite plony. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, * który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Czerwiec 79’
@@ -105,8 +107,7 @@ Wszechmogący Boże, ześlij w nasze serca Ducha Świętego, † pod którego tc
 
 ### Antyfona na wejście
 
-Oz [^2], 14
-Zawiodę go na miejsce samotne * i będę mówił do jego serca.
+Oz [^2], 14 Zawiodę go na miejsce samotne * i będę mówił do jego serca.
 
 **K.** (O.
 **W.** Alleluja.)
@@ -135,6 +136,7 @@ Sławimy świętego Barnabę, * który został zaliczony do Apostołów; * był 
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty przeznaczyłeś do nawracania pogan świętego Barnabę, męża pełnego wiary i Ducha Świętego, † spraw, aby Twój Kościół słowem i czynem wiernie szerzył Ewangelię Chrystusa, * którą Apostoł odważnie głosił. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Por. Dz 11, 24
@@ -164,6 +166,7 @@ Ga [^2], 20
 
 **K.** Żyję już nie ja, lecz żyje we mnie Chrystus, * który mnie umiłował i za mnie wydał samego siebie. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Wszechmogący, wieczny Boże, Ty w miłosierdziu swoim oderwałeś błogosławioną Jolantę od zaszczytów i bogactw a sprawiłeś, że wybrała pokorne naśladowanie Twojego Syna, † przez jej zasługi i wstawiennictwo naucz nas tak używać dóbr ziemskich, * abyśmy mogli dojść do radości życia wiecznego. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. s
@@ -355,6 +358,7 @@ Panie, nasz Boże, niech dzięki Twojemu miłosierdziu i za wstawiennictwem Naj�
 
 **K.** Łk 1, 48-49 Błogosławić mnie będą wszystkie pokolenia, * gdyż wielkie rzeczy uczynił mi Wszechmogący, * święte jest Jego imię. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Oddając cześć Bożej Rodzicielce Maryi, Matce Nieustającej Pomocy, zostaliśmy pokrzepieni zbawiennym Sakramentem, † pokornie błagamy Cię, Boże, * abyśmy w wieczności radowali się owocami odkupienia. Przez Chrystusa, Pana naszego. x 28 czerwca ŚW. IRENEUSZA, BISKUPA I MĘCZENNIKA Wspomnienie obowiązkowe Św. Ireneusz urodził się w Smyrnie około roku 130. Był uczniem tamtejszego biskupa, św. Polikarpa, ucznia św. Jana Apostoła. Wiedziony duchem apostolskim udał się do Galii i tam został biskupem Lyonu. Jako wybitny teolog zwalczał w swoich pismach gnostyków wykazując, że tylko Kościół przechował wiernie tradycję otrzymaną od Apostołów. "Gdzie jest Kościół, tam jest Duch Święty, a On jest Prawdą". Poniósł śmierć męczeńską w Lyonie w 202 roku. Msza wspólna o męczennikach, s. 18” – 19”, albo o biskupach, s. 27” – 31”.
@@ -449,6 +453,7 @@ Ps 13(12), 6
 
 **K.** Moje serce cieszyć się będzie z Twojej pomocy, * śpiewać będę Panu, który obdarzył mnie dobrem. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty przygotowałeś w Sercu Najświętszej Maryi Panny godne mieszkanie dla Ducha Świętego, † spraw, abyśmy za wstawiennictwem Najświętszej Dziewicy * stali się świątynią Twojej chwały. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.

@@ -9,7 +9,6 @@ languages:
 - pl
 section: proprium-sanctorum
 ---
-
 # Proprium sanctorum — maj
 
 ## MAJ
@@ -22,6 +21,7 @@ Ps 128(127), 1-2
 
 **K.** Szczęśliwy człowiek, który służy Panu * i chodzi Jego drogami. * Będziesz spożywał owoc pracy rąk swoich, * szczęście osiągniesz i dobrze ci będzie. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Stwórco wszechświata, Ty nałożyłeś na ludzi obowiązek pracy, † spraw, abyśmy za przykładem świętego Józefa i pod jego opieką wykonywali prace, które nam powierzasz, * i otrzymali nagrodę przez Ciebie obiecaną. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -36,6 +36,7 @@ Kol 3, 17 Wszystko, cokolwiek działacie słowem lub czynem, * wszystko czyńcie
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, nasz Ojcze, posileni sakramentalnymi Darami pokornie Cię prosimy, † abyśmy za przykładem świętego Józefa świadczyli o miłości, którą wlałeś w nasze serca, * i cieszyli się owocami trwałego pokoju. Przez Chrystusa, Pana naszego. ŚW. ATANAZEGO, 2 maja BISKUPA I DOKTORA KOŚCIOŁA Wspomnienie obowiązkowe Św. Atanazy urodził się w Aleksandrii w 295 roku, już jako diakon odegrał wybitną rolę na Soborze Nicejskim (325), który potępił naukę Ariusza, zaprzeczającą bóstwu Chrystusa. Gdy został patriarchą Aleksandrii, niestrudzenie walczył słowem i piórem z arianizmem. Zachowując nieugiętą postawę w obronie prawd wiary, był pięć razy wydalany z Aleksandrii i spędził łącznie [^17] lat na wygnaniu. Umarł w Aleksandrii  2  maja 373 roku. Msza wspólna o biskupach, s. 27” – 31”, albo o doktorach Kościoła, s. 41” – 42”.
@@ -60,6 +61,7 @@ Panie, nasz Boże, wejrzyj na dary, które składamy obchodząc wspomnienie świ
 
 **K.** 1 Kor 1, 23-24 My głosimy Chrystusa ukrzyżowanego, * Chrystusa, który jest Bożą mocą i Bożą mądrością. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Wszechmogący Boże, przez ten Sakrament udzielaj zawsze życia i siły Twojemu Kościołowi, * który w łączności ze świętym Atanazym wyznaje prawdziwe bóstwo Twojego Syna. Który żyje i króluje na wieki wieków. 2 maja ŚW. ZYGMUNTA, KRÓLA I MĘCZENNIKA W Płocku: Głównego patrona miasta – Uroczystość Św. Zygmunt, król Burgundii (516-524), przeszedłszy z arianizmu na katolicyzm dążył do rozszerzenia wiary katolickiej wśród poddanych, sam dając przykład wielu cnót chrześcijańskich. Podczas najazdu pogańskich jeszcze Franków został  1  maja 524 roku utopiony w studni blisko Orleanu wraz z żoną i dwoma synami. Bijąca ze studni jasność sprawiłą, że ciało wydobyto i zaczęto szerzyć jego kult. Jest głównym patronem Płocka, gdzie znajduje się jego głowa. Maj 51’
@@ -86,6 +88,7 @@ Boże, Królu wieków, przyjmij Ofiarę pojednania i chwały, którą Ci składa
 
 **K.** Jeżeli z Chrystusem umarliśmy, * razem z Nim żyć będziemy. * Jeżeli trwamy w cierpliwości, * z Nim królować będziemy. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Wszechmogący Boże, z radością uczestniczyliśmy w Uczcie eucharystycznej, która jest pamiątką śmierci Twojego Syna, † spraw, abyśmy razem ze świętym Zygmuntem * mieli udział w zmartwychwstaniu i chwale Chrystusa. Który żyje i króluje na wieki wieków. 52’ Msze własne o świętych  3  maja NAJŚWIĘTSZEJ MARYI PANNY, KRÓLOWEJ POLSKI, Głównej patronki Polski – Uroczystość Naród polski wielokrotnie w ciągu swych dziejów doświadczał szczególnej opieki Matki Bożej. Moc tej opieki zajaśniała wyjątkowo podczas najazdu szwedzkiego. Po cudownej obronie Jasnej Góry przed Szwedami, król Jan Kazimierz 1 kwietnia 1656 uroczystym aktem oddał nasz kraj pod opiekę Matki Bożej, obierając Ją Królową Polski. Po odrodzeniu Polski Papież Pius XI ustanowił w 1924 roku specjalne święto Najświętszej Maryi Panny, Królowej Polski, i pozwolił je obchodzić w pamiętnym dniu uchwalenia Konstytucji 3 Maja. Papież Jan XXIII ogłosił Najświętszą Maryję Pannę Królową Polski, główną patronką kraju, obok świętych biskupów i męczenników: Wojciecha i Stanisława.
@@ -112,6 +115,7 @@ Wszechmogący Boże, wejrzyj litościwie na modlitwy i ofiary swojego ludu, † 
 
 **K.** Najdostojniejsza Królowo świata, * Maryjo, zawsze Dziewico, * która porodziłaś Chrystusa Pana, Zbawiciela wszystkich ludzi, * wypraszaj nam pokój i zbawienie. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, nasz Ojcze, oddając cześć Najświętszej Maryi Pannie, Królowej Polski, przyjęliśmy Sakrament odkupienia, † spraw, abyśmy zostali napełnieni Twoją łaską * i coraz głębiej uczestniczyli w tajemnicy zbawienia. Przez Chrystusa, Pana naszego. 4 maja ŚW. FLORIANA, MĘCZENNIKA Wspomnienie obowiązkowe W Krakowie: Patrona miasta – Święto Św. Florian był oficerem rzymskim. Za odważne wyznanie swej wiary podczas prześladowania chrześcijańskiego za czasów Dioklecjana poniósł śmierć męczeńską przez utopienie w rzece Anizie (obecnie w Austrii) w 304 roku. W roku 1184 relikwie świętego Floriana sprowadzono do Krakowa. Św. Florian jest patronem hutników i strażaków. Msza wspólna o męczennikach, s. 23”.
@@ -140,6 +144,7 @@ J 14, 8-9
 
 **K.** Panie, pokaż nam Ojca, a to nam wystarczy. * Filipie, kto Mnie zobaczył, zobaczył także i Ojca. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, nasz Ojcze, przez Najświętszy Sakrament, który przyjęliśmy, oczyść nasze umysły, † abyśmy jak apostołowie Filip i Jakub oglądali Ciebie w Twoim Synu * i mogli posiąść życie wieczne. Przez Chrystusa, Pana naszego. 7 maja NAJŚW. MARYI PANNY, MATKI ŁASKI BOŻEJ W diecezji kieleckiej: Wspomnienie obowiązkowe „Błogosławiona Dziewica, przeznaczona od wieków na Matkę Boga, stałą się na ziemi Matką-Żywicielką Boskiego Odkupiciela, w sposób szczególny przed innymi szlachetną towarzyszką i pokorną służebnicą Pana. W szczególny sposób współpracowała z dziełem Zbawiciela przez posłuszeństwo, wiarę, nadzieję i żarliwą miłość, aby odnowić nadprzyrodzone życie dusz. Dlatego stała się naszą matką w porządku łaski. To macierzyństwo Maryi w ekonomii łaski trwa nieustannie.” (KK)
@@ -148,6 +153,7 @@ Boże, nasz Ojcze, przez Najświętszy Sakrament, który przyjęliśmy, oczyść
 
 **K.** Hbr 4, 16 Przybliżmy się z ufnością do tronu łaski, * abyśmy otrzymali miłosierdzie * i znaleźli łaskę w stosownej chwili. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, z Twojej woli Najświętsza Maryja Panna wydała na świat Dawcę łaski i współdziałała z Nim w dziele odkupienia ludzi, † spraw, aby nam wyjednała obfite łaski * i doprowadziła nas do portu wiecznego zbawienia. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. 56’ Msze własne o świętych
@@ -158,11 +164,11 @@ Panie, nasz Boże, przyjmij dary złożone jako wyraz przebłagania i chwały, i
 
 ### Antyfona na Komunię
 
-Ap [^22], 17
-Duch i Oblubienica mówią: Przyjdź, * a kto słyszy, niech powie:
+Ap [^22], 17 Duch i Oblubienica mówią: Przyjdź, * a kto słyszy, niech powie:
 
 **K.** Przyjdź. * i kto odczuwa pragnienie, niech przyjdzie, * kto chce, niech wody życia darmo zaczerpnie. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, nasz Ojcze, pokrzepieni zbawiennym Pokarmem pokornie Cię prosimy, † abyśmy przez działanie Najświętszego Sakramentu i przez wstawiennictwo Najświętszej Dziewicy, ściślej zjednoczyli się z Chrystusem Pośrednikiem * i coraz wierniej współdziałali z dziełem odkupienia. Przez Chrystusa, Pana naszego. Maj 57’ 8 maja ŚW. STANISŁAWA, BISKUPA I MĘCZENNIKA, Głównego patrona Polski – Uroczystość Św. Stanisław urodził się w Szczepanowie około 1030 roku. Został kapłanem i kanonikiem diecezji krakowskiej, a od roku 1072 został jej biskupem. Jako pasterz stał na straży ładu moralnego i praw Kościoła. Popadł w konflikt z królem Bolesławem Śmiałym i został zabity 11 kwietnia 1079 roku podczas Mszy św. w kościele św. Michała na Skałce. Kult św. Stanisława szybko się rozpowszechnił, już w 1088 roku przeniesiono jego zwłoki ze Skałki na Wawel, gdzie spoczywają do dziś. Św. Stanisław jest obok NMP Królowej Polski, i św. Wojciecha, głównym patronem Polski oraz wielu polskich diecezji.
@@ -189,6 +195,7 @@ J 10, 14
 
 **K.** Ja jestem dobrym Pasterzem, * i znam owce moje, a moje Mnie znają. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Wszechmogący Boże, niech udział w Uczcie eucharystycznej umocni i pomnoży łaskę we wszystkich, którzy oddają cześć świętemu Stanisławowi, biskupowi, † aby zachowali nienaruszony dar wiary * i szli drogą zbawienia, którą wskazywał.
@@ -238,11 +245,11 @@ Boże, nasz Ojcze, napełniaj nas nieustannie Twoimi darami † i za wstawiennic
 
 ### Antyfona na wejście
 
-Flp [^1], 20-21
-Chrystus będzie uwielbiony w moim ciele, * czy to przez życie, czy przez śmierć; * dla mnie żyć, to Chrystus, * a śmierć jest mi zyskiem.
+Flp [^1], 20-21 Chrystus będzie uwielbiony w moim ciele, * czy to przez życie, czy przez śmierć; * dla mnie żyć, to Chrystus, * a śmierć jest mi zyskiem.
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty przez śmierć Twojego Syna chciałeś zgromadzić swoje rozproszone dzieci, † spraw, abyśmy gorliwie współpracowali z dziełem Chrystusa, * za które oddał życie święty Andrzej, męczennik. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. 62’ Msze własne o świętych
@@ -290,6 +297,7 @@ Panie, nasz Boże, niech ta święta Ofiara zapali nas takim ogniem miłości, *
 
 **K.** Baranek, który stoi w środku przed tronem, * będzie ich pasterzem i zaprowadzi ich do źródeł wody życia. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Wszechmogący Boże, niech przyjęty Najświętszy Sakrament da nam tę moc duszy, † dzięki której święty Jan, męczennik, wiernie Tobie służył * i odniósł zwycięstwo nad cierpieniem. Przez Chrystusa, Pana naszego. 24 maja NAJŚWIĘTSZEJ MARYI PANNY WSPOMOŻYCIELKI WIERNYCH Wspomnienie obowiązkowe Dzisiejsze święto ustanowił papież Pius VII w roku 1815 dla Rzymu i państwa kościelnego na podziękowanie za opiekę Matki Bożej nad Kościołem. W roku 1959 na prośbę biskupów polskich święto zostało wprowadzone w Polsce. Maj 65’
@@ -298,6 +306,7 @@ Wszechmogący Boże, niech przyjęty Najświętszy Sakrament da nam tę moc dusz
 
 **K.** Twoja chwała, Maryjo, nie zejdzie na wieki z ust ludzi * wspominających moc Boga. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty ustanowiłeś Najświętszą Maryję Pannę Matką i Wspomożycielką chrześcijan, † za Jej wstawiennictwem umocnij swój Kościół, * aby cierpliwie znosząc i zwyciężając miłością doświadczenia wewnętrzne i zewnętrzne, objawiał ludziom misterium Chrystusa. Który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Por. Jdt [^13], 19
@@ -334,6 +343,7 @@ Ps 64(63), 11
 
 **K.** Sprawiedliwy weseli się w Panu i do Niego się ucieka, * a wszyscy prawego serca się chlubią. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty dajesz chwałę świętym Twoim wiernym sługom, † spraw, aby Duch Święty zapalił w nas ogień miłości, * który przenikał serce świętego Filipa. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -392,19 +402,12 @@ Wszechmogący Boże, Ty przyjąłeś z upodobaniem posługę miłości, którą 
 
 **K.** Łk 1, 48-49 Błogosławić mnie będą wszystkie pokolenia, * gdyż wielkie rzeczy uczynił mi Wszechmocny, * święte jest Jego imię. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, niech Cię uwielbia Twój Kościół za wszelkie rzeczy, które uczyniłeś dla wiernych, † i jak święty Jan Chrzciciel z radością odczuł obecność Zbawiciela przed Jego narodzeniem, * tak niech Twój lud z weselem przyjmuje w tym Sakramencie zawsze żyjącego Chrystusa. Który żyje i króluje na wieki wieków.
-Maj 73’
-2 sobota maja
-NAJŚWIĘTSZEJ MARYI PANNY ŁASKAWEJ
-W Warszawie: Głównej patronki miasta – Uroczystość
-Msza jak w dniu  7  maja, s. 55'.
-Poniedziałek po Zesłaniu Ducha Świętego
-NAJŚWIĘTSZEJ MARYI PANNY,
-MATKI KOŚCIOŁA
-Święto W diecezji szczecińsko-kamieńskiej: Głównej patronki diecezji – Uroczystość
-„Błogosławiona dziewica Maryja ze względu na dar i zadanie boskiego macierzyństwa, dzięki któremu jednoczy się z Synem Odkupicielem i ze względu na swoje szczególne łaski i dary jest głęboko związana także z Kościołem: Boża Rodzicielka jest pierwowzorem Kościoła w porządku wiary, miłości i doskonałego zjednoczenia z Chrystusem” (KK)
+Maj 73’ 2 sobota maja NAJŚWIĘTSZEJ MARYI PANNY ŁASKAWEJ W Warszawie: Głównej patronki miasta – Uroczystość Msza jak w dniu  7  maja, s. 55'.
+Poniedziałek po Zesłaniu Ducha Świętego NAJŚWIĘTSZEJ MARYI PANNY, MATKI KOŚCIOŁA Święto W diecezji szczecińsko-kamieńskiej: Głównej patronki diecezji – Uroczystość „Błogosławiona dziewica Maryja ze względu na dar i zadanie boskiego macierzyństwa, dzięki któremu jednoczy się z Synem Odkupicielem i ze względu na swoje szczególne łaski i dary jest głęboko związana także z Kościołem: Boża Rodzicielka jest pierwowzorem Kościoła w porządku wiary, miłości i doskonałego zjednoczenia z Chrystusem” (KK)
 NA WEJŚCIE
 
 **K.** Uczniowie trwali jednomyślnie na modlitwie * razem z Maryją, Matką Jezusa. (O.

@@ -9,7 +9,6 @@ languages:
 - pl
 section: proprium-sanctorum
 ---
-
 # Proprium sanctorum — wrzesień
 
 ## WRZESIEŃ
@@ -18,11 +17,11 @@ section: proprium-sanctorum
 
 ### Antyfona na wejście
 
-Ps 27(26), 8-9
-O Tobie mówi moje serce: * Szukaj Jego oblicza. * Będę szukał oblicza Twego, Panie, * nie zakrywaj przede mną swojej twarzy.
+Ps 27(26), 8-9 O Tobie mówi moje serce: * Szukaj Jego oblicza. * Będę szukał oblicza Twego, Panie, * nie zakrywaj przede mną swojej twarzy.
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Panie Jezu Chryste, Ty poleciłeś dążyć do Ciebie przez pokorne kroczenie za Twoim krzyżem, † spraw łaskawie, abyśmy za wstawiennictwem błogosławionej Bronisławy, * po niedolach życia doczesnego mogli uczestniczyć w Twojej chwale. Który żyjesz i królujesz z Bogiem Ojcem w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -86,9 +85,7 @@ Iz [^7], 14; Mt 1, 21 Oto Panna porodzi Syna, * który wyzwoli swój lud z grzec
 
 Boże, Ty pokrzepiłeś swój Kościół Najświętszym Sakramentem, † napełnij go radością w święto Narodzenia Najświętszej Maryi Panny, * która dla całego świata stała się nadzieją i jutrzenką zbawienia. Przez Chrystusa, Pana naszego. 174’ Msze własne o świętych 8 września w diecezji warmińskiej: NARODZENIE NAJŚWIĘTSZEJ MARYI PANNY NAJŚWIĘTSZEJ MARYI PANNY GIETRZWAŁDZKIEJ Święto
 
-## MSZA WOTYWNA
-
-O NAJŚWIĘTSZEJ MARYI PANNIE GIETRZWAŁDZKIEJ
+## MSZA WOTYWNA O NAJŚWIĘTSZEJ MARYI PANNIE GIETRZWAŁDZKIEJ
 
 ### Antyfona na wejście
 
@@ -294,6 +291,7 @@ Ga [^2], 19-20
 
 **K.** Z Chrystusem zostałem przybity do krzyża. * Teraz zaś już nie ja żyję, * lecz żyje we mnie Chrystus. (O.
 **W.** Alleluja)
+
 ### Kolekta
 
 Boże, Ty uczyniłeś błogosławionego Władysława, kapłana, miłośnikiem i głosicielem Chrystusowego Krzyża, † spraw za jego wstawiennictwem, * abyśmy jako uczestnicy cierpień Chrystusa, zostali napełnieni radością, gdy się objawi w chwale. Który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.

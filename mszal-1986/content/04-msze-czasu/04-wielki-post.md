@@ -11,7 +11,6 @@ languages:
 - pl
 section: proprium-de-tempore
 ---
-
 # Msze okresu Wielkiego Postu
 
 > Tego dnia w czasie Mszy poświęca się popiół przygotowany z gałązek palm lub innych drzew, poświęconych w roku poprzednim i posypuje się nim głowy wiernych.
@@ -137,8 +136,8 @@ Wszechmogący Boże, spraw, abyśmy przez doroczne ćwiczenia wielkopostne post�
 
 Panie, nasz Boże, spraw, abyśmy z należytym usposobieniem złożyli Tobie tę Ofiarę, * którą uroczyście rozpoczynamy zbawienny dla nas okres Wielkiego Postu. Przez Chrystusa, Pana naszego.
 
-**K.** Prefacja na 1. niedzielę
-**W.** Postu, nr 12.
+**K.** Prefacja na 1. niedzielę **W.** Postu, nr 12.
+
 ### Antyfona na Komunię
 
 Mt 4, 4 Nie samym chlebem żyje człowiek, * lecz każdym słowem, które pochodzi z ust Bożych.
@@ -151,9 +150,7 @@ Pan cię osłoni swoją potęgą, * pod Jego opiekę się schronisz. Por. Ps 91(
 
 Posileni Chlebem z nieba, który ożywia wiarę, rozwija nadzieję i umacnia miłość, † prosimy Cię, Boże, naucz nas pragnąć Jezusa Chrystusa, chleba żywego i prawdziwego, * i żyć każdym słowem, które pochodzi z ust Twoich. Przez Chrystusa, Pana naszego. Pierwszy tydzień
 
-## PONIEDZIAŁEK
-
-PIERWSZEGO TYGODNIA WIELKIEGO POSTU
+## PONIEDZIAŁEK PIERWSZEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -175,9 +172,7 @@ Mt 25, 40. 34 Zaprawdę powiadam wam:* Wszystko, co uczyniliście jednemu z tych
 
 Wszechmogący Boże, spraw, niech przyjęty przez nas Sakrament uzdrowi nasze dusze i ciała, † abyśmy mogli radować się owocami łaski, * która zbawia całego człowieka. Przez Chrystusa, Pana naszego.
 
-## WTOREK
-
-PIERWSZEGO TYGODNIA WIELKIEGO POSTU
+## WTOREK PIERWSZEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -199,9 +194,7 @@ Ps 4, 2 Kiedy Cię wzywam, odpowiedz mi, Boże, * który wymierzasz mi sprawiedl
 
 Boże, nasz Ojcze, przez Najświętszy Sakrament udziel nam prawdziwej mądrości, † abyśmy nauczyli się umiaru w zaspokajaniu ziemskich pragnień * i umiłowali dobra wieczne. Przez Chrystusa, Pana naszego. Pierwszy tydzień
 
-## ŚRODA
-
-PIERWSZEGO TYGODNIA WIELKIEGO POSTU
+## ŚRODA PIERWSZEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -223,9 +216,7 @@ Por. Ps 5, 12 Niech się cieszą wszyscy, którzy uciekają się do Ciebie, Pani
 
 Boże, nasz Ojcze, Ty nieustannie nas posilasz Najświętszym Sakramentem, † spraw, niech Pokarm eucharystyczny nas umocni * i da nam życie wieczne. Przez Chrystusa, Pana naszego.
 
-## CZWARTEK
-
-PIERWSZEGO TYGODNIA WIELKIEGO POSTU
+## CZWARTEK PIERWSZEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -247,9 +238,7 @@ Mt 7, 8 Każdy, kto prosi, otrzymuje, * kto szuka, znajdzie, * a kołaczącemu o
 
 Panie, nasz Boże, spraw, niech Najświętszy Sakrament, który ustanowiłeś, aby nas umocnić na drodze wiodącej do zbawienia, * stanie się dla nas lekarstwem teraz i w przyszłości. Przez Chrystusa, Pana naszego. Pierwszy tydzień
 
-## PIĄTEK
-
-PIERWSZEGO TYGODNIA WIELKIEGO POSTU
+## PIĄTEK PIERWSZEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -271,9 +260,7 @@ Ez [^33], 11 Pan mówi: Nie chcę śmierci grzesznika, * lecz aby się nawróci�
 
 Boże, nasz Ojcze, niech przyjęcie Najświętszego Sakramentu nas odrodzi, † niech nas oczyści z dawnych grzechów * i da nam udział w tajemnicy zbawienia. Przez Chrystusa, Pana naszego.
 
-## SOBOTA
-
-PIERWSZEGO TYGODNIA WIELKIEGO POSTU
+## SOBOTA PIERWSZEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -315,8 +302,8 @@ Por. Ps 25(24), 6. 2. 22
 
 Wszechmogący Boże, niech ta Ofiara wyjedna nam przebaczenie grzechów † i niech uświęci nasze dusze i ciała, * abyśmy godnie obchodzili święta wielkanocne. Przez Chrystusa, Pana naszego.
 
-**K.** Prefacja na 2. niedzielę
-**W.** Postu, nr 13.
+**K.** Prefacja na 2. niedzielę **W.** Postu, nr 13.
+
 ### Antyfona na Komunię
 
 Mt 17, 5 To jest mój Syn umiłowany, w którym mam upodobanie, * Jego słuchajcie.
@@ -325,9 +312,7 @@ Mt 17, 5 To jest mój Syn umiłowany, w którym mam upodobanie, * Jego słuchajc
 
 Boże, nasz Ojcze, przyjąwszy Najświętszy Sakrament składamy Tobie dziękczynienie † za to, że nam, pielgrzymującym na ziemi, * już teraz pozwalasz uczestniczyć w życiu wiecznym. Przez Chrystusa, Pana naszego.
 
-## PONIEDZIAŁEK
-
-DRUGIEGO TYGODNIA WIELKIEGO POSTU
+## PONIEDZIAŁEK DRUGIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -349,9 +334,7 @@ Boże, Ty nam pozwalasz uczestniczyć w świętych tajemnicach, † przyjmij ła
 
 Miłosierny Boże, niech ta Komunia oczyści nas z grzechów * i zapewni nam udział w radościach nieba. Przez Chrystusa, Pana naszego.
 
-## WTOREK
-
-DRUGIEGO TYGODNIA WIELKIEGO POSTU
+## WTOREK DRUGIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -373,9 +356,7 @@ Ps 9, 2-3 Opowiem wszystkie cudowne Twe dzieła. * Cieszyć się będę i radowa
 
 Boże, nasz Ojcze, spraw, abyśmy posileni na eucharystycznej Uczcie prowadzili święte życie, * ufni w Twoje niewyczerpane miłosierdzie. Przez Chrystusa, Pana naszego.
 
-## ŚRODA
-
-DRUGIEGO TYGODNIA WIELKIEGO POSTU
+## ŚRODA DRUGIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -397,9 +378,7 @@ Mt 20, 28 Syn Człowieczy nie przyszedł, aby Mu służono, * lecz aby służyć
 
 Prosimy Cię, Panie, nasz Boże, † niech Najświętszy Sakrament, w którym nam dałeś zadatek nieśmiertelności, * pomoże nam osiągnąć wieczne zbawienie. Przez Chrystusa, Pana naszego.
 
-## CZWARTEK
-
-DRUGIEGO TYGODNIA WIELKIEGO POSTU
+## CZWARTEK DRUGIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -421,9 +400,7 @@ Ps 119(118), 1 Błogosławieni, których droga nieskalana, * którzy postępują
 
 Panie, nasz Boże, niech trwa w nas działanie tej Ofiary * i niech się umacniają jej owoce w naszym życiu. Przez Chrystusa, Pana naszego.
 
-## PIĄTEK
-
-DRUGIEGO TYGODNIA WIELKIEGO POSTU
+## PIĄTEK DRUGIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -445,9 +422,7 @@ Miłosierny Boże, niech Twoja łaska pomoże nam prowadzić oddane Tobie życie
 
 Panie, nasz Boże, w Najświętszym Sakramencie otrzymaliśmy zadatek wiecznego zbawienia, † daj nam tak gorliwie do niego dążyć, * abyśmy je osiągnęli. Przez Chrystusa, Pana naszego.
 
-## SOBOTA
-
-DRUGIEGO TYGODNIA WIELKIEGO POSTU
+## SOBOTA DRUGIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -491,9 +466,7 @@ Por. Ez [^36], 23-26
 
 Miłosierny Boże, przez tę Ofiarę pojednania odpuść nam nasze winy, † i udziel nam łaski, * abyśmy umieli przebaczać naszym braciom. Przez Chrystusa, Pana naszego.
 
-**K.** Jeżeli odczytano Ewangelię o Samarytance, prefacja na 3 niedzielę
-**W.** Postu,
-> Jeżeli nie odczytano Ewangelii o Samarytance, 1 lub 2 prefacja wielkopostna
+**K.** Jeżeli odczytano Ewangelię o Samarytance, prefacja na 3 niedzielę **W.** Postu, > Jeżeli nie odczytano Ewangelii o Samarytance, 1 lub 2 prefacja wielkopostna
 
 nr [^14]. nr 8 – 9. Trzeci tydzień
 
@@ -505,9 +478,7 @@ Jeśli odczytano Ewangelię o Samarytance z wodą: J 4, 14 Kto będzie pił wod�
 
 Boże, Ty nas karmisz na ziemi Chlebem eucharystycznym, który jest zadatkiem niebieskiej chwały, † pokornie Cię prosimy, * spraw, aby w naszym życiu ukazały się skutki działania Najświętszego Sakramentu. Przez Chrystusa, Pana naszego.
 
-## PONIEDZIAŁEK
-
-TRZECIEGO TYGODNIA WIELKIEGO POSTU
+## PONIEDZIAŁEK TRZECIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -529,9 +500,7 @@ Ps 117(116), 1. 2 Chwalcie Pana, wszystkie narody, * bo potężna jest nad nami 
 
 Boże, nasz Ojcze, niech udział w Twoim Sakramencie nas oczyści * i obdarzy łaską jedności. Przez Chrystusa, Pana naszego. Trzeci tydzień
 
-## WTOREK
-
-TRZECIEGO TYGODNIA WIELKIEGO POSTU
+## WTOREK TRZECIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -553,9 +522,7 @@ Ps 15(14), 1-2 Kto będzie przebywał w Twym przybytku, Panie, * kto zamieszka n
 
 Panie, nasz Boże, niech udział w świętej Ofierze wleje w nas nowe życie, * niech nas uwolni od winy i zapewni nam obronę. Przez Chrystusa, Pana naszego.
 
-## ŚRODA
-
-TRZECIEGO TYGODNIA WIELKIEGO POSTU
+## ŚRODA TRZECIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -577,9 +544,7 @@ Ps 16(15), 11 Ty, Panie, ukażesz mi ścieżkę życia, * pełnię radości przy
 
 Wszechmogący Boże, niech nas uświęci Chleb eucharystyczny, któryśmy spożyli, † niech nas oczyści z wszelkich grzechów * i uczyni godnymi Twoich obietnic. Przez Chrystusa, Pana naszego. Trzeci tydzień
 
-## CZWARTEK
-
-TRZECIEGO TYGODNIA WIELKIEGO POSTU
+## CZWARTEK TRZECIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -601,9 +566,7 @@ Ps 119(118), 4-5 Panie, Ty po to dałeś swoje przykazania, * aby przestrzegano 
 
 Boże, Ty nas posiliłeś Najświętszym Sakramentem, † udzie- laj nam swojej pomocy, * aby łaska odkupienia, którą otrzymujemy w eucharystycznej Ofierze, przekształciła nasze życie. Przez Chrystusa, Pana naszego.
 
-## PIĄTEK
-
-TRZECIEGO TYGODNIA WIELKIEGO POSTU
+## PIĄTEK TRZECIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -625,9 +588,7 @@ Miłować Boga całym sercem, * a bliźniego jak siebie samego, * więcej znaczy
 
 Panie, nasz Boże, przeniknij swoją mocą nasze dusze i ciała † i spraw, abyśmy osiągnęli pełnię zbawienia, * w którym uczestniczymy przez Komunię świętą. Przez Chrystusa, Pana naszego. Trzeci tydzień
 
-## SOBOTA
-
-TRZECIEGO TYGODNIA WIELKIEGO POSTU
+## SOBOTA TRZECIEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -672,8 +633,7 @@ Por. Iz [^66], 10-11
 Panie, nasz Boże, z radością przynosimy Tobie dary na Ofiarę, która nas uzdrawia, † i pokornie Cię prosimy, * abyśmy ją złożyli z należną czcią i z żywą wiarą za zbawienie świata.
 Przez Chrystusa, Pana naszego.
 
-**K.** Jeżeli odczytano Ewangelię o niewidomym od urodzenia, prefacja na 4 niedzielę
-**W.** Postu, nr 15.
+**K.** Jeżeli odczytano Ewangelię o niewidomym od urodzenia, prefacja na 4 niedzielę **W.** Postu, nr 15.
 > Jeżeli nie odczytano Ewangelii o niewidomym od urodzenia, 1 lub 2 prefacja wielkopostna, nr 8 – 9.
 
 Czwarty tydzień
@@ -686,9 +646,7 @@ Jeśli odczytano Ewangelię o niewidomym od urodzenia: Pan dotknął moich oczu,
 
 Boże, Ty oświecasz każdego człowieka na ten świat przychodzącego, † oświeć nasze serca światłem swojej łaski, * aby nasze myśli zawsze były godne Ciebie, a nasza miłość ku Tobie szczera. Przez Chrystusa, Pana naszego.
 
-## PONIEDZIAŁEK
-
-CZWARTEGO TYGODNIA WIELKIEGO POSTU
+## PONIEDZIAŁEK CZWARTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -710,9 +668,7 @@ Ez [^36], 27 Ducha mojego tchnę do waszego wnętrza * i sprawię, że będzieci
 
 Panie, nasz Boże, przez Najświętszy Sakrament, który przyjęliśmy, odnów i uświęć nasze życie, * i doprowadź nas do wiecznej ojczyzny. Przez Chrystusa, Pana naszego. Czwarty tydzień
 
-## WTOREK
-
-CZWARTEGO TYGODNIA WIELKIEGO POSTU
+## WTOREK CZWARTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -734,9 +690,7 @@ Ps 23(22), 1-2 Pan jest moim pasterzem, niczego mi nie braknie, * pozwala mi le�
 
 Wszechmogący Boże, oczyść nasze dusze i odnów je przez Najświętszy Sakrament, * spraw, aby także nasze ciało znalazło w nim pomoc w życiu doczesnym i zadatek nieśmiertelności. Przez Chrystusa, Pana naszego.
 
-## ŚRODA
-
-CZWARTEGO TYGODNIA WIELKIEGO POSTU
+## ŚRODA CZWARTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -758,9 +712,7 @@ J 3, 17 Bóg nie posłał swojego Syna na świat po to, aby świat potępił, * 
 
 Wszechmogący Boże, nie dopuść, aby przyjęcie Najświętszego Sakramentu stało się powodem oskarżenia dla Twoich wiernych, * skoro dałeś go jako lekarstwo. Przez Chrystusa, Pana naszego. Czwarty tydzień
 
-## CZWARTEK
-
-CZWARTEGO TYGODNIA WIELKIEGO POSTU
+## CZWARTEK CZWARTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -782,9 +734,7 @@ Jr 31, 33 Umieszczę swe prawo w głębi ich wnętrza i wypiszę na ich sercu. *
 
 Miłosierny Boże, niech Sakrament, który przyjęliśmy, oczyści nas i uwolni od wszelkich grzechów, jakie obciążają nasze sumienia, * abyśmy mogli się radować pełnią Twojej łaski. Przez Chrystusa, Pana naszego.
 
-## PIĄTEK
-
-CZWARTEGO TYGODNIA WIELKIEGO POSTU
+## PIĄTEK CZWARTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -806,9 +756,7 @@ Ef [^1], 7 W Chrystusie mamy odkupienie przez krew Jego, * odpuszczenie grzechó
 
 Panie, nasz Boże, Najświętszy Sakrament oznacza przejście od Starego do Nowego Przymierza, † spraw, abyśmy porzucili stare grzeszne przyzwyczajenia * i odnowili się w świętości. Przez Chrystusa, Pana naszego. Czwarty tydzień
 
-## SOBOTA
-
-CZWARTEGO TYGODNIA WIELKIEGO POSTU
+## SOBOTA CZWARTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -850,8 +798,7 @@ Prosimy Cię, Panie, nasz Boże, † udziel nam łaski, abyśmy gorliwie naślad
 
 Wysłuchaj nas, wszechmogący Boże, † i przez tę Ofiarę oczyść z grzechów swoich wiernych, * którym dałeś poznać prawdy chrześcijańskiej wiary. Przez Chrystusa, Pana naszego.
 
-**K.** Jeśli odczytano Ewangelię o wskrzeszeniu Łazarza, prefacja na 5 niedzielę
-**W.** Postu, nr 16.
+**K.** Jeśli odczytano Ewangelię o wskrzeszeniu Łazarza, prefacja na 5 niedzielę **W.** Postu, nr 16.
 > Jeśli nie odczytano Ewangelii o wskrzeszeniu Łazarza, 1 lub 2 prefacja wielkopostna, nr 8 – 9.
 
 ### Antyfona na Komunię
@@ -868,9 +815,7 @@ J 8, 10-11 Niewiasto, nikt ciebie nie potępił? * Nikt, Panie. * I ja ciebie ni
 
 Wszechmogący Boże, prosimy Cię, abyśmy zawsze byli żywymi członkami Chrystusa, * którego Ciało i Krew przyjmujemy. Przez Chrystusa, Pana naszego.
 
-## PONIEDZIAŁEK
-
-PIĄTEGO TYGODNIA WIELKIEGO POSTU
+## PONIEDZIAŁEK PIĄTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -900,9 +845,7 @@ J 8, 12 Ja jestem światłością świata, * kto idzie za Mną, nie będzie chod
 
 Umocnieni łaską Najświętszego Sakramentu, prosimy Cię, Boże, † oczyść nas ze złych skłonności, * abyśmy naśladując Chrystusa, zdążali do Ciebie. Przez Chrystusa, Pana naszego. Piąty tydzień
 
-## WTOREK
-
-PIĄTEGO TYGODNIA WIELKIEGO POSTU
+## WTOREK PIĄTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -928,9 +871,7 @@ J 12, 32
 
 Wszechmogący Boże, spraw, aby wytrwały udział w Twoich misteriach * zbliżał nas do Ciebie. Przez Chrystusa, Pana naszego.
 
-## ŚRODA
-
-PIĄTEGO TYGODNIA WIELKIEGO POSTU
+## ŚRODA PIĄTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -954,9 +895,7 @@ Kol 1, 13-14 Bóg nas przeniósł do królestwa swego umiłowanego Syna, * w kt�
 
 Wszechmogący Boże, niech przyjęty Sakrament przyniesie nam uzdrowienie, † niech oczyści nasze serca ze złych skłonności * i utwierdzi nas w przyjaźni z Tobą. Przez Chrystusa, Pana naszego. Piąty tydzień
 
-## CZWARTEK
-
-PIĄTEGO TYGODNIA WIELKIEGO POSTU
+## CZWARTEK PIĄTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -980,9 +919,7 @@ Rz [^8], 32 Bóg nie oszczędził własnego Syna, * lecz wydał Go za nas wszyst
 
 Posileni Chlebem dającym zbawienie, prosimy Cię, miłosierny Boże, † spraw, aby Sakrament, który jest naszym pokarmem na ziemi, * zapewnił nam udział w życiu wiecznym. Przez Chrystusa, Pana naszego.
 
-## PIĄTEK
-
-PIĄTEGO TYGODNIA WIELKIEGO POSTU
+## PIĄTEK PIĄTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 
@@ -1006,9 +943,7 @@ Miłosierny Boże, spraw, abyśmy zawsze godnie się zbliżali do Twojego ołtar
 
 Boże, nasz Ojcze, niech przyjęty Sakrament zawsze nas broni * i oddala od nas wszystko, co może nam szkodzić. Przez Chrystusa, Pana naszego. Piąty tydzień
 
-## SOBOTA
-
-PIĄTEGO TYGODNIA WIELKIEGO POSTU
+## SOBOTA PIĄTEGO TYGODNIA WIELKIEGO POSTU
 
 ### Antyfona na wejście
 

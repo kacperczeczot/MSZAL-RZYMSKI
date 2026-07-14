@@ -11,19 +11,17 @@ languages:
 - pl
 section: owmr
 ---
-
-# OWMR — Rozdział II
-
-## ROZDZIAŁ II
+# ROZDZIAŁ II STRUKTURA, ELEMENTY I CZĘŚCI MSZY ŚWIĘTEJ
 
 ## STRUKTURA, ELEMENTY I CZĘŚCI MSZY ŚWIĘTEJ
 
-### I. OGÓLNA STRUKTURA MSZY
+## I. OGÓLNA STRUKTURA MSZY
+
 7. W Mszy, czyli Wieczerzy Pańskiej, lud Boży gromadzi się pod przewodnictwem kapłana, który zastępuje Chrystusa, aby sprawować pamiątkę Pana, czyli Ofiarę eucharystyczną[^13]. Dlatego do lokalnego zgromadzenia Kościoła świętego odnosi się w szczególny sposób obietnica Chrystusa: „Gdzie są dwaj albo trzej zebrani w Imię moje, tam jestem pośród nich” (Mt 18,20). W czasie odprawiania Mszy, w której została uwieczniona ofiara Krzyża[^14], Chrystus jest rzeczywiście obecny w samym zgromadzeniu, zebranym w Jego imię, w osobie kapłana, w swoim słowie i wreszcie w sposób substancjalny i trwały pod postaciami eucharystycznymi[^15].
 
 8. Msza św. składa się jak gdyby z dwóch części: z liturgii słowa i liturgii eucharystycznej; są one ze sobą tak ściśle złączone, że tworzą jeden akt kultu[^16]. W Mszy przygotowywany jest stół słowa Bożego i Ciała Chrystusowego, z którego wierni otrzymują naukę i pokarm[^17]. Pozostałe zaś obrzędy otwierają lub kończą akcję liturgiczną.
 
-### II. RÓŻNE ELEMENTY MSZY
+## II. RÓŻNE ELEMENTY MSZY
 
 #### Czytanie i wyjaśnianie słowa Bożego
 
@@ -73,7 +71,7 @@ b) inne zaś towarzyszą jakiemuś obrzędowi: śpiew na wejście, na ofiarowani
 
 23. Należy także zachowywać w stosownym czasie sakralne milczenie, jako część akcji liturgicznej[^30]. Natura milczenia uzależniona jest od momentu Mszy, w którym ono występuje. I tak w czasie aktu pokuty i po wezwaniu do modlitwy każdy skupia się w sobie; po czytaniu lub po homilii uczestnicy krótko rozważają to, co usłyszeli, po Komunii zaś w sercu swoim wielbią Boga i modlą się.
 
-### III. POSZCZEGÓLNE CZĘŚCI MSZY
+## III. POSZCZEGÓLNE CZĘŚCI MSZY
 
 #### A) Obrzędy wstępne
 
@@ -187,7 +185,13 @@ d) za wspólnotę miejscową. Jednakże podczas niektórych obchodów o charakte
 
 #### B) Liturgia eucharystyczna
 
-48. Chrystus ustanowił w czasie Ostatniej Wieczerzy ofiarę i ucztę paschalną, przez którą staje się ciągle obecna w Kościele ofiara krzyża, gdy kapłan, przedstawiający Chrystusa Pana, spełnia to, co sam Pan uczynił i polecił spełniać uczniom na swoją pamiątkę[^40]. Chrystus wziął chleb i kielich, dzięki czynił, łamał i dawał uczniom swoim mówiąc: „Bierzcie, jedzcie, pijcie, to jest Ciało moje; to jest kielich Krwi mojej. To czyńcie na moją pamiątkę”. Dlatego też Kościół tak ułożył cały obrzęd liturgii eucharystycznej, że jego części odpowiadają tym słowom i czynnościom Chrystusa. A mianowicie: 1) Podczas przygotowania darów przynosi się na ołtarz chleb, wino i wodę, czyli te elementy, które Chrystus wziął w swoje ręce. 2) W czasie modlitwy eucharystycznej składa się Bogu dziękczynienie za całe dzieło zbawienia, a dary ofiarne stają się Ciałem i krwią Chrystusa. 3) Przez łamanie jednego chleba ukazuje się jedność wiernych, a w Komunii wierni przyjmują Ciało i Krew Pana w taki sam sposób, jak Apostołowie z rąk samego Chrystusa.
+48. Chrystus ustanowił w czasie Ostatniej Wieczerzy ofiarę i ucztę paschalną, przez którą staje się ciągle obecna w Kościele ofiara krzyża, gdy kapłan, przedstawiający Chrystusa Pana, spełnia to, co sam Pan uczynił i polecił spełniać uczniom na swoją pamiątkę[^40]. Chrystus wziął chleb i kielich, dzięki czynił, łamał i dawał uczniom swoim mówiąc: „Bierzcie, jedzcie, pijcie, to jest Ciało moje; to jest kielich Krwi mojej. To czyńcie na moją pamiątkę”. Dlatego też Kościół tak ułożył cały obrzęd liturgii eucharystycznej, że jego części odpowiadają tym słowom i czynnościom Chrystusa. A mianowicie:
+
+1) Podczas przygotowania darów przynosi się na ołtarz chleb, wino i wodę, czyli te elementy, które Chrystus wziął w swoje ręce.
+
+2) W czasie modlitwy eucharystycznej składa się Bogu dziękczynienie za całe dzieło zbawienia, a dary ofiarne stają się Ciałem i krwią Chrystusa.
+
+3) Przez łamanie jednego chleba ukazuje się jedność wiernych, a w Komunii wierni przyjmują Ciało i Krew Pana w taki sam sposób, jak Apostołowie z rąk samego Chrystusa.
 
 ##### Przygotowanie darów
 

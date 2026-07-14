@@ -11,10 +11,9 @@ languages:
 - pl
 section: owmr
 ---
+# ROZDZIAŁ VI RZECZY POTRZEBNE DO SPRAWOWANIA MSZY ŚWIĘTEJ
 
-# OWMR — Rozdział VI
-
-## ROZDZIAŁ VI RZECZY POTRZEBNE DO SPRAWOWANIA MSZY ŚWIĘTEJ I. CHLEB I WINO DO SPRAWOWANIA EUCHARYSTII
+## I. CHLEB I WINO DO SPRAWOWANIA EUCHARYSTII
 
 281. Idąc za przykładem Chrystusa Pana, Kościół zawsze używał do odprawiania uczty Pańskiej chleba i wina z wodą.
 
@@ -28,13 +27,13 @@ section: owmr
 
 286. Jeśli po konsekracji lub w czasie przyjmowania Komunii św. kapłan spostrzeże, że zamiast wina wlano wodę, po usunięciu wody do jakiegoś naczynia, wlewa do kielicha wino z wodą i konsekruje wypowiadając słowa dotyczące konsekracji kielicha, nie ma zaś obowiązku powtórnego konsekrowania chleba.
 
-### II. SPRZĘTY LITURGICZNE – ZASADY OGÓLNE
+## II. SPRZĘTY LITURGICZNE – ZASADY OGÓLNE
 
 287. Podobnie jak w budowaniu kościołów, tak też w sporządzaniu sprzętów liturgicznych Kościół dopuszcza sztukę każdego kraju i przyjmuje takie ujęcia, które są zgodne z duchem i tradycją poszczególnych narodów, byleby wszystko to odpowiadało użytkowemu przeznaczeniu sprzętów liturgicznych[^1]. Także i w tej dziedzinie troszczyć się należy o zachowanie szlachetnej prostoty, która doskonale się łączy z prawdziwą sztuką.
 
 288. Do wykonywania sprzętów liturgicznych oprócz tradycyjnych tworzyw można stosować materiały, które według współczesnej oceny są szlachetne, trwałe i odpowiednie na użytek sakralny. Orzeczenia dla poszczególnych krajów wydają Konferencje Episkopatu.
 
-### III. NACZYNIA LITURGICZNE
+## III. NACZYNIA LITURGICZNE
 
 289. Wśród rzeczy wymaganych do odprawiania Mszy specjalnym szacunkiem należy otoczyć naczynia liturgiczne, wśród nich zaś głównie kielich i patenę, w których ofiaruje się wino i chleb, konsekruje się je i spożywa.
 
@@ -52,7 +51,7 @@ section: owmr
 
 296. Przy błogosławieniu i poświęcaniu naczyń liturgicznych należy zachować obrzędy przepisane w księgach liturgicznych.
 
-### IV. SZATY LITURGICZNE
+## IV. SZATY LITURGICZNE
 
 297. W Kościele, który jest Ciałem Chrystusa, nie wszyscy członkowie spełniają jednakowe czynności. Ta różność funkcji w sprawowaniu kultu ukazuje się zewnętrznie przez różność szat liturgicznych. Dlatego te szaty powinny być znakiem funkcji właściwej każdemu z posługujących. Poza tym szaty liturgiczne powinny podkreślać piękno czynności liturgicznych.
 
@@ -94,7 +93,7 @@ f) Koloru różowego można użyć w niedzielę Gaudete (3 Adwentu) i w niedziel
 
 310. Msze obrzędowe odprawia się w kolorze przewidzianym dla tej Mszy, albo w białym, albo w świątecznym; Msze w różnych potrzebach w kolorze dnia lub okresu, albo w kolorze fioletowym, jeżeli mają charakter pokutny, np. nr [^33], 39, 52; Msze wotywne w kolorze przewidzianym dla tej Mszy albo w kolorze dnia, albo okresu liturgicznego.
 
-### V. INNE RZECZY PRZEZNACZONE DO UŻYTKU KOŚCIELNEGO
+## V. INNE RZECZY PRZEZNACZONE DO UŻYTKU KOŚCIELNEGO
 
 311. Oprócz naczyń i szat liturgicznych, które muszą być zrobione z określonego materiału, inne sprzęty przeznaczone do użytku liturgicznego lub jakiegokolwiek innego zastosowania w kościele winny być godne i odpowiadać swojemu celowi.
 

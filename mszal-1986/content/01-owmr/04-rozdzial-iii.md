@@ -11,16 +11,13 @@ languages:
 - pl
 section: owmr
 ---
-
-# OWMR — Rozdział III
-
-## ROZDZIAŁ III
+# ROZDZIAŁ III ZADANIA I FUNKCJE W CZASIE MSZY ŚW.
 
 58. Każdy z uczestników zgromadzenia eucharystycznego ma prawo i obowiązek wnieść wkład we wspólne uczestnictwo, w zależności od stopnia święceń i od spełnianej funkcji[^45]
 
 > Wszyscy zatem, tak słudzy liturgii, jak wierni, pełniąc swoje funkcje, mają czynić tylko to wszystko, co do nich należy 46 , aby w ten sposób w samym porządku akcji liturgicznej ukazywał się Kościół ze swą strukturą różnych święceń i posług.
 
-### I. FUNKCJE ZWIĄZANE Z WYŻSZYMI ŚWIĘCENIAMI
+## I. FUNKCJE ZWIĄZANE Z WYŻSZYMI ŚWIĘCENIAMI
 
 59. Każdym prawowitym odprawieniem Eucharystii kieruje biskup bądź osobiście, bądź przez swych pomocników, kapłanów [^47] . Kiedy biskup uczestniczy w Mszy, na której jest zgromadzony lud, wypada, aby on sam przewodniczył zgromadzeniu i odprawiał ją w łączności z kapłanami, jeśli to możliwe, koncelebrując z nimi. Nie chodzi przy tym o powiększenie zewnętrznej wystawności obrzędu, lecz o to, by w pełniejszym świetle ukazać tajemnicę Kościoła, który jest sakramentem jedności [^48] . Jeśli zaś biskup nie sprawuje sam Eucharystii, lecz kogo innego wyznacza do odprawiania, wypada, aby sam pokierował liturgią słowa i na końcu Mszy udzielił błogosławieństwa.
 
@@ -28,7 +25,7 @@ section: owmr
 
 61. Wśród usługujących przy ołtarzu pierwsze miejsce zajmuje diakon, którego urząd od samego początku otaczano w Kościele wielkim szacunkiem. Podczas Mszy bowiem diakon ma do spełnienia jemu tylko właściwe funkcje: czyta Ewangelię, niekiedy głosi słowo Boże, podaje wiernym intencje modlitwy powszechnej, usługuje kapłanowi, rozdziela wiernym Eucharystię, zwłaszcza pod postacią wina, a w pewnych wypadkach podaje całemu zgromadzeniu wskazówki dotyczące gestów i postawy ciała.
 
-### II. ZADANIA I FUNKCJE LUDU BOŻEGO
+## II. ZADANIA I FUNKCJE LUDU BOŻEGO
 
 62. Podczas odprawiania Mszy wierni tworzą społeczność świętą, lud nabyty przez Boga i królewskie kapłaństwo, aby dziękować Bogu, składać w ofierze niepokalaną Hostię nie tylko przez ręce kapłana, ale razem z nim, i uczyć się składania samych siebie w ofierze[^50]. Niech się tedy starają okazać to przez głęboką pobożność i miłość względem braci, którzy uczestniczą w tej samej akcji liturgicznej. Niech się też wystrzegają wszelkiego indywidualizmu i wyróżniania się, pamiętając o tym, że mają wspólnego Ojca w niebie i że wobec tego wszyscy są sobie braćmi. Niech więc tworzą jedno ciało, kiedy słuchają słowa Bożego czy też biorą udział w modlitwach i śpiewie, a szczególnie kiedy wspólnie składają ofiarę i wspólnie przystępują do stołu Pańskiego. Jedność tę dobrze ukazuje wspólne zachowanie tych samych gestów i tej samej postawy ciała. Niech zatem wierni z radością służą ludowi Bożemu, ilekroć się ich zaprasza do pełnienia jakiejś szczególnej funkcji liturgicznej.
 
@@ -36,7 +33,7 @@ section: owmr
 
 64. Powinien być również kantor albo dyrygent chóru, który by podtrzymywał śpiew całego ludu i nim kierował. Co więcej, gdy nie ma chóru, wtedy do kantora należy czuwanie nad wykonaniem poszczególnych śpiewów; wierni uczestniczą w śpiewie części, które do nich należą [^52] .
 
-### III. SZCZEGÓLNE FUNKCJE LITURGICZNE
+## III. SZCZEGÓLNE FUNKCJE LITURGICZNE
 
 65. Akolita jest ustanowiony po to, aby usługiwał przy ołtarzu i pomagał kapłanowi i diakonowi. Przede wszystkim ma przygotowywać ołtarz i naczynia liturgiczne oraz rozdawać wiernym Eucharystię, której szafarzem nadzwyczajnym jest ustanowiony.
 

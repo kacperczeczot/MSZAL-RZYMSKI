@@ -11,7 +11,6 @@ languages:
 - pl
 section: proprium-de-tempore
 ---
-
 # Msze okresu Narodzenia Pańskiego i oktawy
 
 ## 25 grudnia
@@ -142,9 +141,7 @@ Nasz Bóg ukazał się na ziemi * i przebywał wśród ludzi. Por. Ba [^3], 38
 
 Miłosierny Ojcze, Ty nas pokrzepiłeś Najświętszym Sakramentem, † spraw, abyśmy wiernie naśladowali przykład Świętej Rodziny * i po trudach doczesnego życia cieszyli się razem z Nią życiem wiecznym. Przez Chrystusa, Pana naszego.
 
-## 29 grudnia
-
-PIĄTY DZIEŃ W OKTAWIE NARODZENIA PAŃSKIEGO
+## 29 grudnia PIĄTY DZIEŃ W OKTAWIE NARODZENIA PAŃSKIEGO
 
 ### Antyfona na wejście
 
@@ -166,9 +163,9 @@ Dzięki serdecznej litości naszego Boga, * nawiedziło nas z wysoka Wschodzące
 
 Prosimy Cię, wszechmogący Boże, † spraw, aby moc Najświętszego Sakramentu * nieustannie podtrzymywała nasze życie. Przez Chrystusa, Pana naszego Oktawa Narodzenia Pańskiego
 
-## 30 grudnia
+## 30 grudnia SZÓSTY DZIEŃ W OKTAWIE NARODZENIA PAŃSKIEGO
 
-SZÓSTY DZIEŃ W OKTAWIE NARODZENIA PAŃSKIEGO Jeżeli w czasie oktawy nie przypada niedziela, w tym dniu obchodzi się święto Świętej Rodziny.
+Jeżeli w czasie oktawy nie przypada niedziela, w tym dniu obchodzi się święto Świętej Rodziny.
 
 ### Antyfona na wejście
 
@@ -194,9 +191,7 @@ J 1, 16 Z pełności Chrystusa wszyscyśmy otrzymali * łaskę po łasce.
 
 Boże, Ty spotykasz się z nami w Najświętszym Sakramencie, † spraw, aby Jego moc uświęcała nasze serca, * bo tylko Twoja łaska może nas przygotować do godnego przyjmowania Twoich darów. Przez Chrystusa, Pana naszego.
 
-## 31 grudnia
-
-SIÓDMY DZIEŃ W OKTAWIE NARODZENIA PAŃSKIEGO
+## 31 grudnia SIÓDMY DZIEŃ W OKTAWIE NARODZENIA PAŃSKIEGO
 
 ### Antyfona na wejście
 
@@ -220,9 +215,7 @@ Boże, nasz Ojcze, w swojej dobroci udzielaj nam teraz i w przyszłości wszelki
 
 ## 1 stycznia Oktawa Narodzenia Pańskiego
 
-## UROCZYSTOŚĆ
-
-ŚWIĘTEJ BOŻEJ RODZICIELKI MARYI
+## UROCZYSTOŚĆ ŚWIĘTEJ BOŻEJ RODZICIELKI MARYI
 
 ### Antyfona na wejście
 

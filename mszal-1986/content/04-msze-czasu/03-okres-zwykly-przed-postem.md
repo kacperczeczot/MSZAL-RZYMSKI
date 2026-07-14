@@ -9,7 +9,6 @@ languages:
 - pl
 section: proprium-de-tempore
 ---
-
 # Okres zwykły przed Wielkim Postem (rubryki przejściowe)
 
 > Zaleca się, aby zwłaszcza w Wielkim Poście w większych miastach odbywały się zgromadzenia Kościoła miejscowego na wzór rzymskich nabożeństw stacyjnych, pod przewodnictwem biskupa diecezjalnego. Takie zgromadzenia mogą się odbywać w niedziele albow dogodne dni tygodnia, w sposób dostosowany do miejscowych zwyczajów. Można je urządzać albo przy grobach Świętych, albo w głównych kościołach, albo w sanktuariach lub w uczęszczanych miejscach pielgrzymkowych.

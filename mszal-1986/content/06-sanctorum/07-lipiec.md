@@ -9,7 +9,6 @@ languages:
 - pl
 section: proprium-sanctorum
 ---
-
 # Proprium sanctorum — lipiec
 
 ## LIPIEC
@@ -42,6 +41,7 @@ Wszechmogący Boże, wejrzyj z upodobaniem na modlitwy i dary, † które Twoi w
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, nasz Ojcze, czcząc pamięć Rodzicielki Twojego Syna przyjęliśmy Sakrament odkupienia, † spraw, abyśmy zostali napełnieni Twoją łaską * i coraz głębiej uczestniczyli w tajemnicy zbawienia. Przez Chrystusa, Pana naszego. Lipiec 107’ 3 lipca ŚW. TOMASZA APOSTOŁA Święto Św. Tomasz nie chciał wierzyć w zmartwychwstanie Chrystusa, póki osobiście nie przekonał się, że Jezus żyje. Ta ostrożność dodaje znaczenia jego świadectwu. Według tradycji dotarł do Indii, tam głosił Ewangelię i poniósł śmierć męczeńską. Od VI wieku 3 lipca w Edessie wspomina się przeniesienie jego relikwii.
@@ -140,11 +140,11 @@ Wszechmogący Boże, spraw, abyśmy w tej Ofierze składanej w dzień świętego
 
 ### Antyfona na Komunię
 
-Flp [^1], 20-21
-Chrystus będzie uwielbiony w moim ciele, * czy to przez życie, czy przez śmierć; * dla mnie żyć to Chrystus, * a śmierć jest mi zyskiem.
+Flp [^1], 20-21 Chrystus będzie uwielbiony w moim ciele, * czy to przez życie, czy przez śmierć; * dla mnie żyć to Chrystus, * a śmierć jest mi zyskiem.
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, nasz Ojcze, posileni sakramentalnymi Darami pokornie Cię prosimy, † abyśmy za przykładem świętego Brunona z miłością uczestniczyli w męce Twojego Syna * i cieszyli się owocami wiekuistego pokoju. Przez Chrystusa, Pana naszego. Lipiec 115’ 13 lipca ŚWIĘTYCH PUSTELNIKÓW ANDRZEJA ŚWIERADA I BENEDYKTA Wspomnienie obowiązkowe W diecezji tarnowskiej: Patronów diecezji – Wspomnienie obowiązkowe Św. Andrzej Świerad żył w początkach XI wieku. Według tradycji pochodził z południowej Polski. Wstąpił do benedyktyńskiego klasztoru św. Hipolita na górze Zabor koło Nitry. Po jakimś czasie przeniósł się na pustelnię w pobliżu klasztoru, gdzie zasłynął z surowej pokuty. Umarł około 1030 - 1034 roku. Św. Benedykt, towarzysz i uczeń św. Andrzeja, mnich z tego samego klasztoru św. Hipolita, pozostał nadal w pustelni po śmierci mistrza, prowadząc również surowe życie. W 3 lata później został zamordowany przez zbójców. Relikwie obydwóch Świętych spoczywają w katedrze w Nitrze.
@@ -155,6 +155,7 @@ Ps 105(104), 3-4
 
 **K.** Niech się weseli serce szukających Pana, * rozważajcie o Panu i Jego potędze, * zawsze szukajcie Jego oblicza. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Najłaskawszy Boże, Ty sprawiłeś, że święci Andrzej i Benedykt oddali się Tobie samemu przez podziwu godną wstrzemięźliwość i wytrwałą surowość życia, † spraw za ich wstawiennictwem, * abyśmy przez nieustanną pokutę usunęli grzech z naszych serc i oczyszczoną duszą służyli Tobie. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -232,6 +233,7 @@ Pan mówi: * Moje słowa, które włożyłem Ci w usta, * nie zejdą z warg twoi
 
 **K.** (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Wszechmogący, wieczny Boże, Ty dałeś błogosławionemu Szymonowi łaskę głoszenia Ewangelii, † spraw, abyśmy posłuszni jej nakazom pełnili Twoją wolę * i doszli do ojczyzny niebieskiej. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Por. Iz [^59], 21; 56, 7
@@ -258,6 +260,7 @@ Ps 96(95), 3-4 Głoście chwałę Boga wśród wszystkich narodów, * rozgłasza
 
 **K.** Jego cuda pośród wszystkich ludów, * bo Pan jest wielki, godzien wszelkiej chwały. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, nieskończenie miłosierny, Ty powierzyłeś błogosławionemu Czesławowi głoszenie niezmierzonych bogactw Chrystusa, † spraw za jego wstawiennictwem, abyśmy coraz lepiej Ciebie poznawali * i żyjąc w Twojej obecności według Ewangelii, przynosili owoce dobrych uczynków. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków. Lipiec 123’
@@ -309,6 +312,7 @@ Ps 45(44), 11
 
 **K.** Posłuchaj, córko, spójrz i nakłoń ucho, * zapomnij o swym ludzie, o domu swego ojca. * Król pragnie twego piękna, * On twoim Panem. (O.
 **W.** Alleluja.)
+
 ### Kolekta
 
 Boże, Ty obdarzyłeś błogosławioną Kingę hojnym błogosławieństwem i zachowałeś dziewicą nawet w małżeństwie, † spraw, za jej wstawiennictwem, abyśmy dzięki czystości życia zawsze trwali przy Tobie * i wstępując w jej ślady mogli dojść do Ciebie. Przez naszego Pana Jezusa Chrystusa, Twojego Syna, † który z Tobą żyje i króluje w jedności Ducha Świętego, * Bóg, przez wszystkie wieki wieków.
@@ -321,6 +325,7 @@ Wszechmogący Boże, sławimy cuda Twojej łaski w błogosławionej Kindze, dzie
 
 **K.** Mt 25, 6 Oto Oblubieniec nadchodzi, * wyjdźcie na spotkanie Chrystusa Pana. (O.
 **W.** Alleluja.)
+
 ### Modlitwa po Komunii
 
 Boże, nasz Ojcze, niech przyjęty Sakrament przez zasługi błogosławionej Kingi, dziewicy, nieustannie pobudza nas do dobrego i oświeca, † abyśmy godnie oczekiwali przyjścia Twojego Syna * i zostali dopuszczeni do Jego niebieskiej uczty. Który żyje i króluje na wieki wieków. 25 lipca ŚW. JAKUBA APOSTOŁA Święto Św. Jakub zwany Większym, syn rybaka Zebedeusza i Salome z Betsaidy, starszy brat Jana Ewangelisty, był jednym z pierwszych uczniów Jezusa i wraz z Piotrem i Janem należał do grupy Apostołów najbliższych Mistrzowi. Był więc świadkiem wskrzeszenia córki Jaira, przemienienia Pańskiego oraz agonii Chrystusa w Getsemani. Pierwszy spośród Apostołów przelał krew za Chrystusa, ścięty mieczem w Jerozolimie na rozkaz króla Heroda Agrypy I około [^44] roku (Dz 12, 2). Według starych hiszpańskich tradycji jego relikwie spoczywają w Santiago w Compostelli, gdzie były od wieków celem pielgrzymek. Jest patronem Hiszpanii i Portugalii, a także pielgrzymów.

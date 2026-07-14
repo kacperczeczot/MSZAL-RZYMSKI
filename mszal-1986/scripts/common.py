@@ -200,6 +200,24 @@ INLINE_FN_DUP = re.compile(
 )
 NUMBER_ONLY = re.compile(r"^\d+\.?\s*$")
 NUMBERED_SECTION_RE = re.compile(r"^\d+\.\s")
+OWMR_PARAGRAPH_BOUNDARY_RE = re.compile(
+    r"(?<=[.;!?\u00bb\"\)])\s+(?=\d{1,3}\.\s+[A-Z\u0104\u0106\u0118\u0141\u0143\u00d3\u015a\u0179\u017b\"(])"
+)
+OWMR_INLINE_SUBSECTIONS = (
+    "Czytania",
+    "Modlitwy",
+    "\u015apiewy",
+    "Specjalne uprawnienia",
+)
+OWMR_INLINE_SUBSECTION_RE = re.compile(
+    r"(?<=\.)\s+("
+    + "|".join(re.escape(label) for label in OWMR_INLINE_SUBSECTIONS)
+    + r")\s*$"
+)
+OWMR_CHAPTER_THEME_H2 = {
+    "04-rozdzial-iii": "ZADANIA I FUNKCJE W CZASIE MSZY \u015aW.",
+    "08-rozdzial-vii": "WYB\u00d3R MSZY I JEJ CZ\u0118\u015aCI",
+}
 SENTENCE_END_RE = re.compile(r"[.:;?!\u2026\"'\)]\s*$")
 OWMR_HEADING_RE = re.compile(
     r"^(ROZDZIA\u0141|OG\u00d3LNE WPROWADZENIE|ZNACZENIE|KONCELEBRACJA|STRUKTURA|"
@@ -383,6 +401,18 @@ FN_QUOTED_SPACE = re.compile(r'(["\u00bb\'\)\u201d])\s+(\d{1,2})\s*([,\.])')
 FN_ORPHAN_AFTER_PERIOD = re.compile(r"(?<=[.;])\s+(\d{1,2})\s+\.(?=\s)")
 FN_BLOCKQUOTE_DEF = re.compile(r"^>\s*(\d+)\.\s+(.*)$")
 FN_MD_DEF = re.compile(r"^\[\^(\d+)\]:\s*(.*)$")
+FN_MD_REF = re.compile(r"\[\^(\d+)\](?!:)")
+MERGED_FN_DEF_ON_LINE = re.compile(r"\[\^\d+\]:.*\[\^\d+\]:")
+MERGED_FN_DEF_SPLIT = re.compile(r"(?<=\S)\s+(\[\^\d+\]:)")
+PRZYPISY_HEADING_RE = re.compile(r"^#{1,3}\s+Przypisy", re.I)
+INLINE_FN_BLOB_RE = re.compile(
+    r"(?<!\[)(?<!\^)(\d+)\s+\1\.\s+(?:Por\.|KL\b|\u015aw\.)",
+    re.I,
+)
+INLINE_FN_BLOB_PLAIN_RE = re.compile(
+    r"(?:^|\s)(\d+)\.\s+(?:Por\.|KL\b|\u015aw\.)",
+    re.I | re.M,
+)
 MONTH_WORD_RE = re.compile(
     r"^(stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|"
     r"wrze\u015bnia|pa\u017adziernika|listopada|grudnia|ianuarii|aprilis|"
@@ -494,6 +524,109 @@ def format_footnote_definition(note: str) -> str:
     return note
 
 
+def split_merged_footnote_definition_line(line: str) -> list[str]:
+    """Split one line containing multiple [^N]: definitions onto separate lines."""
+    stripped = line.strip()
+    if not FN_MD_DEF.match(stripped) or not MERGED_FN_DEF_ON_LINE.search(stripped):
+        return [line.rstrip("\n")]
+    parts = MERGED_FN_DEF_SPLIT.split(stripped)
+    result = [parts[0]]
+    for idx in range(1, len(parts), 2):
+        marker = parts[idx]
+        body = parts[idx + 1] if idx + 1 < len(parts) else ""
+        result.append(marker + body)
+    return result
+
+
+def fix_merged_footnote_definitions_in_text(text: str) -> tuple[str, int]:
+    """Split merged [^N]: definitions; return updated text and split count."""
+    lines = text.splitlines()
+    fixed: list[str] = []
+    changes = 0
+    for line in lines:
+        split = split_merged_footnote_definition_line(line)
+        if len(split) > 1:
+            changes += len(split) - 1
+        fixed.extend(split)
+    return "\n".join(fixed) + ("\n" if text.endswith("\n") else ""), changes
+
+
+def _footnote_sections(text: str) -> list[tuple[str, str]]:
+    """Return (body, footnote_block) pairs for each Przypisy section in a file."""
+    lines = text.splitlines()
+    przypisy_idxs = [idx for idx, line in enumerate(lines) if PRZYPISY_HEADING_RE.match(line.strip())]
+    if not przypisy_idxs:
+        return [(text, "")]
+
+    sections: list[tuple[str, str]] = []
+    prev_content_end = 0
+    for section_idx, przypisy_idx in enumerate(przypisy_idxs):
+        body = "\n".join(lines[prev_content_end:przypisy_idx])
+        fn_start = przypisy_idx + 1
+        while fn_start < len(lines) and not lines[fn_start].strip():
+            fn_start += 1
+        fn_end = przypisy_idxs[section_idx + 1] if section_idx + 1 < len(przypisy_idxs) else len(lines)
+        footnotes = "\n".join(lines[fn_start:fn_end])
+        sections.append((body, footnotes))
+        prev_content_end = fn_end
+    return sections
+
+
+def audit_file_footnotes(text: str, rel_path: str = "") -> dict:
+    """Audit footnote integrity for one markdown file."""
+    merged_lines: list[int] = []
+    orphan_refs: list[int] = []
+    orphan_defs: list[int] = []
+    duplicate_defs: list[int] = []
+    gaps: list[str] = []
+    inline_blobs: list[str] = []
+
+    for line_no, line in enumerate(text.splitlines(), start=1):
+        if MERGED_FN_DEF_ON_LINE.search(line.strip()) and FN_MD_DEF.match(line.strip()):
+            merged_lines.append(line_no)
+
+    for body, footnotes in _footnote_sections(text):
+        refs = {int(num) for num in FN_MD_REF.findall(body)}
+        def_lines = [ln.strip() for ln in footnotes.splitlines() if FN_MD_DEF.match(ln.strip())]
+        defs: list[int] = []
+        seen: set[int] = set()
+        for def_line in def_lines:
+            num = int(FN_MD_DEF.match(def_line).group(1))  # type: ignore[union-attr]
+            defs.append(num)
+            if num in seen:
+                duplicate_defs.append(num)
+            seen.add(num)
+
+        orphan_refs.extend(sorted(refs - set(defs)))
+        orphan_defs.extend(sorted(set(defs) - refs))
+
+        if defs:
+            lo, hi = min(defs), max(defs)
+            missing = [str(n) for n in range(lo, hi + 1) if n not in set(defs)]
+            if missing:
+                gaps.append(f"{lo}-{hi}: missing {', '.join(missing)}")
+
+        for line in body.splitlines():
+            stripped = line.strip()
+            if not stripped or stripped.startswith("#") or FN_MD_DEF.match(stripped):
+                continue
+            if INLINE_FN_BLOB_RE.search(line):
+                inline_blobs.append(stripped[:80])
+            elif INLINE_FN_BLOB_PLAIN_RE.search(line) and "[^" not in line:
+                inline_blobs.append(stripped[:80])
+
+    return {
+        "file": rel_path,
+        "merged_lines": merged_lines,
+        "orphan_refs": sorted(set(orphan_refs)),
+        "orphan_defs": sorted(set(orphan_defs)),
+        "duplicate_defs": sorted(set(duplicate_defs)),
+        "gaps": gaps,
+        "inline_blobs": inline_blobs[:10],
+        "ok": not any([merged_lines, orphan_refs, orphan_defs, duplicate_defs, inline_blobs]),
+    }
+
+
 def convert_przypisy_section(text: str) -> str:
     """Rewrite ### Przypisy block from blockquote to Markdown footnote definitions."""
     marker = "### Przypisy"
@@ -595,6 +728,107 @@ def join_numbered_paragraphs(lines: list[str]) -> list[str]:
     return merged
 
 
+def split_merged_owmr_paragraph_line(line: str) -> list[str]:
+    """Split one markdown line that contains multiple OWMR numbered paragraphs."""
+    stripped = line.strip()
+    if (
+        not stripped
+        or stripped.startswith("#")
+        or stripped.startswith("[^")
+        or stripped.startswith(">")
+        or stripped.startswith("-")
+    ):
+        return [line]
+
+    prefix = ""
+    body = line
+    if body.startswith("> "):
+        prefix = "> "
+        body = body[2:]
+
+    subsection: str | None = None
+    sub_match = OWMR_INLINE_SUBSECTION_RE.search(body)
+    if sub_match:
+        body = body[: sub_match.start()].rstrip()
+        subsection = sub_match.group(1)
+
+    parts = OWMR_PARAGRAPH_BOUNDARY_RE.split(body)
+    if len(parts) <= 1 and not subsection:
+        return [line]
+
+    result: list[str] = []
+    for part in parts:
+        part = part.strip()
+        if part:
+            result.append(prefix + part)
+    if subsection:
+        result.append(f"#### {subsection}")
+    return result or [line]
+
+
+def split_merged_owmr_paragraphs(lines: list[str]) -> list[str]:
+    """Split lines where PDF extraction merged multiple OWMR numbered paragraphs."""
+    result: list[str] = []
+    for line in lines:
+        result.extend(split_merged_owmr_paragraph_line(line))
+    return result
+
+
+DIGIT_PAREN_SUB_SPLIT = re.compile(r"(?<![(\d])(?<=[.:;]) (?=\d+\) )")
+DIGIT_PAREN_SUB_INLINE = re.compile(r"(?<![(\d]) (?=\d+\) )")
+DIGIT_PAREN_SUBLIST_CONTEXT = re.compile(r"(?:\d+\) .+\d+\)|:\s*\d+\))")
+
+
+def _split_digit_paren_sublist_body(body: str) -> tuple[str, int]:
+    """Split inline 1)/2)/3) sub-items within a single logical line."""
+    splits = 0
+    while DIGIT_PAREN_SUB_SPLIT.search(body):
+        parts = DIGIT_PAREN_SUB_SPLIT.split(body, maxsplit=1)
+        body = f"{parts[0]}\n\n{parts[1]}"
+        splits += 1
+    if DIGIT_PAREN_SUBLIST_CONTEXT.search(body):
+        while DIGIT_PAREN_SUB_INLINE.search(body):
+            parts = DIGIT_PAREN_SUB_INLINE.split(body, maxsplit=1)
+            if len(parts) < 2:
+                break
+            body = f"{parts[0]}\n\n{parts[1]}"
+            splits += 1
+    return body, splits
+
+
+def fix_digit_paren_sublist_line(line: str) -> tuple[str, int]:
+    """Split inline 1)/2)/3) sub-items onto separate paragraphs (per OWMR PDF layout)."""
+    if not line or line.startswith("#") or line.startswith("[^"):
+        return line, 0
+
+    prefix = ""
+    body = line
+    if body.startswith("> "):
+        prefix = "> "
+        body = body[2:]
+
+    if not DIGIT_PAREN_SUB_INLINE.search(body):
+        return line, 0
+    if not DIGIT_PAREN_SUBLIST_CONTEXT.search(body):
+        return line, 0
+
+    fixed_body, splits = _split_digit_paren_sublist_body(body)
+    if splits == 0 and fixed_body == body:
+        return line, 0
+    return prefix + fixed_body, splits
+
+
+def fix_digit_paren_sublist_punctuation(text: str) -> tuple[str, int]:
+    """Apply digit-paren sublist punctuation fixes to a markdown document."""
+    total = 0
+    out_lines: list[str] = []
+    for line in text.splitlines():
+        fixed, count = fix_digit_paren_sublist_line(line)
+        out_lines.append(fixed)
+        total += count
+    return "\n".join(out_lines), total
+
+
 def ensure_footnote_periods(text: str) -> str:
     """Insert a period before [^n] when it ends a clause and the next sentence begins."""
     return FOOTNOTE_MISSING_PERIOD.sub(r"\1. ", text)
@@ -681,3 +915,91 @@ def save_json(path: Path, data) -> None:
 def load_json(path: Path):
     with path.open(encoding="utf-8") as handle:
         return json.load(handle)
+
+
+MARKDOWN_HEADING_RE = re.compile(r"^(#{1,6})\s+")
+SPACING_HEADING_RE = re.compile(r"^#{2,6}\s+")
+NUMBERED_PARAGRAPH_LINE_RE = re.compile(r"^>?\s*\d+\.\s+\S")
+BLOCKQUOTE_LINE_RE = re.compile(r"^>\s*\S")
+DIALOG_LINE_RE = re.compile(r"^\*\*(?:K\.|W\.|Wszyscy\.|Ministrant\.)\*\*")
+LIST_LINE_RE = re.compile(r"^[-*]\s+\S")
+FOOTNOTE_DEF_LINE_RE = re.compile(r"^\[\^\d+\]:")
+
+
+def _collapse_extra_blank_lines(lines: list[str]) -> list[str]:
+    collapsed: list[str] = []
+    for line in lines:
+        if not line.strip():
+            if collapsed and not collapsed[-1].strip():
+                continue
+            collapsed.append("")
+        else:
+            collapsed.append(line)
+    return collapsed
+
+
+def _continues_same_block(prev: str, nxt: str) -> bool:
+    """True when nxt is a continuation of prev (no blank line should separate them)."""
+    if BLOCKQUOTE_LINE_RE.match(prev) and BLOCKQUOTE_LINE_RE.match(nxt):
+        return True
+    if DIALOG_LINE_RE.match(prev) and DIALOG_LINE_RE.match(nxt):
+        return True
+    if LIST_LINE_RE.match(prev) and LIST_LINE_RE.match(nxt):
+        return True
+    if FOOTNOTE_DEF_LINE_RE.match(prev) and FOOTNOTE_DEF_LINE_RE.match(nxt):
+        return True
+    if prev.startswith("    ") and nxt.startswith("    "):
+        return True
+    return False
+
+
+def normalize_markdown_spacing(text: str) -> tuple[str, int]:
+    """Enforce blank lines around headings and join orphan numbered paragraphs."""
+    if not text:
+        return text, 0
+
+    frontmatter = ""
+    body = text
+    if text.startswith("---\n"):
+        end = text.find("\n---\n", 4)
+        if end != -1:
+            frontmatter = text[: end + 5]
+            body = text[end + 5 :]
+
+    lines = join_numbered_paragraphs(body.splitlines())
+    out: list[str] = []
+    fixes = 0
+
+    for line in lines:
+        stripped = line.strip()
+        if not stripped:
+            if out and out[-1].strip():
+                out.append("")
+            continue
+
+        if SPACING_HEADING_RE.match(stripped):
+            if out and out[-1].strip():
+                out.append("")
+                fixes += 1
+            out.append(line)
+            continue
+
+        if out and out[-1].strip():
+            prev = out[-1].strip()
+            if MARKDOWN_HEADING_RE.match(prev):
+                out.append("")
+                fixes += 1
+            elif (
+                NUMBERED_PARAGRAPH_LINE_RE.match(prev)
+                and NUMBERED_PARAGRAPH_LINE_RE.match(stripped)
+                and not _continues_same_block(prev, stripped)
+            ):
+                out.append("")
+                fixes += 1
+        out.append(line)
+
+    collapsed = _collapse_extra_blank_lines(out)
+    result = frontmatter + "\n".join(collapsed)
+    if body and not result.endswith("\n"):
+        result += "\n"
+    return result, fixes

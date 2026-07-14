@@ -11,14 +11,13 @@ languages:
 - pl
 section: ordo-missae
 ---
-
 # Prefacje czytane
 
 Dwa oczekiwania na przyjście Chrystusa
 
 > Następującą prefację odmawia się w Mszach okresowych od dnia 17 do dnia
 
-## 24 grudnia oraz w innych Mszach odprawianych w tym okresie, które nie mają własnej prefacji.
+> Następującą prefację odmawia się 24 grudnia oraz w innych Mszach odprawianych w tym okresie, które nie mają własnej prefacji.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -89,6 +88,7 @@ Zaprawdę, godne to i sprawiedliwe, * słuszne i zbawienne, * abyśmy zawsze sk�
 ## PREFACJA O CHRZCIE PAŃSKIM
 
 ### Łacina
+
 Tajemnica chrztu Chrystusa
 
 > Następującą prefację odmawia się w święto Chrztu Pańskiego.
@@ -104,6 +104,7 @@ Ty przez cudowne znaki nad wodami Jordanu * objawiłeś nam tajemnicę chrztu no
 Dlatego łącząc się z Aniołami w niebie, * wielbimy Ciebie na ziemi, * razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
 ### Łacina
+
 Duchowe znaczenie Wielkiego Postu
 
 > Następującą prefację odmawia się w okresie Wielkiego Postu, zwłaszcza w niedziele, gdy nie trzeba odmawiać prefacji własnej.
@@ -216,7 +217,7 @@ Oświecenie ludzi przez Chrystusa
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze składali dziękczynienie * Tobie, miłosierny Ojcze, wszechmogący Boże, * Królu wiecznej chwały, * przez naszego Pana Jezusa Chrystusa. On jest światłością, która na świat przyszła, * aby każdy, kto w Niego wierzy, nie chodził w ciemności, * lecz miał światło życia. * Przez sakrament chrztu świętego uwalnia nas od ciemności grzechu, * abyśmy byli dziećmi światłości. Dlatego niebo i ziemia * z uwielbieniem śpiewają Tobie pieśń nową * i my z wszystkimi zastępami Aniołów * wysławiamy Ciebie, * razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA NA 5. NIEDZIELĘ WIELKIEGO POSTU 16
+## PREFACJA NA 5. NIEDZIELĘ WIELKIEGO POSTU
 
 Wskrzeszenie Łazarza
 
@@ -231,8 +232,7 @@ Wskrzeszenie Łazarza
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze składali dziękczynienie * Tobie, miłosierny Ojcze, wszechmogący Boże, * Królu wiecznej chwały, * przez naszego Pana Jezusa Chrystusa.
 On jako prawdziwy człowiek * opłakiwał swojego przyjaciela Łazarza, * a jako Bóg i Władca życia wskrzesił go z grobu. * On ukazuje miłosierdzie wszystkim ludziom * i przez wielkanocne sakramenty * prowadzi nas do nowego życia.
 Przez Niego Twój majestat uwielbiają zastępy Aniołów, * którzy zawsze się radują w Twojej obecności. * Prosimy, aby i nasze głosy przyłączyły się do nich, * razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
-Potęga krzyża
-Następującą prefację odmawia się w piątym tygodniu Wielkiego Postu i w Mszach o tajemnicy Krzyża i Męki Pańskiej.
+Potęga krzyża Następującą prefację odmawia się w piątym tygodniu Wielkiego Postu i w Mszach o tajemnicy Krzyża i Męki Pańskiej.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -273,8 +273,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze skła
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze składali dziękczynienie * Tobie, miłosierny Ojcze, wszechmogący Boże, * Królu wiecznej chwały, * przez naszego Pana Jezusa Chrystusa.
 On wolny od grzechu cierpiał za grzeszników * i nie mając winy przyjął niesprawiedliwy wyrok, * aby odpokutować zbrodnie świata. * Śmierć Chrystusa zgładziła nasze winy, * a Jego zmartwychwstanie przyniosło nam zbawienie.
 Dlatego z wszystkimi Aniołami wysławiamy Ciebie, * z radością wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
-Misterium paschalne
-Następującą prefację odmawia się w Okresie Wielkanocnym. W Mszy Wigilii Wielkanocnej mówi się: zwłaszcza tej nocy; od dnia Zmartwychwstania przez całą oktawę: zwłaszcza w tym dniu; w następne dni: zwłaszcza w tym czasie.
+Misterium paschalne Następującą prefację odmawia się w Okresie Wielkanocnym. W Mszy Wigilii Wielkanocnej mówi się: zwłaszcza tej nocy; od dnia Zmartwychwstania przez całą oktawę: zwłaszcza w tym dniu; w następne dni: zwłaszcza w tym czasie.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -389,8 +388,7 @@ Zesłanie Ducha Świętego dopełnieniem dzieła zbawienia
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wszędzie Tobie składali dziękczynienie, * Panie, Ojcze święty, wszechmogący, wieczny Boże.
 Aby doprowadzić do pełni misterium paschalne, * zesłałeś dzisiaj Ducha Świętego na wszystkich, * których uczyniłeś swoimi przybranymi dziećmi, * jednocząc ich z Twoim Jednorodzonym Synem. * Duch Święty w początkach Kościoła dał wszystkim narodom poznać prawdziwego Boga * i zjednoczył różne języki w wyznawaniu tej samej wiary.
 Dlatego pełnią łask paschalnych * radują się wszystkie ludy na całej ziemi. * Również chóry Aniołów i zastępy Świętych * śpiewają hymn ku Twojej chwale * nieustannie wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
-Misterium paschalne i lud Boży
-Następującą prefację odmawia się w niedziele zwykłe.
+Misterium paschalne i lud Boży Następującą prefację odmawia się w niedziele zwykłe.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -459,6 +457,7 @@ Zaprawdę, godne to i sprawiedliwe, a dla nas zbawienne, * abyśmy Tobie składa
 > 5. PREFACJA NA NIEDZIELE ZWYKŁE
 
 ### Łacina
+
 Zadatek wieczystej Paschy
 
 > Następującą prefację odmawia się w niedziele zwykłe.
@@ -471,12 +470,8 @@ Zadatek wieczystej Paschy
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe, a dla nas zbawienne, * abyśmy Tobie składali dziękczynienie i Ciebie wychwalali, * Panie Ojcze niebieski, wszechmogący i miłosierny Boże, * w którym żyjemy, poruszamy się i jesteśmy.
 
-> W czasie naszej doczesnej pielgrzymki
-* doznajemy Twojej dobroci, w codziennych potrzebach
-* i nosimy już w sobie zadatek życia wiecznego.
-* Mając, bowiem pierwsze dary Ducha,
-* przez którego wskrzesiłeś z martwych Jezusa,
-* spodziewamy się wiekuistego udziału w misterium paschalnym.
+> W czasie naszej doczesnej pielgrzymki * doznajemy Twojej dobroci, w codziennych potrzebach * i nosimy już w sobie zadatek życia wiecznego.
+* Mając, bowiem pierwsze dary Ducha, * przez którego wskrzesiłeś z martwych Jezusa, * spodziewamy się wiekuistego udziału w misterium paschalnym.
 
 Dlatego z wszystkimi Aniołami wychwalamy Ciebie * z radością wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
@@ -525,6 +520,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy nieustannie 
 > 1. PREFACJA ZWYKŁA
 
 ### Łacina
+
 Zbawienie przez Chrystusa
 
 > Następującą prefację odmawia się w Mszach, które nie mają własnej prefacji i nie wypadają w okresie roku kościelnego mającym własną prefację.
@@ -554,6 +550,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wsz
 > 3. PREFACJA ZWYKŁA
 
 ### Łacina
+
 Chwalenie Boga jest Jego darem
 
 > Następującą prefację odmawia się w Mszach, które nie mają własnej prefacji i nie wypadają w okresie roku kościelnego mającym własną prefację.
@@ -569,6 +566,7 @@ Zaprawdę, godne to i sprawiedliwe, * aby Ciebie, Boże, chwaliły niebo i ziemi
 > 4. PREFACJA ZWYKŁA
 
 ### Łacina
+
 Proklamacja misterium Chrystusa
 
 > Następującą prefację odmawia się w Mszach, które nie mają własnej prefacji i nie wypadają w okresie roku kościelnego mającym własną prefację.
@@ -584,6 +582,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy nieustannie 
 > 5. PREFACJA ZWYKŁA
 
 ### Łacina
+
 Misterium zbawienia w Chrystusie
 
 > Następującą prefację, zaczerpniętą z 2 Modlitwy eucharystycznej odmawia się w Mszach, które nie mają własnej prefacji i nie wypadają w okresie roku kościelnego mającym własną prefację.
@@ -657,6 +656,7 @@ On objawił swoją chwałę wobec wybranych świadków, * a Jego ciało podobne 
 Dlatego łącząc się z Aniołami w niebie * wielbimy Ciebie na ziemi, * razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
 ### Łacina
+
 Ofiara i Uczta eucharystyczna
 
 > Następującą prefację odmawia się w Mszy Wieczerzy Pańskiej, można ją także odmówić w uroczystość Najświętszego Ciała i Krwi Chrystusa oraz w Mszach wotywnych o Najświętszym Sakramencie.
@@ -685,7 +685,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy nieustannie 
 
 > 2. PREFACJA O NAJŚWIĘTSZEJ EUCHARYSTII
 
-## PREFACJA O NAJŚWIĘTSZYM SERCU PANA JEZUSA 48
+## PREFACJA O NAJŚWIĘTSZYM SERCU PANA JEZUSA
 
 Niezmierzona miłość Chrystusa
 
@@ -699,9 +699,9 @@ Niezmierzona miłość Chrystusa
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to jest, * abyśmy Tobie, Ojcze święty, składali dziękczynienie, * i sprawiedliwe, abyśmy Ciebie wychwalali, * przez naszego Pana Jezusa Chrystusa. On wywyższony na krzyżu, * w swojej nieskończonej miłości * ofiarował za nas samego siebie. * Z Jego przebitego boku wypłynęła krew i woda, * i tam wzięły początek sakramenty Kościoła, * aby wszyscy ludzie, * pociągnięci do otwartego Serca Zbawiciela, * z radością czerpali ze źródeł zbawienia. Dlatego z Aniołami i wszystkimi Świętymi * wysławiamy Ciebie, razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA O JEZUSIE CHRYSTUSIE,
+## PREFACJA O JEZUSIE CHRYSTUSIE, KRÓLU WSZECHŚWIATA
 
-KRÓLU WSZECHŚWIATA Chrystus, wiekuisty Kapłan i Król Wszechświata
+Chrystus, wiekuisty Kapłan i Król Wszechświata
 
 > Następującą prefację odmawia się w uroczystość Jezusa Chrystusa, Króla Wszechświata, i w Mszach wotywnych o Chrystusie Królu.
 
@@ -728,8 +728,7 @@ Chwała zwycięskiego Krzyża
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wszędzie Tobie składali dziękczynienie, * Panie, Ojcze święty, wszechmogący, wieczny Boże.
 Ty postanowiłeś dokonać zbawienia rodzaju ludzkiego * na drzewie Krzyża. * Na drzewie rajskim śmierć wzięła początek, * na drzewie Krzyża powstało nowe życie, * a szatan, który na drzewie zwyciężył, * na drzewie również został pokonany, * przez naszego Pana Jezusa Chrystusa.
 Przez Niego Twój majestat uwielbiają zastępy Aniołów, * którzy zawsze się radują w Twojej obecności. * Prosimy, aby i nasze głosy przyłączyły się do nich, * razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
-Kościół świątynią Boga
-Następującą prefację odmawia się w Mszach odprawianych w kościele obchodzącym rocznicę poświęcenia.
+Kościół świątynią Boga Następującą prefację odmawia się w Mszach odprawianych w kościele obchodzącym rocznicę poświęcenia.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -797,8 +796,7 @@ W odpowiednim miejscu wymienia się nazwę święta. W Mszach o NMP w soboty ora
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wszędzie Tobie składali dziękczynienie, * Panie, Ojcze święty, wszechmogący, wieczny Boże, * i abyśmy Ciebie wielbili, błogosławili i wysławiali * obchodząc…
 
-> (oddając cześć) Najświętszej Maryi,
-* zawsze Dziewicy.
+> (oddając cześć) Najświętszej Maryi, * zawsze Dziewicy.
 
 Ona za sprawą Ducha Świętego * poczęła Jednorodzonego Syna Twojego, * i zachowując chwałę dziewictwa * wydała światu przedwieczną Światłość, * naszego Pana Jezusa Chrystusa. Przez Niego Twój majestat uwielbiają zastępy Aniołów, * którzy zawsze się radują w Twojej obecności. * Prosimy, aby i nasze głosy przyłączyły się do nich, * razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
@@ -833,6 +831,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy Tobie, Ojcze
 > 3. PREFACJA O NAJŚWIĘTSZEJ MARYI PANNIE
 
 ### Łacina
+
 Maryja znakiem pociechy i nadziei
 
 > Następującą prefację odmawia się w Mszach o Najświętszej Maryi Pannie, przede wszystkim w Adwencie.
@@ -847,9 +846,9 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy Tobie, Ojcze
 
 > 4. PREFACJA O NAJŚWIĘTSZEJ MARYI PANNIE
 
-## PREFACJA O NIEPOKALANYM POCZĘCIU
+## PREFACJA O NIEPOKALANYM POCZĘCIU NAJŚWIĘTSZEJ MARYI PANNY
 
-NAJŚWIĘTSZEJ MARYI PANNY Misterium Maryi i Kościoła
+Misterium Maryi i Kościoła
 
 > Następującą prefację odmawia się w uroczystość Niepokalanego Poczęcia Najświętszej Maryi Panny.
 
@@ -861,7 +860,7 @@ NAJŚWIĘTSZEJ MARYI PANNY Misterium Maryi i Kościoła
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wszędzie Tobie składali dziękczynienie, * Panie, Ojcze święty, wszechmogący, wieczny Boże. Ty zachowałeś Najświętszą Maryję Pannę * od zmazy grzechu pierworodnego * i obdarzyłeś pełnią łaski, * aby Ją przygotować na godną Matkę Twojego Syna. * Ona jest wizerunkiem Kościoła, * niepokalanej i jaśniejącej pięknością Oblubienicy Chrystusa. * Maryja, najczystsza Dziewica, wydała na świat Syna, * który jako Baranek bez skazy zgładził nasze grzechy. * Wybrana ze wszystkich wyprasza łaskę Twojemu ludowi * i jest dla niego wzorem świętości. Dlatego zjednoczeni z chórami Aniołów * wysławiamy Ciebie, z radością wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA O NAJŚWIĘTSZEJ MARYI PANNIE, BOLESNEJ 60
+## PREFACJA O NAJŚWIĘTSZEJ MARYI PANNIE, BOLESNEJ
 
 Udział Maryi w Misterium paschalnym
 
@@ -875,9 +874,9 @@ Udział Maryi w Misterium paschalnym
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy Tobie, Ojcze święty, * zawsze i wszędzie składali dziękczynienie, * i abyśmy Ciebie wielbili, * oddając cześć Najświętszej Maryi, zawsze Dziewicy. Gdy Maryja stała pod krzyżem w czasie męki i śmierci swojego Syna, * spełniła się przepowiednia Symeona: * miecz boleści przeniknął Jej duszę. * Ty jednak przemieniłeś Jej cierpienie w radość * i połączyłeś Ją z Chrystusem w wiekuistej chwale. Dlatego zjednoczeni z chórami Aniołów * wysławiamy Ciebie, * z radością wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA O WNIEBOWZIĘCIU
+## PREFACJA O WNIEBOWZIĘCIU NAJŚWIĘTSZEJ MARYI PANNY
 
-NAJŚWIĘTSZEJ MARYI PANNY Chwała Maryi Wniebowziętej
+Chwała Maryi Wniebowziętej
 
 > Następującą prefację odmawia się w uroczystość Wniebowzięcia Najświętszej Maryi Panny.
 
@@ -889,9 +888,9 @@ NAJŚWIĘTSZEJ MARYI PANNY Chwała Maryi Wniebowziętej
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe, a dla nas zbawienne, * abyśmy Tobie składali dziękczynienie i Ciebie wychwalali, * Panie, Ojcze niebieski, wszechmogący i miłosierny Boże, * przez naszego Pana Jezusa Chrystusa. Dzisiaj została wzięta do nieba Bogurodzica Dziewica. * Ona pierwsza osiągnęła zbawienie * i stała się wizerunkiem Kościoła w chwale, * a dla pielgrzymującego ludu źródłem pociechy i znakiem nadziei. * Nie chciałeś bowiem, * aby skażenia w grobie doznała Dziewica, * która wydała na świat Twojego Syna, * Dawcę wszelkiego życia. Dlatego zjednoczeni z chórami Aniołów * wysławiamy Ciebie, z radością wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA O NAJŚWIĘTSZEJ MARYI PANNIE,
+## PREFACJA O NAJŚWIĘTSZEJ MARYI PANNIE, KRÓLOWEJ POLSKI
 
-KRÓLOWEJ POLSKI Matka i Królowa Narodu
+Matka i Królowa Narodu
 
 > Następującą prefację odmawia się w Mszach o Najświętszej Maryi Pannie, Królowej Polski.
 
@@ -950,6 +949,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wsz
 ## PREFACJA O ŚWIĘTYCH APOSTOŁACH
 
 ### Łacina
+
 PIOTRZE I PAWLE
 
 Dwojakie posłannictwo świętych Piotra i Pawła w Kościele
@@ -965,8 +965,7 @@ Dwojakie posłannictwo świętych Piotra i Pawła w Kościele
 Zaprawdę, godne to i sprawiedliwe, a dla nas zbawienne, * abyśmy Tobie składali dziękczynienie i Ciebie wychwalali, * Panie, Ojcze niebieski, wszechmogący i miłosierny Boże, * przez naszego Pana Jezusa Chrystusa.
 Ty nam pozwalasz * z radością oddawać cześć świętym apostołom Piotrowi i Pawłowi. * Piotr pierwszy wyznał wiarę w Chrystusa * i z nawróconych Izraelitów założył pierwszy Kościół. * Paweł otrzymał łaskę jasnego rozumienia prawd wiary * i stał się nauczycielem narodów pogańskich. * Obdarzeni różnymi darami zgromadzili w jednym Kościele wyznawców Chrystusa * i zjednoczeni w chwale niebieskiej * wspólnie odbierają cześć na ziemi.
 Dlatego z Aniołami i wszystkimi Świętymi * wysławiamy Ciebie, razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
-Apostołowie pasterzami Ludu Bożego
-Następującą prefację odmawia się w Mszach o Apostołach, zwłaszcza o świętych Piotrze i Pawle.
+Apostołowie pasterzami Ludu Bożego Następującą prefację odmawia się w Mszach o Apostołach, zwłaszcza o świętych Piotrze i Pawle.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -1007,8 +1006,7 @@ Chwała Jerozolimy, naszej Matki
 Zaprawdę godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wszędzie Tobie składali dziękczynienie, * Panie, Ojcze święty, wszechmogący, wieczny Boże.
 Dzisiaj pozwalasz nam czcić Twoje święte miasto, * niebieskie Jeruzalem, które jest naszą Matką. * W nim zgromadzeni nasi bracia i siostry * wysławiają Ciebie na wieki. * Do niego spieszymy pielgrzymując drogą wiary * i radując się z chwały wybranych członków Kościoła, * których wstawiennictwo i przykład nas umacnia.
 Dlatego z niezliczoną rzeszą Świętych i Aniołów * wysławiamy Ciebie, jednym głosem wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
-Chwała Świętych
-Następującą prefację odmawia się w Mszach o Wszystkich Świętych, o Świętych Patronach i Świętych, którzy stanowią tytuł kościoła, w uroczystości i święta Świętych, jeżeli nie mają prefacji własnej. Można ją odmawiać we wspomnienia Świętych.
+Chwała Świętych Następującą prefację odmawia się w Mszach o Wszystkich Świętych, o Świętych Patronach i Świętych, którzy stanowią tytuł kościoła, w uroczystości i święta Świętych, jeżeli nie mają prefacji własnej. Można ją odmawiać we wspomnienia Świętych.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -1066,7 +1064,7 @@ Można ją odmawiać w ich wspomnienia.
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy nieustannie wysławiali Ciebie, * wszechmogący, wieczny Boże, * i Tobie za wszystko składali dziękczynienie, * przez naszego Pana Jezusa Chrystusa. Z radością oddajemy cześć świętemu N., którego dałeś swojemu ludowi, * jako gorliwego pasterza. * Jego przykład umacnia nas w dobrym życiu, * jego słowa nas pouczają, * a jego wstawiennictwo * wyprasza nam Twoją opiekę. Dlatego z chórami Aniołów i Świętych * głosimy Twoją chwałę, * razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA O ŚWIĘTYCH DZIEWICACH I ZAKONNIKACH 74
+## PREFACJA O ŚWIĘTYCH DZIEWICACH I ZAKONNIKACH
 
 Znaczenie życia poświęconego Bogu
 
@@ -1080,9 +1078,9 @@ Znaczenie życia poświęconego Bogu
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe a dla nas zbawienne, * abyśmy Tobie składali dziękczynienie i Ciebie wychwalali, * Panie, Ojcze niebieski, wszechmogący i miłosierny Boże. W Świętych, którzy oddali się Chrystusowi * ze względu na Królestwo niebieskie, * wychwalamy Twoją cudowną opatrzność. * Ty powołujesz wybranych ludzi do pierwotnej świętości * i pozwalasz im kosztować darów, * których nam udzielisz w przyszłym świecie. Dlatego z Aniołami i wszystkimi Świętymi * wysławiamy Ciebie, razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA O ŚW. WOJCIECHU,
+## PREFACJA O ŚW. WOJCIECHU, BISKUPIE I MĘCZENNIKU
 
-BISKUPIE I MĘCZENNIKU Ziarno, które obumrze, przynosi plon
+Ziarno, które obumrze, przynosi plon
 
 > Następującą prefację odmawia się w uroczystość św. Wojciecha, biskupa i męczennika, i w Mszach wotywnych o nim.
 
@@ -1094,9 +1092,9 @@ BISKUPIE I MĘCZENNIKU Ziarno, które obumrze, przynosi plon
 **W.** Godne to i sprawiedliwe.
 Zaprawdę, godne to i sprawiedliwe a dla nas zbawienne, * abyśmy Tobie składali dziękczynienie i Ciebie wychwalali, * Panie, Ojcze niebieski, wszechmogący i miłosierny Boże. Ty włączyłeś do grona biskupów świętego Wojciecha * pełnego miłości ku Tobie * i wiary, która daje zwycięstwo nad światem. * On przeszyty włóczniami * obumarł jak ziarno pszenicy, * które rzucone w ziemię daje plon obfity. * Radujemy się z jego opieki nad nami * i sławimy Ciebie za łaski, których nam udzieliłeś, * przez naszego Pana Jezusa Chrystusa. Przez Niego Twój majestat uwielbiają zastępy Aniołów, * którzy zawsze się radują w Twojej obecności. * Prosimy, aby i nasze głosy przyłączyły się do nich, razem z nimi wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
-## PREFACJA O ŚW. STANISŁAWIE,
+## PREFACJA O ŚW. STANISŁAWIE, BISKUPIE I MĘCZENNIKU
 
-BISKUPIE I MĘCZENNIKU Walczył w obronie Prawa Bożego
+Walczył w obronie Prawa Bożego
 
 > Następującą prefację odmawia się w uroczystość św. Stanisława, biskupa i męczennika, i w Mszach wotywnych o nim.
 
@@ -1137,8 +1135,7 @@ Kapłaństwo Nowego Przymierza
 Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wszędzie Tobie składali dziękczynienie, * Panie, Ojcze święty, wszechmogący, wieczny Boże.
 Ty przez namaszczenie Duchem Świętym * ustanowiłeś Twojego Jednorodzonego Syna Kapłanem nowego i wiecznego przymierza * i postanowiłeś, że Jego jedyne kapłaństwo będzie trwało w Kościele. * Chrystus nie tylko obdarzył cały lud odkupiony królewskim kapłaństwem, * lecz w swojej miłości dla braci wybiera ludzi, którzy przez święcenia * otrzymują udział w Jego kapłańskiej służbie. * W Jego imieniu odnawiają oni Ofiarę, * przez którą odkupił ludzi, * i przygotowują dla Twoich dzieci ucztę paschalną. * Otaczają oni miłością Twój lud święty, * karmią go słowem i umacniają sakramentami. * Poświęcając swoje życie dla Ciebie i dla zbawienia braci, * starają się upodobnić do Chrystusa i składają Tobie świadectwo wiary i miłości.
 Dlatego z Aniołami i wszystkimi Świętymi wysławiamy Ciebie, * z radością wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
-Godność małżeństwa
-Następującą prefację odmawia się w Mszy za nowożeńców.
+Godność małżeństwa Następującą prefację odmawia się w Mszy za nowożeńców.
 
 **K.** Pan z wami.
 **W.** I z duchem twoim.
@@ -1237,6 +1234,7 @@ Przez Niego, bowiem doprowadziłeś nas do poznania Twojej prawdy, * abyśmy zł
 Dlatego zjednoczeni z chórami Aniołów * wysławiamy Ciebie, z radością wołając: Święty, Święty, Święty, Pan Bóg Zastępów. * Pełne są niebiosa i ziemia chwały Twojej. * Hosanna na wysokości. * Błogosławiony, który idzie w imię Pańskie. * Hosanna na wysokości.
 
 ### Łacina
+
 Nadzieja zmartwychwstania w Chrystusie
 
 > Następującą prefację odmawia się w Mszach za zmarłych.
@@ -1294,6 +1292,7 @@ Zaprawdę, godne to i sprawiedliwe, słuszne i zbawienne, * abyśmy zawsze i wsz
 > 4. PREFACJA O ZMARŁYCH
 
 ### Łacina
+
 Odkupieni przez Chrystusa, z Nim zmartwychwstaniemy
 
 > Następującą prefację odmawia się w Mszach za zmarłych.
@@ -1313,17 +1312,22 @@ Dwa przyjścia Chrystusa
 > Następującą prefację odmawia się w Mszach okresowych od pierwszej niedzieli Adwentu aż do dnia 16 grudnia oraz w innych Mszach odprawianych w tym okresie, które nie mają własnej prefacji.
 
 **K.** Pan z wa-mi.
+
 ### Łacina
+
 **W.** I z du-chem two-im.
 
 **K.** W gó-rę ser-ca.
+
 ### Łacina
+
 **W.** Wzno-si-my je do Pa-na.
 
 **K.** Dzię-ki skła-daj-my Pa-nu Bo-gu na-sze-mu.
 **W.** Go-dne to i spra-wie-dli-we. Za-praw-dę, god-ne to i spra-wied-li-we, słu-szne i zba-wien-ne, a-byś-my za-wsze i wszę-dzie To-bie skła-da-li dzięk-czy-nie-nie, Pa-nie, Oj-cze świę-ty, wszech-mo-gą-cy wiecz-ny Bo-że, przez
 
 ### Łacina
+
 na-sze-go Pa-na Je-zu-sa Chry-stu-sa. On przez pierw-sze
 
 przyj-ście w ludz-kiej na-tu-rze speł-nił Two-je od-wiecz-ne
@@ -1332,42 +1336,44 @@ przyj-ście w ludz-kiej na-tu-rze speł-nił Two-je od-wiecz-ne
 
 po-sta-no-wie-nie, a nam o-two-rzył dro-gę wiecz-ne-go zba-wie-nia. On po-now-nie przyj-dzie w bla-sku swej chwa-ły, a-by nam u-dzie-lić o-bie-ca-nych da-rów, któ-rych, czu-wa-jąc, z uf-no-ścią o-cze-ku-je-my. Dla-te-go z A-nio-ła-mi i Ar-cha- nio- ła-mi, i z wszyst-ki-mi chó-ra-mi nie-bios gło-si-my Two-ją chwa-łę, ra-zem z ni-mi wo-ła-jąc: Święty… Dwa oczekiwania na przyjście Chrystusa Następującą prefację odmawia się w Mszach okresowych od dnia  17  do dnia
 
-## 24 grudnia oraz w innych Mszach odprawianych w tym okresie, które nie mają własnej prefacji.
+> Następującą prefację odmawia się 24 grudnia oraz w innych Mszach odprawianych w tym okresie, które nie mają własnej prefacji.
 
 **K.** Pan z wa-mi.
+
 ### Łacina
+
 **W.** I z du-chem two-im.
 
 **K.** W gó-rę ser-ca.
+
 ### Łacina
+
 **W.** Wzno-si-my je do Pa-na.
 
 **K.** Dzię-ki skła-daj-my Pa-nu Bo-gu na-sze-mu.
 **W.** Go-dne to i spra-wie-dli-we. Za-praw-dę, god-ne to i spra-wied-li-we, słu-szne i zba-wien-ne, a-byś-my za-wsze i wszę-dzie To-bie skła-da-li dzięk-czy-nie-nie, Pa-nie, Oj-cze świę-ty, wszech-mo-gą-cy wiecz-ny Bo-że, przez
 
 ### Łacina
+
 na-sze-go Pa-na Je-zu-sa Chry-stu-sa. Je-go prze-po-wia-da-li
 
 wszy-scy Pro-ro-cy, Dzie-wi-ca Mat-ka o-cze-ki-wa-ła z wiel-ką
 
 > 2. PREFACJA ADWENTOWA
 
-mi-łoś-cią, Jan Chrzci-ciel zwia-sto-wał Je-go przyj-ście
-i o-gło-sił Je-go o-bec-ność wśród lu-du. On po-zwa-la nam
-z ra-doś-cią przy-go-to-wać się na świę-ta Je-go Na-ro-dze-nia,
-a-by, gdy przyj-dzie, zna-lazł nas czu-wa-ją-cych na mo-dli-twie
-i peł-nych wdzięcz-no-ści. Dla-te-go z A-nio-ła-mi i Ar-cha-
-nio- ła-mi, i z wszyst-ki-mi chó-ra-mi nie-bios gło-si-my Two-ją
-chwa-łę, ra-zem z ni-mi wo-ła-jąc: Święty…
-Chrystus Światłością
-Następującą prefację odmawia się w Mszach uroczystości Narodzenia Pańskiego, w dniach oktawy Narodzenia Pańskiego z wyjątkiem Mszy, które mają własną prefację o Bożych tajemnicach lub Osobach, i w dni powszednie okresu Narodzenia Pańskiego.
+mi-łoś-cią, Jan Chrzci-ciel zwia-sto-wał Je-go przyj-ście i o-gło-sił Je-go o-bec-ność wśród lu-du. On po-zwa-la nam z ra-doś-cią przy-go-to-wać się na świę-ta Je-go Na-ro-dze-nia, a-by, gdy przyj-dzie, zna-lazł nas czu-wa-ją-cych na mo-dli-twie i peł-nych wdzięcz-no-ści. Dla-te-go z A-nio-ła-mi i Ar-cha- nio- ła-mi, i z wszyst-ki-mi chó-ra-mi nie-bios gło-si-my Two-ją chwa-łę, ra-zem z ni-mi wo-ła-jąc: Święty…
+Chrystus Światłością Następującą prefację odmawia się w Mszach uroczystości Narodzenia Pańskiego, w dniach oktawy Narodzenia Pańskiego z wyjątkiem Mszy, które mają własną prefację o Bożych tajemnicach lub Osobach, i w dni powszednie okresu Narodzenia Pańskiego.
 
 **K.** Pan z wa-mi.
+
 ### Łacina
+
 **W.** I z du-chem two-im.
 
 **K.** W gó-rę ser-ca.
+
 ### Łacina
+
 **W.** Wzno-si-my je do Pa-na.
 
 **K.** Dzię-ki skła-daj-my Pa-nu Bo-gu na-sze-mu.
@@ -1375,55 +1381,53 @@ Następującą prefację odmawia się w Mszach uroczystości Narodzenia Pańskie
 
 > 1. PREFACJA O NARODZENIU PAŃSKIM
 
-o-czom na-szej du-szy no-wy blask Two-jej świa-tło-ści;
-a-byś-my poz-na-jąc Bo-ga w wi-dzial-nej po-sta-ci, zo-sta-li
-prze-zeń por-wa-ni do u-mi-ło-wa-nia rze-czy nie-wi-dzial-nych.
-Dla-te-go nie-bo i zie-mia z u-wiel-bie-niem śpie-wa-ją To-bie
-pieśń no-wą i my z wszy-stki-mi za-stę-pa-mi A-nio-łów
-wy-sła-wia-my Cie-bie, ra-zem z ni-mi wo-ła-jąc: Święty…
-Słowo Wcielone odnawia wszechświat
-Następującą prefację odmawia się w Mszach uroczystości Narodzenia Pańskiego, w dniach oktawy Narodzenia Pańskiego z wyjątkiem Mszy, które mają własną prefację o Bożych tajemnicach lub Osobach, i w dni powszednie okresu Narodzenia Pańskiego.
+o-czom na-szej du-szy no-wy blask Two-jej świa-tło-ści; a-byś-my poz-na-jąc Bo-ga w wi-dzial-nej po-sta-ci, zo-sta-li prze-zeń por-wa-ni do u-mi-ło-wa-nia rze-czy nie-wi-dzial-nych.
+Dla-te-go nie-bo i zie-mia z u-wiel-bie-niem śpie-wa-ją To-bie pieśń no-wą i my z wszy-stki-mi za-stę-pa-mi A-nio-łów wy-sła-wia-my Cie-bie, ra-zem z ni-mi wo-ła-jąc: Święty…
+Słowo Wcielone odnawia wszechświat Następującą prefację odmawia się w Mszach uroczystości Narodzenia Pańskiego, w dniach oktawy Narodzenia Pańskiego z wyjątkiem Mszy, które mają własną prefację o Bożych tajemnicach lub Osobach, i w dni powszednie okresu Narodzenia Pańskiego.
 
 **K.** Pan z wa-mi.
+
 ### Łacina
+
 **W.** I z du-chem two-im.
 
 **K.** W gó-rę ser-ca.
+
 ### Łacina
+
 **W.** Wzno-si-my je do Pa-na.
 
 **K.** Dzię-ki skła-daj-my Pa-nu Bo-gu na-sze-mu.
 **W.** Go-dne to i spra-wied-li-we. Za-praw-dę, god-ne to jest, abyś-my To-bie, Oj-cze świę-ty, skła-da-li dzięk-czy-nie-nie, i spra-wied-li-we, abyś-my Cie-bie
 
 ### Łacina
+
 wy-chwa-la-li, przez na-sze-go Pa-na Je-zu-sa Chry-stu-sa.
 
 On bę-dąc nie-wi-dzial-nym Bo-giem u-ka-zał się na-szym
 
 > 2. PREFACJA O NARODZENIU PAŃSKIM
 
-o-czom w ludz-kim cie-le, zro-dzo-ny przed wie-ka-mi za-czął
-ist-nieć w cza-sie, a-by po-dźwig-nąć wszy-stko, co grzech
-po-ni-żył, od-no-wić ca-łe stwo-rze-nie i zbłą-ka-ną ludz-kość
-do-pro-wa-dzić do Kró-les-twa nie-bies-kie-go. Dla-te-go nie-bo
-i zie-mia z u-wiel-bie-niem śpie-wa-ją To-bie pieśń no-wą
-i my z wszy-stki-mi zas-tę-pa-mi A-nio-łów wy-sła-wia-my
-Cie-bie, ra-zem z ni-mi wo-ła-jąc: Święty…
-Wymiana między Bogiem a ludźmi w Słowie Wcielonym
-Następującą prefację odmawia się w Mszach uroczystości Narodzenia Pańskiego, w dniach oktawy Narodzenia Pańskiego z wyjątkiem Mszy, które mają własną prefację o Bożych tajemnicach lub Osobach, i w dni powszednie okresu Narodzenia Pańskiego.
+o-czom w ludz-kim cie-le, zro-dzo-ny przed wie-ka-mi za-czął ist-nieć w cza-sie, a-by po-dźwig-nąć wszy-stko, co grzech po-ni-żył, od-no-wić ca-łe stwo-rze-nie i zbłą-ka-ną ludz-kość do-pro-wa-dzić do Kró-les-twa nie-bies-kie-go. Dla-te-go nie-bo i zie-mia z u-wiel-bie-niem śpie-wa-ją To-bie pieśń no-wą i my z wszy-stki-mi zas-tę-pa-mi A-nio-łów wy-sła-wia-my Cie-bie, ra-zem z ni-mi wo-ła-jąc: Święty…
+Wymiana między Bogiem a ludźmi w Słowie Wcielonym Następującą prefację odmawia się w Mszach uroczystości Narodzenia Pańskiego, w dniach oktawy Narodzenia Pańskiego z wyjątkiem Mszy, które mają własną prefację o Bożych tajemnicach lub Osobach, i w dni powszednie okresu Narodzenia Pańskiego.
 
 **K.** Pan z wa-mi.
+
 ### Łacina
+
 **W.** I z du-chem two-im.
 
 **K.** W gó-rę ser-ca.
+
 ### Łacina
+
 **W.** Wzno-si-my je do Pa-na.
 
 **K.** Dzię-ki skła-daj-my Pa-nu Bo-gu na-sze-mu.
 **W.** Go-dne to i spra-wied-li-we. Za-praw-dę, god-ne to jest, abyś-my To-bie, Oj-cze świę-ty, skła-da-li dzięk-czy-nie-nie, i spra-wied-li-we, abyś-my Cie-bie
 
 ### Łacina
+
 wy-chwa-la-li, przez na-sze-go Pa-na Je-zu-sa Chry-stu-sa.
 
 W Nim za-jaś-nia-ła ta-jem-ni-cza wy-mia-na, któ-ra nam

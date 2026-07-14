@@ -11,14 +11,11 @@ languages:
 - pl
 section: owmr
 ---
-
-# OWMR — Rozdział VII
-
-## ROZDZIAŁ VII
+# ROZDZIAŁ VII WYBÓR MSZY I JEJ CZĘŚCI
 
 313. Skuteczność duszpasterska liturgii z pewnością się zwiększy, gdy teksty czytań, modlitw i śpiewów w miarę możności będą dostosowane do potrzeb, duchowego przygotowania i poziomu intelektualnego uczestników. Da się to osiągnąć przez należyte skorzystanie z niżej podanych szerokich uprawnień w zakresie wyboru tekstów. Przy układaniu formularza Mszy kapłan powinien uwzględnić raczej duchowe dobro zgromadzenia niż swoje osobiste upodobania. Niech też pamięta, by dokonywać wyboru tekstów w porozumieniu z asystą i tymi, którzy mają jakiś udział w sprawowaniu liturgii; nie można też pominąć wiernych w sprawach, które ich bardziej bezpośrednio dotyczą. Wobec rozległych możliwości w dziedzinie doboru różnych części Mszy jest nieodzowne, aby diakon, lektorzy, psałterzysta, kantor, komentator i chór przed rozpoczęciem liturgii dokładnie wiedzieli, jakie teksty mają wykonać. Nie powinny się zdarzać sytuacje nie przewidziane. Harmonijne ułożenie i sprawowanie obrzędów bardzo ułatwia duchowy udział wiernych w Eucharystii.
 
-### I. WYBÓR MSZY
+## I. WYBÓR MSZY
 
 314. W uroczystości kapłan obowiązany jest stosować się do kalendarza kościoła, w którym celebruje.
 
@@ -42,15 +39,19 @@ Z tej samej przyczyny powinien z umiarem stosować Msze żałobne, albowiem każ
 
 > Gdy istnieje swoboda wyboru między wspomnieniem wpisanym do kalendarza ogólnego a wspomnieniem umieszczonym w kalendarzu diecezjalnym lub zakonnym, pierwszeństwo przysługuje, zgodnie z tradycją, wspomnieniu partykularnemu, jeżeli nie ma między nimi innych różnic.
 
-### II. WYBÓR TEKSTÓW MSZALNYCH
+## II. WYBÓR TEKSTÓW MSZALNYCH
 
-317. Przy wybieraniu tekstów różnych części Mszy, tak z okresów roku kościelnego, jak o Świętych, należy zachować następujące normy. Czytania
+317. Przy wybieraniu tekstów różnych części Mszy, tak z okresów roku kościelnego, jak o Świętych, należy zachować następujące normy.
+
+### Czytania
 
 318. W niedziele i święta są trzy czytania, mianowicie czytanie Proroka, Apostoła i Ewangelisty; w ten sposób wychowuje się chrześcijan do zrozumienia ciągłości dzieła zbawienia, zgodnie z przedziwną pedagogią Bożą. Jest bardzo pożądane, aby te trzy czytania naprawdę się odbywały; jednak ze względu na racje duszpasterskie i na podstawie dekretu Konferencji Episkopatu dopuszczalne jest stosowanie tylko dwóch czytań. Gdy się dokonuje wyboru między dwoma pierwszymi czytaniami, należy czynić to w myśl przepisów zawartych w lekcjonarzu i mieć na względzie wprowadzenie wiernych w głębsze poznanie Pisma świętego. Natomiast stanowczo nie może decydować o wyborze tylko to, że tekst jest krótszy lub łatwiejszy.
 
 319. W Lekcjonarzu na dni powszednie zamieszczone są czytania na poszczególne dni każdego tygodnia w ciągu całego roku: należy więc z zasady stosować te czytania w te dni, na które je wyznaczono, chyba że wypadnie uroczystość lub święto. Jeśli jednak czytanie ciągłe Pisma św. zostanie przerwane w ciągu tygodnia przez jakieś święto czy jakiś specjalny obchód liturgiczny, kapłan ma prawo, mając na uwadze porządek czytań całego tygodnia, albo części opuszczone połączyć z innymi, albo zdecydować którym tekstom należy dać pierwszeństwo. W czasie Mszy dla specjalnych grup kapłan może wybrać czytania odpowiedniejsze na tę okoliczność, byleby pochodziły z zatwierdzonego lekcjonarza.
 
-320. Ponadto specjalny wybór tekstów Pisma św. podano do Mszy, w czasie których udziela się pewnych sakramentów czy sakramentaliów albo które odprawia się w szczególnych okolicznościach. Lekcjonarze te ułożono w tym celu, aby przez lepszy dobór słowa Bożego wprowadzać słuchających go wiernych w pełniejsze zrozumienie misterium, w którym uczestniczą, i wychowywać do większego umiłowania słowa Bożego. Tak więc teksty, które się czyta na zgromadzeniu liturgicznych, należy wybierać mając na uwadze zarówno względy duszpasterskie, jak i swobodę wyboru, która została udzielona w tej dziedzinie. Modlitwy
+320. Ponadto specjalny wybór tekstów Pisma św. podano do Mszy, w czasie których udziela się pewnych sakramentów czy sakramentaliów albo które odprawia się w szczególnych okolicznościach. Lekcjonarze te ułożono w tym celu, aby przez lepszy dobór słowa Bożego wprowadzać słuchających go wiernych w pełniejsze zrozumienie misterium, w którym uczestniczą, i wychowywać do większego umiłowania słowa Bożego. Tak więc teksty, które się czyta na zgromadzeniu liturgicznych, należy wybierać mając na uwadze zarówno względy duszpasterskie, jak i swobodę wyboru, która została udzielona w tej dziedzinie.
+
+### Modlitwy
 
 321. Liczne prefacje, którymi wzbogacono Mszał rzymski, mają rozwijać w różnym ujęciu temat dziękczynienia w Modlitwie eucharystycznej i pełniej oświetlać różne aspekty misterium zbawienia.
 
@@ -66,9 +67,13 @@ d) Czwarta Modlitwa eucharystyczna ma prefację niezmienną i podaje pełniejsze
 
 e) Modlitwy eucharystycznej mającej własną prefację można użyć razem z tą prefacją także wtedy, gdy w Mszy jest przepisana prefacja okresowa.
 
-323. W każdej Mszy odmawia się modlitwy podane w jej formularzu, chyba że istnieją inne wskazania. Jednak w Mszach ze wspomnień odmawia się albo własną kolektę, albo kolektę Mszy wspólnej; natomiast modlitwy nad darami ofiarnymi i po Komunii, o ile nie przepisano własnych, można zaczerpnąć albo z Mszy wspólnej, albo z dni powszednich przypadającego okresu liturgicznego. W zwykłe dni powszednie można odmówić oprócz modlitw z poprzedniej niedzieli także modlitwy z innej niedzieli zwykłej albo jedną z modlitw w różnych potrzebach, zamieszczonych w mszale. Zawsze jednak można z wymienionych Mszy wziąć tylko kolektę. W ten sposób ma się do dyspozycji większy wybór tekstów, dzięki czemu istnieje nie tylko możliwość ciągłego odnawiania tematów modlitwy zgromadzenia liturgicznego, lecz także możliwość odpowiedniego zharmonizowania tej modlitwy z potrzebami wiernych Kościoła i świata. W ważniejszych okresach roku osiąga się to dostosowanie za pośrednictwem modlitw wyznaczonych w mszale na poszczególne dni okresu. Śpiewy
+323. W każdej Mszy odmawia się modlitwy podane w jej formularzu, chyba że istnieją inne wskazania. Jednak w Mszach ze wspomnień odmawia się albo własną kolektę, albo kolektę Mszy wspólnej; natomiast modlitwy nad darami ofiarnymi i po Komunii, o ile nie przepisano własnych, można zaczerpnąć albo z Mszy wspólnej, albo z dni powszednich przypadającego okresu liturgicznego. W zwykłe dni powszednie można odmówić oprócz modlitw z poprzedniej niedzieli także modlitwy z innej niedzieli zwykłej albo jedną z modlitw w różnych potrzebach, zamieszczonych w mszale. Zawsze jednak można z wymienionych Mszy wziąć tylko kolektę. W ten sposób ma się do dyspozycji większy wybór tekstów, dzięki czemu istnieje nie tylko możliwość ciągłego odnawiania tematów modlitwy zgromadzenia liturgicznego, lecz także możliwość odpowiedniego zharmonizowania tej modlitwy z potrzebami wiernych Kościoła i świata. W ważniejszych okresach roku osiąga się to dostosowanie za pośrednictwem modlitw wyznaczonych w mszale na poszczególne dni okresu.
 
-324. Przy doborze śpiewów między czytaniami oraz śpiewów na wejście, przygotowanie darów i na komunię należy zachować przepisy podane na właściwym miejscu. Specjalne uprawnienia
+### Śpiewy
+
+324. Przy doborze śpiewów między czytaniami oraz śpiewów na wejście, przygotowanie darów i na komunię należy zachować przepisy podane na właściwym miejscu.
+
+### Specjalne uprawnienia
 
 325. Oprócz wymienionych uprawnień dotyczących wyboru bardziej odpowiednich tekstów udziela się Konferencjom Episkopatu władzy do wprowadzania w szczególnych okolicznościach pewnych zmian dotyczących czytań, pod warunkiem, że teksty będą wybierane z prawnie zatwierdzonego lekcjonarza.
 
