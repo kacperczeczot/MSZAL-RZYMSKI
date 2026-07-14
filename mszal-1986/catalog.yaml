@@ -1,0 +1,669 @@
+source:
+  title: Msza? rzymski dla diecezji polskich
+  publisher: Wydawnictwo Pallottinum, Pozna?
+  year: 1986
+  copyright: Konferencja Episkopatu Polski
+  pdf_pages: 1398
+section_count: 50
+sections:
+- id: 00-wstep
+  title: Dokumenty wstępne
+  path: content/00-wstep.md
+  section: front-matter
+  languages:
+  - pl
+  pdf_pages:
+  - 1
+  - 17
+  missal_pages:
+  - '[12]'
+  - '[13]'
+  parent: null
+- id: 01-owmr/01-wstep
+  title: OWMR — Ogólne wprowadzenie (wstęp)
+  path: content/01-owmr/01-wstep.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 18
+  - 22
+  missal_pages:
+  - '[15]'
+  - '[18]'
+  parent: 01-owmr
+- id: 01-owmr/02-rozdzial-i
+  title: OWMR — Rozdział I
+  path: content/01-owmr/02-rozdzial-i.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 23
+  - 23
+  missal_pages:
+  - '[19]'
+  - '[19]'
+  parent: 01-owmr
+- id: 01-owmr/03-rozdzial-ii
+  title: OWMR — Rozdział II
+  path: content/01-owmr/03-rozdzial-ii.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 24
+  - 34
+  missal_pages:
+  - '[20]'
+  - '[30]'
+  parent: 01-owmr
+- id: 01-owmr/04-rozdzial-iii
+  title: OWMR — Rozdział III
+  path: content/01-owmr/04-rozdzial-iii.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 34
+  - 36
+  missal_pages:
+  - '[30]'
+  - '[32]'
+  parent: 01-owmr
+- id: 01-owmr/05-rozdzial-iv
+  title: OWMR — Rozdział IV
+  path: content/01-owmr/05-rozdzial-iv.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 37
+  - 55
+  missal_pages:
+  - '[33]'
+  - '[51]'
+  parent: 01-owmr
+- id: 01-owmr/06-rozdzial-v
+  title: OWMR — Rozdział V
+  path: content/01-owmr/06-rozdzial-v.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 56
+  - 60
+  missal_pages:
+  - '[52]'
+  - '[56]'
+  parent: 01-owmr
+- id: 01-owmr/07-rozdzial-vi
+  title: OWMR — Rozdział VI
+  path: content/01-owmr/07-rozdzial-vi.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 60
+  - 62
+  missal_pages:
+  - '[56]'
+  - '[58]'
+  parent: 01-owmr
+- id: 01-owmr/08-rozdzial-vii
+  title: OWMR — Rozdział VII
+  path: content/01-owmr/08-rozdzial-vii.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 63
+  - 65
+  missal_pages:
+  - '[59]'
+  - '[61]'
+  parent: 01-owmr
+- id: 01-owmr/09-rozdzial-viii
+  title: OWMR — Rozdział VIII
+  path: content/01-owmr/09-rozdzial-viii.md
+  section: owmr
+  languages:
+  - pl
+  pdf_pages:
+  - 66
+  - 67
+  missal_pages:
+  - '[62]'
+  - '[63]'
+  parent: 01-owmr
+- id: 02-normy-roku-liturgicznego
+  title: Ogólne normy roku liturgicznego
+  path: content/02-normy-roku-liturgicznego.md
+  section: liturgical-norms
+  languages:
+  - pl
+  pdf_pages:
+  - 68
+  - 74
+  missal_pages:
+  - '[65]'
+  - '[70]'
+  parent: null
+- id: 03-kalendarz-diecezji-polskich
+  title: Kalendarz diecezji polskich
+  path: content/03-kalendarz-diecezji-polskich.md
+  section: calendar
+  languages:
+  - pl
+  pdf_pages:
+  - 75
+  - 93
+  missal_pages:
+  - '[71]'
+  - '2006'
+  parent: null
+- id: 04-msze-czasu/01-adwent
+  title: Msze okresu Adwentu
+  path: content/04-msze-czasu/01-adwent.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 94
+  - 123
+  missal_pages:
+  - '2'
+  - '30'
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/02-narodzenie-i-oktawa
+  title: Msze okresu Narodzenia Pańskiego i oktawy
+  path: content/04-msze-czasu/02-narodzenie-i-oktawa.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 124
+  - 151
+  missal_pages:
+  - '32'
+  - '59'
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/03-okres-zwykly-przed-postem
+  title: Okres zwykły przed Wielkim Postem (rubryki przejściowe)
+  path: content/04-msze-czasu/03-okres-zwykly-przed-postem.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 152
+  - 153
+  missal_pages: []
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/04-wielki-post
+  title: Msze okresu Wielkiego Postu
+  path: content/04-msze-czasu/04-wielki-post.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 154
+  - 197
+  missal_pages:
+  - '62'
+  - '105'
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/05-wielki-tydzien-i-triduum
+  title: Wielki Tydzień i Triduum Paschalne
+  path: content/04-msze-czasu/05-wielki-tydzien-i-triduum.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 198
+  - 241
+  missal_pages:
+  - '107'
+  - '148'
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/06-okres-wielkanocny
+  title: Msze okresu Wielkanocnego
+  path: content/04-msze-czasu/06-okres-wielkanocny.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 242
+  - 332
+  missal_pages:
+  - '150'
+  - '240'
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/07-okres-zwykly-po-zeslane
+  title: Msze okresu zwykłego po Zesłaniu Ducha Świętego
+  path: content/04-msze-czasu/07-okres-zwykly-po-zeslane.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 333
+  - 367
+  missal_pages:
+  - '242'
+  - '275'
+  parent: 04-msze-czasu
+- id: 04-msze-czasu/08-uroczystosci-ruchome
+  title: Uroczystości ruchome w okresie zwykłym
+  path: content/04-msze-czasu/08-uroczystosci-ruchome.md
+  section: proprium-de-tempore
+  languages:
+  - pl
+  pdf_pages:
+  - 368
+  - 374
+  missal_pages:
+  - '276'
+  - '282'
+  parent: 04-msze-czasu
+- id: 05-ordo-missae/01-obrzedy-wstepne-i-slowo
+  title: Ordo Missae — obrzędy wstępne i Liturgia słowa
+  path: content/05-ordo-missae/01-obrzedy-wstepne-i-slowo.md
+  section: ordo-missae
+  languages:
+  - pl
+  pdf_pages:
+  - 375
+  - 392
+  missal_pages:
+  - 3*
+  - 18*
+  parent: 05-ordo-missae
+- id: 05-ordo-missae/02-prefacje-czytane
+  title: Prefacje czytane
+  path: content/05-ordo-missae/02-prefacje-czytane.md
+  section: ordo-missae
+  languages:
+  - pl
+  pdf_pages:
+  - 393
+  - 490
+  missal_pages:
+  - 19*
+  - 116*
+  parent: 05-ordo-missae
+- id: 05-ordo-missae/03-prefacje-spiewane
+  title: Prefacje śpiewane
+  path: content/05-ordo-missae/03-prefacje-spiewane.md
+  section: ordo-missae
+  languages:
+  - pl
+  pdf_pages:
+  - 491
+  - 676
+  missal_pages:
+  - 117*
+  - 301*
+  parent: 05-ordo-missae
+- id: 05-ordo-missae/04-modlitwy-eucharystyczne
+  title: Modlitwy eucharystyczne (I–V, pojednanie, dzieci)
+  path: content/05-ordo-missae/04-modlitwy-eucharystyczne.md
+  section: ordo-missae
+  languages:
+  - pl
+  - la
+  pdf_pages:
+  - 677
+  - 741
+  missal_pages:
+  - 304*
+  - 367*
+  parent: 05-ordo-missae
+- id: 05-ordo-missae/05-obrzedy-komunii-i-zakonczenia
+  title: Obrzędy Komunii świętej i zakończenia Mszy
+  path: content/05-ordo-missae/05-obrzedy-komunii-i-zakonczenia.md
+  section: ordo-missae
+  languages:
+  - pl
+  pdf_pages:
+  - 742
+  - 752
+  missal_pages:
+  - 369*
+  - 378*
+  parent: 05-ordo-missae
+- id: 05-ordo-missae/06-msza-bez-ludu
+  title: Msza święta bez udziału ludu
+  path: content/05-ordo-missae/06-msza-bez-ludu.md
+  section: ordo-missae
+  languages:
+  - pl
+  pdf_pages:
+  - 753
+  - 754
+  missal_pages:
+  - 380*
+  - 380*
+  parent: 05-ordo-missae
+- id: 05-ordo-missae/07-uroczyste-blogoslawienstwa
+  title: Uroczyste błogosławieństwa i modlitwy nad ludem
+  path: content/05-ordo-missae/07-uroczyste-blogoslawienstwa.md
+  section: ordo-missae
+  languages:
+  - pl
+  pdf_pages:
+  - 755
+  - 772
+  missal_pages:
+  - 382*
+  - 398*
+  parent: 05-ordo-missae
+- id: 06-sanctorum/01-styczen
+  title: Proprium sanctorum — styczeń
+  path: content/06-sanctorum/01-styczen.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 774
+  - 784
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/02-luty
+  title: Proprium sanctorum — luty
+  path: content/06-sanctorum/02-luty.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 785
+  - 798
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/03-marzec
+  title: Proprium sanctorum — marzec
+  path: content/06-sanctorum/03-marzec.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 799
+  - 809
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/04-kwiecien
+  title: Proprium sanctorum — kwiecień
+  path: content/06-sanctorum/04-kwiecien.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 810
+  - 819
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/05-maj
+  title: Proprium sanctorum — maj
+  path: content/06-sanctorum/05-maj.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 820
+  - 846
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/06-czerwiec
+  title: Proprium sanctorum — czerwiec
+  path: content/06-sanctorum/06-czerwiec.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 847
+  - 876
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/07-lipiec
+  title: Proprium sanctorum — lipiec
+  path: content/06-sanctorum/07-lipiec.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 877
+  - 907
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/08-sierpien
+  title: Proprium sanctorum — sierpień
+  path: content/06-sanctorum/08-sierpien.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 908
+  - 940
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/09-wrzesien
+  title: Proprium sanctorum — wrzesień
+  path: content/06-sanctorum/09-wrzesien.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 941
+  - 966
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/10-pazdziernik
+  title: Proprium sanctorum — październik
+  path: content/06-sanctorum/10-pazdziernik.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 967
+  - 992
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/11-listopad
+  title: Proprium sanctorum — listopad
+  path: content/06-sanctorum/11-listopad.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 993
+  - 1017
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 06-sanctorum/12-grudzien
+  title: Proprium sanctorum — grudzień
+  path: content/06-sanctorum/12-grudzien.md
+  section: proprium-sanctorum
+  languages:
+  - pl
+  pdf_pages:
+  - 1018
+  - 1034
+  missal_pages: []
+  parent: 06-sanctorum
+- id: 07-msze-wspolne
+  title: Msze wspólne (Commune sanctorum)
+  path: content/07-msze-wspolne.md
+  section: commune
+  languages:
+  - pl
+  pdf_pages:
+  - 1035
+  - 1145
+  missal_pages: []
+  parent: null
+- id: 08-msze-okolicznosciowe/01-zycie-kosciola
+  title: Msze okolicznościowe — życie Kościoła
+  path: content/08-msze-okolicznosciowe/01-zycie-kosciola.md
+  section: occasional
+  languages:
+  - pl
+  pdf_pages:
+  - 1146
+  - 1178
+  missal_pages: []
+  parent: 08-msze-okolicznosciowe
+- id: 08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej
+  title: Msze okolicznościowe — życie wspólnoty świeckiej
+  path: content/08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md
+  section: occasional
+  languages:
+  - pl
+  pdf_pages:
+  - 1179
+  - 1186
+  missal_pages: []
+  parent: 08-msze-okolicznosciowe
+- id: 08-msze-okolicznosciowe/03-zycie-publiczne
+  title: Msze okolicznościowe — życie publiczne
+  path: content/08-msze-okolicznosciowe/03-zycie-publiczne.md
+  section: occasional
+  languages:
+  - pl
+  pdf_pages:
+  - 1187
+  - 1205
+  missal_pages: []
+  parent: 08-msze-okolicznosciowe
+- id: 08-msze-okolicznosciowe/04-potrzeby-szczegolne
+  title: Msze okolicznościowe — szczególne potrzeby
+  path: content/08-msze-okolicznosciowe/04-potrzeby-szczegolne.md
+  section: occasional
+  languages:
+  - pl
+  pdf_pages:
+  - 1206
+  - 1214
+  missal_pages: []
+  parent: 08-msze-okolicznosciowe
+- id: 09-msze-wotywne
+  title: Msze wotywne
+  path: content/09-msze-wotywne.md
+  section: votive
+  languages:
+  - pl
+  pdf_pages:
+  - 1215
+  - 1236
+  missal_pages: []
+  parent: null
+- id: 10-msze-za-zmarlych
+  title: Msze za zmarłych
+  path: content/10-msze-za-zmarlych.md
+  section: deceased
+  languages:
+  - pl
+  pdf_pages:
+  - 1237
+  - 1284
+  missal_pages: []
+  parent: null
+- id: 11-dodatek
+  title: Dodatek
+  path: content/11-dodatek.md
+  section: appendix
+  languages:
+  - pl
+  pdf_pages:
+  - 1285
+  - 1320
+  missal_pages: []
+  parent: null
+- id: 99-spis-tresci
+  title: Spis treści
+  path: content/99-spis-tresci.md
+  section: index
+  languages:
+  - pl
+  pdf_pages:
+  - 1321
+  - 1334
+  missal_pages: []
+  parent: null
+- id: 12-lacina/01-ordo-cum-populo
+  title: Ordo Missae cum populo (łacina)
+  path: content/12-lacina/01-ordo-cum-populo.md
+  section: latin
+  languages:
+  - la
+  pdf_pages:
+  - 1335
+  - 1346
+  missal_pages: []
+  parent: 12-lacina
+- id: 12-lacina/02-ordo-sine-populo
+  title: Ordo Missae sine populo (łacina)
+  path: content/12-lacina/02-ordo-sine-populo.md
+  section: latin
+  languages:
+  - la
+  pdf_pages:
+  - 1347
+  - 1397
+  missal_pages: []
+  parent: 12-lacina
+tree:
+  root:
+  - 00-wstep
+  - 02-normy-roku-liturgicznego
+  - 03-kalendarz-diecezji-polskich
+  - 07-msze-wspolne
+  - 09-msze-wotywne
+  - 10-msze-za-zmarlych
+  - 11-dodatek
+  - 99-spis-tresci
+  01-owmr:
+  - 01-owmr/01-wstep
+  - 01-owmr/02-rozdzial-i
+  - 01-owmr/03-rozdzial-ii
+  - 01-owmr/04-rozdzial-iii
+  - 01-owmr/05-rozdzial-iv
+  - 01-owmr/06-rozdzial-v
+  - 01-owmr/07-rozdzial-vi
+  - 01-owmr/08-rozdzial-vii
+  - 01-owmr/09-rozdzial-viii
+  04-msze-czasu:
+  - 04-msze-czasu/01-adwent
+  - 04-msze-czasu/02-narodzenie-i-oktawa
+  - 04-msze-czasu/03-okres-zwykly-przed-postem
+  - 04-msze-czasu/04-wielki-post
+  - 04-msze-czasu/05-wielki-tydzien-i-triduum
+  - 04-msze-czasu/06-okres-wielkanocny
+  - 04-msze-czasu/07-okres-zwykly-po-zeslane
+  - 04-msze-czasu/08-uroczystosci-ruchome
+  05-ordo-missae:
+  - 05-ordo-missae/01-obrzedy-wstepne-i-slowo
+  - 05-ordo-missae/02-prefacje-czytane
+  - 05-ordo-missae/03-prefacje-spiewane
+  - 05-ordo-missae/04-modlitwy-eucharystyczne
+  - 05-ordo-missae/05-obrzedy-komunii-i-zakonczenia
+  - 05-ordo-missae/06-msza-bez-ludu
+  - 05-ordo-missae/07-uroczyste-blogoslawienstwa
+  06-sanctorum:
+  - 06-sanctorum/01-styczen
+  - 06-sanctorum/02-luty
+  - 06-sanctorum/03-marzec
+  - 06-sanctorum/04-kwiecien
+  - 06-sanctorum/05-maj
+  - 06-sanctorum/06-czerwiec
+  - 06-sanctorum/07-lipiec
+  - 06-sanctorum/08-sierpien
+  - 06-sanctorum/09-wrzesien
+  - 06-sanctorum/10-pazdziernik
+  - 06-sanctorum/11-listopad
+  - 06-sanctorum/12-grudzien
+  08-msze-okolicznosciowe:
+  - 08-msze-okolicznosciowe/01-zycie-kosciola
+  - 08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej
+  - 08-msze-okolicznosciowe/03-zycie-publiczne
+  - 08-msze-okolicznosciowe/04-potrzeby-szczegolne
+  12-lacina:
+  - 12-lacina/01-ordo-cum-populo
+  - 12-lacina/02-ordo-sine-populo

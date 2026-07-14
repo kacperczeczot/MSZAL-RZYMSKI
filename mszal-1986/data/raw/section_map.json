@@ -1,0 +1,554 @@
+[
+  {
+    "id": "00-wstep",
+    "title": "Dokumenty wstępne",
+    "path": "content/00-wstep.md",
+    "section": "front-matter",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1,
+    "pdf_end": 17
+  },
+  {
+    "id": "01-owmr/01-wstep",
+    "title": "OWMR — Ogólne wprowadzenie (wstęp)",
+    "path": "content/01-owmr/01-wstep.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 18,
+    "pdf_end": 22
+  },
+  {
+    "id": "01-owmr/02-rozdzial-i",
+    "title": "OWMR — Rozdział I",
+    "path": "content/01-owmr/02-rozdzial-i.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 23,
+    "pdf_end": 23
+  },
+  {
+    "id": "01-owmr/03-rozdzial-ii",
+    "title": "OWMR — Rozdział II",
+    "path": "content/01-owmr/03-rozdzial-ii.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 24,
+    "pdf_end": 34
+  },
+  {
+    "id": "01-owmr/04-rozdzial-iii",
+    "title": "OWMR — Rozdział III",
+    "path": "content/01-owmr/04-rozdzial-iii.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 34,
+    "pdf_end": 36
+  },
+  {
+    "id": "01-owmr/05-rozdzial-iv",
+    "title": "OWMR — Rozdział IV",
+    "path": "content/01-owmr/05-rozdzial-iv.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 37,
+    "pdf_end": 55
+  },
+  {
+    "id": "01-owmr/06-rozdzial-v",
+    "title": "OWMR — Rozdział V",
+    "path": "content/01-owmr/06-rozdzial-v.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 56,
+    "pdf_end": 60
+  },
+  {
+    "id": "01-owmr/07-rozdzial-vi",
+    "title": "OWMR — Rozdział VI",
+    "path": "content/01-owmr/07-rozdzial-vi.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 60,
+    "pdf_end": 62
+  },
+  {
+    "id": "01-owmr/08-rozdzial-vii",
+    "title": "OWMR — Rozdział VII",
+    "path": "content/01-owmr/08-rozdzial-vii.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 63,
+    "pdf_end": 65
+  },
+  {
+    "id": "01-owmr/09-rozdzial-viii",
+    "title": "OWMR — Rozdział VIII",
+    "path": "content/01-owmr/09-rozdzial-viii.md",
+    "section": "owmr",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 66,
+    "pdf_end": 67
+  },
+  {
+    "id": "02-normy-roku-liturgicznego",
+    "title": "Ogólne normy roku liturgicznego",
+    "path": "content/02-normy-roku-liturgicznego.md",
+    "section": "liturgical-norms",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 68,
+    "pdf_end": 74
+  },
+  {
+    "id": "03-kalendarz-diecezji-polskich",
+    "title": "Kalendarz diecezji polskich",
+    "path": "content/03-kalendarz-diecezji-polskich.md",
+    "section": "calendar",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 75,
+    "pdf_end": 93
+  },
+  {
+    "id": "04-msze-czasu/01-adwent",
+    "title": "Msze okresu Adwentu",
+    "path": "content/04-msze-czasu/01-adwent.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 94,
+    "pdf_end": 123
+  },
+  {
+    "id": "04-msze-czasu/02-narodzenie-i-oktawa",
+    "title": "Msze okresu Narodzenia Pańskiego i oktawy",
+    "path": "content/04-msze-czasu/02-narodzenie-i-oktawa.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 124,
+    "pdf_end": 151
+  },
+  {
+    "id": "04-msze-czasu/03-okres-zwykly-przed-postem",
+    "title": "Okres zwykły przed Wielkim Postem (rubryki przejściowe)",
+    "path": "content/04-msze-czasu/03-okres-zwykly-przed-postem.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 152,
+    "pdf_end": 153
+  },
+  {
+    "id": "04-msze-czasu/04-wielki-post",
+    "title": "Msze okresu Wielkiego Postu",
+    "path": "content/04-msze-czasu/04-wielki-post.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 154,
+    "pdf_end": 197
+  },
+  {
+    "id": "04-msze-czasu/05-wielki-tydzien-i-triduum",
+    "title": "Wielki Tydzień i Triduum Paschalne",
+    "path": "content/04-msze-czasu/05-wielki-tydzien-i-triduum.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 198,
+    "pdf_end": 241
+  },
+  {
+    "id": "04-msze-czasu/06-okres-wielkanocny",
+    "title": "Msze okresu Wielkanocnego",
+    "path": "content/04-msze-czasu/06-okres-wielkanocny.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 242,
+    "pdf_end": 332
+  },
+  {
+    "id": "04-msze-czasu/07-okres-zwykly-po-zeslane",
+    "title": "Msze okresu zwykłego po Zesłaniu Ducha Świętego",
+    "path": "content/04-msze-czasu/07-okres-zwykly-po-zeslane.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 333,
+    "pdf_end": 367
+  },
+  {
+    "id": "04-msze-czasu/08-uroczystosci-ruchome",
+    "title": "Uroczystości ruchome w okresie zwykłym",
+    "path": "content/04-msze-czasu/08-uroczystosci-ruchome.md",
+    "section": "proprium-de-tempore",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 368,
+    "pdf_end": 374
+  },
+  {
+    "id": "05-ordo-missae/01-obrzedy-wstepne-i-slowo",
+    "title": "Ordo Missae — obrzędy wstępne i Liturgia słowa",
+    "path": "content/05-ordo-missae/01-obrzedy-wstepne-i-slowo.md",
+    "section": "ordo-missae",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 375,
+    "pdf_end": 392
+  },
+  {
+    "id": "05-ordo-missae/02-prefacje-czytane",
+    "title": "Prefacje czytane",
+    "path": "content/05-ordo-missae/02-prefacje-czytane.md",
+    "section": "ordo-missae",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 393,
+    "pdf_end": 490
+  },
+  {
+    "id": "05-ordo-missae/03-prefacje-spiewane",
+    "title": "Prefacje śpiewane",
+    "path": "content/05-ordo-missae/03-prefacje-spiewane.md",
+    "section": "ordo-missae",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 491,
+    "pdf_end": 676,
+    "note": "Tekst zachowany z podziałem sylabowym zgodnie z drukiem mszału."
+  },
+  {
+    "id": "05-ordo-missae/04-modlitwy-eucharystyczne",
+    "title": "Modlitwy eucharystyczne (I–V, pojednanie, dzieci)",
+    "path": "content/05-ordo-missae/04-modlitwy-eucharystyczne.md",
+    "section": "ordo-missae",
+    "languages": [
+      "pl",
+      "la"
+    ],
+    "pdf_start": 677,
+    "pdf_end": 741
+  },
+  {
+    "id": "05-ordo-missae/05-obrzedy-komunii-i-zakonczenia",
+    "title": "Obrzędy Komunii świętej i zakończenia Mszy",
+    "path": "content/05-ordo-missae/05-obrzedy-komunii-i-zakonczenia.md",
+    "section": "ordo-missae",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 742,
+    "pdf_end": 752
+  },
+  {
+    "id": "05-ordo-missae/06-msza-bez-ludu",
+    "title": "Msza święta bez udziału ludu",
+    "path": "content/05-ordo-missae/06-msza-bez-ludu.md",
+    "section": "ordo-missae",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 753,
+    "pdf_end": 754
+  },
+  {
+    "id": "05-ordo-missae/07-uroczyste-blogoslawienstwa",
+    "title": "Uroczyste błogosławieństwa i modlitwy nad ludem",
+    "path": "content/05-ordo-missae/07-uroczyste-blogoslawienstwa.md",
+    "section": "ordo-missae",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 755,
+    "pdf_end": 772
+  },
+  {
+    "id": "06-sanctorum/01-styczen",
+    "title": "Proprium sanctorum — styczeń",
+    "path": "content/06-sanctorum/01-styczen.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 774,
+    "pdf_end": 784
+  },
+  {
+    "id": "06-sanctorum/02-luty",
+    "title": "Proprium sanctorum — luty",
+    "path": "content/06-sanctorum/02-luty.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 785,
+    "pdf_end": 798
+  },
+  {
+    "id": "06-sanctorum/03-marzec",
+    "title": "Proprium sanctorum — marzec",
+    "path": "content/06-sanctorum/03-marzec.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 799,
+    "pdf_end": 809
+  },
+  {
+    "id": "06-sanctorum/04-kwiecien",
+    "title": "Proprium sanctorum — kwiecień",
+    "path": "content/06-sanctorum/04-kwiecien.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 810,
+    "pdf_end": 819
+  },
+  {
+    "id": "06-sanctorum/05-maj",
+    "title": "Proprium sanctorum — maj",
+    "path": "content/06-sanctorum/05-maj.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 820,
+    "pdf_end": 846
+  },
+  {
+    "id": "06-sanctorum/06-czerwiec",
+    "title": "Proprium sanctorum — czerwiec",
+    "path": "content/06-sanctorum/06-czerwiec.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 847,
+    "pdf_end": 876
+  },
+  {
+    "id": "06-sanctorum/07-lipiec",
+    "title": "Proprium sanctorum — lipiec",
+    "path": "content/06-sanctorum/07-lipiec.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 877,
+    "pdf_end": 907
+  },
+  {
+    "id": "06-sanctorum/08-sierpien",
+    "title": "Proprium sanctorum — sierpień",
+    "path": "content/06-sanctorum/08-sierpien.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 908,
+    "pdf_end": 940
+  },
+  {
+    "id": "06-sanctorum/09-wrzesien",
+    "title": "Proprium sanctorum — wrzesień",
+    "path": "content/06-sanctorum/09-wrzesien.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 941,
+    "pdf_end": 966
+  },
+  {
+    "id": "06-sanctorum/10-pazdziernik",
+    "title": "Proprium sanctorum — październik",
+    "path": "content/06-sanctorum/10-pazdziernik.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 967,
+    "pdf_end": 992
+  },
+  {
+    "id": "06-sanctorum/11-listopad",
+    "title": "Proprium sanctorum — listopad",
+    "path": "content/06-sanctorum/11-listopad.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 993,
+    "pdf_end": 1017
+  },
+  {
+    "id": "06-sanctorum/12-grudzien",
+    "title": "Proprium sanctorum — grudzień",
+    "path": "content/06-sanctorum/12-grudzien.md",
+    "section": "proprium-sanctorum",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1018,
+    "pdf_end": 1034
+  },
+  {
+    "id": "07-msze-wspolne",
+    "title": "Msze wspólne (Commune sanctorum)",
+    "path": "content/07-msze-wspolne.md",
+    "section": "commune",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1035,
+    "pdf_end": 1145
+  },
+  {
+    "id": "08-msze-okolicznosciowe/01-zycie-kosciola",
+    "title": "Msze okolicznościowe — życie Kościoła",
+    "path": "content/08-msze-okolicznosciowe/01-zycie-kosciola.md",
+    "section": "occasional",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1146,
+    "pdf_end": 1178
+  },
+  {
+    "id": "08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej",
+    "title": "Msze okolicznościowe — życie wspólnoty świeckiej",
+    "path": "content/08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md",
+    "section": "occasional",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1179,
+    "pdf_end": 1186
+  },
+  {
+    "id": "08-msze-okolicznosciowe/03-zycie-publiczne",
+    "title": "Msze okolicznościowe — życie publiczne",
+    "path": "content/08-msze-okolicznosciowe/03-zycie-publiczne.md",
+    "section": "occasional",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1187,
+    "pdf_end": 1205
+  },
+  {
+    "id": "08-msze-okolicznosciowe/04-potrzeby-szczegolne",
+    "title": "Msze okolicznościowe — szczególne potrzeby",
+    "path": "content/08-msze-okolicznosciowe/04-potrzeby-szczegolne.md",
+    "section": "occasional",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1206,
+    "pdf_end": 1214
+  },
+  {
+    "id": "09-msze-wotywne",
+    "title": "Msze wotywne",
+    "path": "content/09-msze-wotywne.md",
+    "section": "votive",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1215,
+    "pdf_end": 1236
+  },
+  {
+    "id": "10-msze-za-zmarlych",
+    "title": "Msze za zmarłych",
+    "path": "content/10-msze-za-zmarlych.md",
+    "section": "deceased",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1237,
+    "pdf_end": 1284
+  },
+  {
+    "id": "11-dodatek",
+    "title": "Dodatek",
+    "path": "content/11-dodatek.md",
+    "section": "appendix",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1285,
+    "pdf_end": 1320
+  },
+  {
+    "id": "99-spis-tresci",
+    "title": "Spis treści",
+    "path": "content/99-spis-tresci.md",
+    "section": "index",
+    "languages": [
+      "pl"
+    ],
+    "pdf_start": 1321,
+    "pdf_end": 1334
+  },
+  {
+    "id": "12-lacina/01-ordo-cum-populo",
+    "title": "Ordo Missae cum populo (łacina)",
+    "path": "content/12-lacina/01-ordo-cum-populo.md",
+    "section": "latin",
+    "languages": [
+      "la"
+    ],
+    "pdf_start": 1335,
+    "pdf_end": 1346
+  },
+  {
+    "id": "12-lacina/02-ordo-sine-populo",
+    "title": "Ordo Missae sine populo (łacina)",
+    "path": "content/12-lacina/02-ordo-sine-populo.md",
+    "section": "latin",
+    "languages": [
+      "la"
+    ],
+    "pdf_start": 1347,
+    "pdf_end": 1397
+  }
+]

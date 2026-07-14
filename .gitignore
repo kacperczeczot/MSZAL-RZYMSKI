@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.cursor/
+
+# Copyrighted source PDF — place locally; not distributed (KEP 1986)
+Mszał-rzymski-dla-diecezji-polskich-1986.pdf

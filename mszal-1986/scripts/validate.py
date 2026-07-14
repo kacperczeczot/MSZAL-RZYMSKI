@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Validate generated markdown against PDF source expectations."""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+import fitz
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import CONTENT, PDF_PATH, ROOT
+
+KOLEKTA_RE = re.compile(r"^### Kolekta\s*$", re.M | re.I)
+KOLEKTA_RAW_RE = re.compile(r"^KOLEKTA\s*$", re.M)
+
+SPOT_CHECKS = [
+    {"name": "1 Niedziela Adwentu", "file": "content/04-msze-czasu/01-adwent.md", "must_include": ["1 NIEDZIELA ADWENTU", "### Kolekta", "### Antyfona na wej\u015bcie"]},
+    {"name": "Wigilia Paschalna", "file": "content/04-msze-czasu/06-okres-wielkanocny.md", "must_include": ["WIGILIA PASCHALNA", "NIEDZIELA WIELKANOCNA"]},
+    {"name": "1 Niedziela Wielkiego Postu", "file": "content/04-msze-czasu/04-wielki-post.md", "must_include": ["1 NIEDZIELA WIELKIEGO POSTU", "### Kolekta"]},
+    {"name": "Niedziela Palmowa", "file": "content/04-msze-czasu/05-wielki-tydzien-i-triduum.md", "must_include": ["NIEDZIELA PALMOWA", "M\u0118KI PA\u0143SKIEJ"]},
+    {"name": "Najswietszej Trojcy", "file": "content/04-msze-czasu/08-uroczystosci-ruchome.md", "must_include": ["Naj\u015bwi\u0119tszej Tr\u00f3jcy", "NAJ\u015aWI\u0118TSZEGO CIA\u0141A"]},
+    {"name": "Sanctorum styczen", "file": "content/06-sanctorum/01-styczen.md", "must_include": ["STYCZE\u0143", "BAZYLEGO WIELKIEGO", "### Kolekta"]},
+    {"name": "Commune pasterze", "file": "content/07-msze-wspolne.md", "must_include": ["MSZE WSP\u00d3LNE", "pasterz", "### Kolekta"]},
+    {"name": "Msza za Kosciol", "file": "content/08-msze-okolicznosciowe/01-zycie-kosciola.md", "must_include": ["MSZA ZA KO\u015aCI\u00d3\u0141", "### Kolekta"]},
+    {"name": "Msze za zmarlych", "file": "content/10-msze-za-zmarlych.md", "must_include": ["MSZE ZA ZMAR\u0141YCH", "### Kolekta"]},
+    {"name": "Msze wotywne", "file": "content/09-msze-wotywne.md", "must_include": ["MSZE WOTYWNE", "### Kolekta"]},
+    {"name": "OWMR wstep", "file": "content/01-owmr/01-wstep.md", "must_include": ["OG\u00d3LNE WPROWADZENIE", "WST\u0118P", "Chrystus Pan"]},
+    {"name": "Modlitwy eucharystyczne", "file": "content/05-ordo-missae/04-modlitwy-eucharystyczne.md", "must_include": ["KANON RZYMSKI", "GC Ojcze", "1K Pami\u0119taj"]},
+    {"name": "Ordo lacina", "file": "content/12-lacina/01-ordo-cum-populo.md", "must_include": ["RITUS INITIALES", "In n\u00f3mine Patris", "**W.** Amen"]},
+]
+
+
+def count_pdf_kolekta() -> int:
+    doc = fitz.open(PDF_PATH)
+    total = sum(len(KOLEKTA_RAW_RE.findall(doc[i].get_text())) for i in range(doc.page_count))
+    doc.close()
+    return total
+
+
+def count_md_kolekta() -> int:
+    return sum(len(KOLEKTA_RE.findall(path.read_text(encoding="utf-8"))) for path in CONTENT.rglob("*.md"))
+
+
+def check_latin() -> dict:
+    ordo = (ROOT / "content/12-lacina/01-ordo-cum-populo.md").read_text(encoding="utf-8")
+    me = (ROOT / "content/05-ordo-missae/04-modlitwy-eucharystyczne.md").read_text(encoding="utf-8")
+    return {
+        "ordo_cum_populo_latin_hits": len(re.findall(r"Populo|Sacerdos|Conf\u00edteor|Sanctus", ordo, re.I)),
+        "me_gc_marker": "GC Ojcze" in me or "GC " in me,
+        "me_1k_marker": "1K Pami\u0119taj" in me or "1K " in me,
+        "me_canon_heading": "KANON RZYMSKI" in me,
+        "ordo_has_in nomine": "In n\u00f3mine" in ordo or "In nomine" in ordo,
+    }
+
+
+def validate() -> dict:
+    pdf_kolekta = count_pdf_kolekta()
+    md_kolekta = count_md_kolekta()
+    spot_results = []
+    for check in SPOT_CHECKS:
+        text = (ROOT / check["file"]).read_text(encoding="utf-8")
+        missing = [item for item in check["must_include"] if item not in text]
+        spot_results.append({"name": check["name"], "file": check["file"], "ok": not missing, "missing": missing})
+    md_files = sorted(str(p.relative_to(ROOT)) for p in CONTENT.rglob("*.md"))
+    latin = check_latin()
+    return {
+        "markdown_file_count": len(md_files),
+        "kolekta_pdf": pdf_kolekta,
+        "kolekta_markdown": md_kolekta,
+        "kolekta_delta": md_kolekta - pdf_kolekta,
+        "kolekta_ok": abs(md_kolekta - pdf_kolekta) <= 15,
+        "spot_checks": spot_results,
+        "spot_checks_ok": all(item["ok"] for item in spot_results),
+        "latin": latin,
+        "latin_ok": latin["ordo_cum_populo_latin_hits"] > 10 and latin["me_canon_heading"],
+        "files": md_files,
+    }
+
+
+def main() -> None:
+    report = validate()
+    out = ROOT / "data/raw/validation.json"
+    out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("Validation report")
+    print(f"  Markdown files: {report['markdown_file_count']}")
+    print(f"  KOLEKTA PDF: {report['kolekta_pdf']}")
+    print(f"  KOLEKTA MD:  {report['kolekta_markdown']} (delta {report['kolekta_delta']:+d})")
+    print(f"  KOLEKTA OK:  {report['kolekta_ok']}")
+    print(f"  Spot checks: {sum(1 for s in report['spot_checks'] if s['ok'])}/{len(report['spot_checks'])}")
+    print(f"  Latin OK:    {report['latin_ok']}")
+    for spot in report["spot_checks"]:
+        status = "OK" if spot["ok"] else "FAIL"
+        print(f"    [{status}] {spot['name']}")
+        if spot["missing"]:
+            print(f"          missing: {spot['missing']}")
+    if not report["kolekta_ok"] or not report["spot_checks_ok"] or not report["latin_ok"]:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

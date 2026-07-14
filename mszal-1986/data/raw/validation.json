@@ -1,0 +1,148 @@
+{
+  "markdown_file_count": 50,
+  "kolekta_pdf": 626,
+  "kolekta_markdown": 625,
+  "kolekta_delta": -1,
+  "kolekta_ok": true,
+  "spot_checks": [
+    {
+      "name": "1 Niedziela Adwentu",
+      "file": "content/04-msze-czasu/01-adwent.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Wigilia Paschalna",
+      "file": "content/04-msze-czasu/06-okres-wielkanocny.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "1 Niedziela Wielkiego Postu",
+      "file": "content/04-msze-czasu/04-wielki-post.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Niedziela Palmowa",
+      "file": "content/04-msze-czasu/05-wielki-tydzien-i-triduum.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Najswietszej Trojcy",
+      "file": "content/04-msze-czasu/08-uroczystosci-ruchome.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Sanctorum styczen",
+      "file": "content/06-sanctorum/01-styczen.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Commune pasterze",
+      "file": "content/07-msze-wspolne.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Msza za Kosciol",
+      "file": "content/08-msze-okolicznosciowe/01-zycie-kosciola.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Msze za zmarlych",
+      "file": "content/10-msze-za-zmarlych.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Msze wotywne",
+      "file": "content/09-msze-wotywne.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "OWMR wstep",
+      "file": "content/01-owmr/01-wstep.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Modlitwy eucharystyczne",
+      "file": "content/05-ordo-missae/04-modlitwy-eucharystyczne.md",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "name": "Ordo lacina",
+      "file": "content/12-lacina/01-ordo-cum-populo.md",
+      "ok": true,
+      "missing": []
+    }
+  ],
+  "spot_checks_ok": true,
+  "latin": {
+    "ordo_cum_populo_latin_hits": 58,
+    "me_gc_marker": true,
+    "me_1k_marker": true,
+    "me_canon_heading": true,
+    "ordo_has_in nomine": true
+  },
+  "latin_ok": true,
+  "files": [
+    "content/00-wstep.md",
+    "content/01-owmr/01-wstep.md",
+    "content/01-owmr/02-rozdzial-i.md",
+    "content/01-owmr/03-rozdzial-ii.md",
+    "content/01-owmr/04-rozdzial-iii.md",
+    "content/01-owmr/05-rozdzial-iv.md",
+    "content/01-owmr/06-rozdzial-v.md",
+    "content/01-owmr/07-rozdzial-vi.md",
+    "content/01-owmr/08-rozdzial-vii.md",
+    "content/01-owmr/09-rozdzial-viii.md",
+    "content/02-normy-roku-liturgicznego.md",
+    "content/03-kalendarz-diecezji-polskich.md",
+    "content/04-msze-czasu/01-adwent.md",
+    "content/04-msze-czasu/02-narodzenie-i-oktawa.md",
+    "content/04-msze-czasu/03-okres-zwykly-przed-postem.md",
+    "content/04-msze-czasu/04-wielki-post.md",
+    "content/04-msze-czasu/05-wielki-tydzien-i-triduum.md",
+    "content/04-msze-czasu/06-okres-wielkanocny.md",
+    "content/04-msze-czasu/07-okres-zwykly-po-zeslane.md",
+    "content/04-msze-czasu/08-uroczystosci-ruchome.md",
+    "content/05-ordo-missae/01-obrzedy-wstepne-i-slowo.md",
+    "content/05-ordo-missae/02-prefacje-czytane.md",
+    "content/05-ordo-missae/03-prefacje-spiewane.md",
+    "content/05-ordo-missae/04-modlitwy-eucharystyczne.md",
+    "content/05-ordo-missae/05-obrzedy-komunii-i-zakonczenia.md",
+    "content/05-ordo-missae/06-msza-bez-ludu.md",
+    "content/05-ordo-missae/07-uroczyste-blogoslawienstwa.md",
+    "content/06-sanctorum/01-styczen.md",
+    "content/06-sanctorum/02-luty.md",
+    "content/06-sanctorum/03-marzec.md",
+    "content/06-sanctorum/04-kwiecien.md",
+    "content/06-sanctorum/05-maj.md",
+    "content/06-sanctorum/06-czerwiec.md",
+    "content/06-sanctorum/07-lipiec.md",
+    "content/06-sanctorum/08-sierpien.md",
+    "content/06-sanctorum/09-wrzesien.md",
+    "content/06-sanctorum/10-pazdziernik.md",
+    "content/06-sanctorum/11-listopad.md",
+    "content/06-sanctorum/12-grudzien.md",
+    "content/07-msze-wspolne.md",
+    "content/08-msze-okolicznosciowe/01-zycie-kosciola.md",
+    "content/08-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md",
+    "content/08-msze-okolicznosciowe/03-zycie-publiczne.md",
+    "content/08-msze-okolicznosciowe/04-potrzeby-szczegolne.md",
+    "content/09-msze-wotywne.md",
+    "content/10-msze-za-zmarlych.md",
+    "content/11-dodatek.md",
+    "content/12-lacina/01-ordo-cum-populo.md",
+    "content/12-lacina/02-ordo-sine-populo.md",
+    "content/99-spis-tresci.md"
+  ]
+}
