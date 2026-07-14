@@ -27,18 +27,18 @@ python scripts/run_pipeline.py
 ```
 MSZAL-RZYMSKI/
 ├── Mszał-rzymski-dla-diecezji-polskich-1986.pdf   # lokalnie, nie w repo
+├── SPIS-TRESCI.md        # spis treści (linki do mszal-1986/content/)
 └── mszal-1986/
     ├── content/          # korpus Markdown
     ├── scripts/          # pipeline ekstrakcji i poprawek
     ├── data/raw/         # JSON/JSONL pośrednie
     ├── catalog.yaml      # indeks sekcji
-    ├── QA_REVIEW.md      # raport ręcznej weryfikacji
     └── requirements.txt
 ```
 
 ## Struktura `content/`
 
-Korpus (91 plików Markdown) leży w podfolderach sekcji:
+Korpus (90 plików Markdown) leży w podfolderach sekcji. Spis treści: [`SPIS-TRESCI.md`](SPIS-TRESCI.md).
 
 ```
 content/
@@ -57,7 +57,6 @@ content/
 ├── 12-msze-dla-kosciolow/
 ├── 13-dodatek/
 ├── 14-lacina/
-└── 99-spis-tresci/
 ```
 
 **Konwencja folderów:** każda sekcja ma własny podfolder. Gdy jest więcej niż jeden plik — `00-index.md` z listą linków. Gdy jest jeden plik — bez indeksu. W spisie treści tytuł główny wieloplikowej sekcji linkuje do indeksu, jednoplikowej — bezpośrednio do pliku.
@@ -80,8 +79,6 @@ Kroki:
 6. `validate.py` — liczba KOLEKT, próbka mszy, obecność łaciny
 
 ## Jakość
-
-Pełny raport ręcznej weryfikacji: [`mszal-1986/QA_REVIEW.md`](mszal-1986/QA_REVIEW.md).
 
 Walidacja automatyczna (`validate.py`) sprawdza m.in. zgodność liczby KOLEKT z PDF oraz spot-checki wybranych mszy.
 

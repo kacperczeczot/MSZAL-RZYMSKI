@@ -30,9 +30,9 @@ from common import (  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
+SPIS_PATH = ROOT.parent / "SPIS-TRESCI.md"
 CONTENT_PATHS = {
     "wstep": Path("00-wstep/01-wstep.md"),
-    "spis": Path("99-spis-tresci/01-spis-tresci.md"),
     "zmarli": Path("11-msze-za-zmarlych/04-modlitwy-za-zmarlych.md"),
 }
 FOOTNOTE_Y = 655
@@ -1129,120 +1129,120 @@ ROMAN_SECTION_RE = re.compile(r"^[IVX]+\.?\s+")
 TOC_NUMBERED_ENTRY_RE = re.compile(r"^\d+\.\s+")
 
 TOC_MAJOR_LINKS = {
-    "DOKUMENTY WSTĘPNE": "../00-wstep/01-wstep.md",
-    "MSZE ROKU LITURGICZNEGO": "../04-msze-czasu/00-index.md",
-    "OBRZĘDY MSZY ŚWIĘTEJ": "../05-ordo-missae/00-index.md",
-    "MSZE WŁASNE O ŚWIĘTYCH": "../06-sanctorum/00-index.md",
-    "MSZE WSPÓLNE": "../07-msze-wspolne/00-index.md",
-    "MSZE OBRZĘDOWE": "../08-msze-obrzedowe/00-index.md",
-    "MSZE I MODLITWY W RÓŻNYCH POTRZEBACH": "../09-msze-okolicznosciowe/00-index.md",
-    "MSZE WOTYWNE": "../10-msze-wotywne/00-index.md",
-    "MSZE ZA ZMARŁYCH": "../11-msze-za-zmarlych/00-index.md",
-    "MSZE DLA NIEKTÓRYCH KOŚCIOŁÓW": "../12-msze-dla-kosciolow/00-index.md",
-    "DODATEK": "../13-dodatek/00-index.md",
-    "ORDO MISSAE (łacina)": "../14-lacina/00-index.md",
+    "DOKUMENTY WSTĘPNE": "content/00-wstep/01-wstep.md",
+    "MSZE ROKU LITURGICZNEGO": "content/04-msze-czasu/00-index.md",
+    "OBRZĘDY MSZY ŚWIĘTEJ": "content/05-ordo-missae/00-index.md",
+    "MSZE WŁASNE O ŚWIĘTYCH": "content/06-sanctorum/00-index.md",
+    "MSZE WSPÓLNE": "content/07-msze-wspolne/00-index.md",
+    "MSZE OBRZĘDOWE": "content/08-msze-obrzedowe/00-index.md",
+    "MSZE I MODLITWY W RÓŻNYCH POTRZEBACH": "content/09-msze-okolicznosciowe/00-index.md",
+    "MSZE WOTYWNE": "content/10-msze-wotywne/00-index.md",
+    "MSZE ZA ZMARŁYCH": "content/11-msze-za-zmarlych/00-index.md",
+    "MSZE DLA NIEKTÓRYCH KOŚCIOŁÓW": "content/12-msze-dla-kosciolow/00-index.md",
+    "DODATEK": "content/13-dodatek/00-index.md",
+    "ORDO MISSAE (łacina)": "content/14-lacina/00-index.md",
 }
 
 OWMR_ROZDZIAL_PATHS = {
-    "I": "../01-owmr/02-rozdzial-i.md",
-    "II": "../01-owmr/03-rozdzial-ii.md",
-    "III": "../01-owmr/04-rozdzial-iii.md",
-    "IV": "../01-owmr/05-rozdzial-iv.md",
-    "V": "../01-owmr/06-rozdzial-v.md",
-    "VI": "../01-owmr/07-rozdzial-vi.md",
-    "VII": "../01-owmr/08-rozdzial-vii.md",
-    "VIII": "../01-owmr/09-rozdzial-viii.md",
+    "I": "content/01-owmr/02-rozdzial-i.md",
+    "II": "content/01-owmr/03-rozdzial-ii.md",
+    "III": "content/01-owmr/04-rozdzial-iii.md",
+    "IV": "content/01-owmr/05-rozdzial-iv.md",
+    "V": "content/01-owmr/06-rozdzial-v.md",
+    "VI": "content/01-owmr/07-rozdzial-vi.md",
+    "VII": "content/01-owmr/08-rozdzial-vii.md",
+    "VIII": "content/01-owmr/09-rozdzial-viii.md",
 }
 
 TOC_TEMPORAL_LINKS = {
-    "Okres Adwentu": "../04-msze-czasu/01-adwent.md",
-    "Okres Narodzenia Pańskiego": "../04-msze-czasu/02-narodzenie-i-oktawa.md",
-    "Okres zwykły przed Wielkim Postem": "../04-msze-czasu/03-okres-zwykly-przed-postem.md",
-    "Okres Wielkiego Postu": "../04-msze-czasu/04-wielki-post.md",
-    "Wielki Tydzień": "../04-msze-czasu/05-wielki-tydzien.md",
-    "Święte Triduum Paschalne": "../04-msze-czasu/06-triduum-paschalne.md",
-    "Okres Wielkanocny": "../04-msze-czasu/07-okres-wielkanocny.md",
-    "Okres Zwykły": "../04-msze-czasu/08-okres-zwykly-po-zeslane.md",
-    "Uroczystości Pańskie w Okresie Zwykłym": "../04-msze-czasu/09-uroczystosci-ruchome.md",
+    "Okres Adwentu": "content/04-msze-czasu/01-adwent.md",
+    "Okres Narodzenia Pańskiego": "content/04-msze-czasu/02-narodzenie-i-oktawa.md",
+    "Okres zwykły przed Wielkim Postem": "content/04-msze-czasu/03-okres-zwykly-przed-postem.md",
+    "Okres Wielkiego Postu": "content/04-msze-czasu/04-wielki-post.md",
+    "Wielki Tydzień": "content/04-msze-czasu/05-wielki-tydzien.md",
+    "Święte Triduum Paschalne": "content/04-msze-czasu/06-triduum-paschalne.md",
+    "Okres Wielkanocny": "content/04-msze-czasu/07-okres-wielkanocny.md",
+    "Okres Zwykły": "content/04-msze-czasu/08-okres-zwykly-po-zeslane.md",
+    "Uroczystości Pańskie w Okresie Zwykłym": "content/04-msze-czasu/09-uroczystosci-ruchome.md",
 }
 
 TOC_MONTH_LINKS = {
-    "Styczeń": "../06-sanctorum/01-styczen.md",
-    "Luty": "../06-sanctorum/02-luty.md",
-    "Marzec": "../06-sanctorum/03-marzec.md",
-    "Kwiecień": "../06-sanctorum/04-kwiecien.md",
-    "Maj": "../06-sanctorum/05-maj.md",
-    "Czerwiec": "../06-sanctorum/06-czerwiec.md",
-    "Lipiec": "../06-sanctorum/07-lipiec.md",
-    "Sierpień": "../06-sanctorum/08-sierpien.md",
-    "Wrzesień": "../06-sanctorum/09-wrzesien.md",
-    "Październik": "../06-sanctorum/10-pazdziernik.md",
-    "Listopad": "../06-sanctorum/11-listopad.md",
-    "Grudzień": "../06-sanctorum/12-grudzien.md",
+    "Styczeń": "content/06-sanctorum/01-styczen.md",
+    "Luty": "content/06-sanctorum/02-luty.md",
+    "Marzec": "content/06-sanctorum/03-marzec.md",
+    "Kwiecień": "content/06-sanctorum/04-kwiecien.md",
+    "Maj": "content/06-sanctorum/05-maj.md",
+    "Czerwiec": "content/06-sanctorum/06-czerwiec.md",
+    "Lipiec": "content/06-sanctorum/07-lipiec.md",
+    "Sierpień": "content/06-sanctorum/08-sierpien.md",
+    "Wrzesień": "content/06-sanctorum/09-wrzesien.md",
+    "Październik": "content/06-sanctorum/10-pazdziernik.md",
+    "Listopad": "content/06-sanctorum/11-listopad.md",
+    "Grudzień": "content/06-sanctorum/12-grudzien.md",
 }
 
 TOC_COMMUNE_LINKS = {
-    "I": "../07-msze-wspolne/01-poswiecenie-kosciola.md",
-    "II": "../07-msze-wspolne/02-maryja-panna.md",
-    "III": "../07-msze-wspolne/03-meczennicy.md",
-    "IV": "../07-msze-wspolne/04-pasterze.md",
-    "V": "../07-msze-wspolne/05-doktorzy.md",
-    "VI": "../07-msze-wspolne/06-dziewice.md",
-    "VII": "../07-msze-wspolne/07-swieci-i-antyfony.md",
+    "I": "content/07-msze-wspolne/01-poswiecenie-kosciola.md",
+    "II": "content/07-msze-wspolne/02-maryja-panna.md",
+    "III": "content/07-msze-wspolne/03-meczennicy.md",
+    "IV": "content/07-msze-wspolne/04-pasterze.md",
+    "V": "content/07-msze-wspolne/05-doktorzy.md",
+    "VI": "content/07-msze-wspolne/06-dziewice.md",
+    "VII": "content/07-msze-wspolne/07-swieci-i-antyfony.md",
 }
 
 TOC_OBRZEDOWE_LINKS = {
-    "I": "../08-msze-obrzedowe/01-sakramenty-wtajemniczenia.md",
-    "II": "../08-msze-obrzedowe/02-swiecenia.md",
-    "III": "../08-msze-obrzedowe/03-wiatyk.md",
-    "IV": "../08-msze-obrzedowe/04-malzonkowie.md",
-    "V": "../08-msze-obrzedowe/05-blogoslawienstwo-opata.md",
-    "VI": "../08-msze-obrzedowe/06-konsekracja-dziewic.md",
-    "VII": "../08-msze-obrzedowe/07-sluby-zakonne.md",
-    "VIII": "../08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza.md",
+    "I": "content/08-msze-obrzedowe/01-sakramenty-wtajemniczenia.md",
+    "II": "content/08-msze-obrzedowe/02-swiecenia.md",
+    "III": "content/08-msze-obrzedowe/03-wiatyk.md",
+    "IV": "content/08-msze-obrzedowe/04-malzonkowie.md",
+    "V": "content/08-msze-obrzedowe/05-blogoslawienstwo-opata.md",
+    "VI": "content/08-msze-obrzedowe/06-konsekracja-dziewic.md",
+    "VII": "content/08-msze-obrzedowe/07-sluby-zakonne.md",
+    "VIII": "content/08-msze-obrzedowe/08-poswiecenie-kosciola-oltarza.md",
 }
 
 TOC_OKOLICZNOSCI_LINKS = {
-    "I": "../09-msze-okolicznosciowe/01-zycie-kosciola.md",
-    "II": "../09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md",
-    "III": "../09-msze-okolicznosciowe/03-zycie-publiczne.md",
-    "VI": "../09-msze-okolicznosciowe/04-potrzeby-szczegolne.md",
+    "I": "content/09-msze-okolicznosciowe/01-zycie-kosciola.md",
+    "II": "content/09-msze-okolicznosciowe/02-zycie-spolecznosci-swieckiej.md",
+    "III": "content/09-msze-okolicznosciowe/03-zycie-publiczne.md",
+    "VI": "content/09-msze-okolicznosciowe/04-potrzeby-szczegolne.md",
 }
 
 TOC_ZMARLI_LINKS = {
-    "I": "../11-msze-za-zmarlych/01-msze-pogrzebowe.md",
-    "II": "../11-msze-za-zmarlych/02-rocznica-smierci.md",
-    "III": "../11-msze-za-zmarlych/03-wspomnienia-zmarlych.md",
-    "IV": "../11-msze-za-zmarlych/04-modlitwy-za-zmarlych.md",
-    "V": "../11-msze-za-zmarlych/05-pogrzeby-dzieci.md",
+    "I": "content/11-msze-za-zmarlych/01-msze-pogrzebowe.md",
+    "II": "content/11-msze-za-zmarlych/02-rocznica-smierci.md",
+    "III": "content/11-msze-za-zmarlych/03-wspomnienia-zmarlych.md",
+    "IV": "content/11-msze-za-zmarlych/04-modlitwy-za-zmarlych.md",
+    "V": "content/11-msze-za-zmarlych/05-pogrzeby-dzieci.md",
 }
 
 TOC_ORDO_LINKS = (
-    ("Obrzędy Mszy świętej z ludem", "../05-ordo-missae/01-obrzedy-wstepne-i-slowo.md"),
-    ("Prefacje", "../05-ordo-missae/02-prefacje-czytane.md"),
-    ("Prefacje śpiewane", "../05-ordo-missae/03-prefacje-spiewane.md"),
-    ("Pierwsza Modlitwa eucharystyczna", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
-    ("Modlitwa eucharystyczna o tajemnicy pojednania", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
-    ("Modlitwy eucharystyczne w Mszach z udziałem dzieci", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
-    ("Modlitwa eucharystyczna w Mszy z udziałem dzieci", "../05-ordo-missae/04-modlitwy-eucharystyczne.md"),
-    ("Obrzędy Komunii", "../05-ordo-missae/05-obrzedy-komunii-i-zakonczenia.md"),
-    ("Obrzędy Mszy świętej bez ludu", "../05-ordo-missae/06-msza-bez-ludu.md"),
-    ("Uroczyste błogosławieństwa", "../05-ordo-missae/07-uroczyste-blogoslawienstwa.md"),
-    ("Modlitwy nad ludem", "../05-ordo-missae/07-uroczyste-blogoslawienstwa.md"),
+    ("Obrzędy Mszy świętej z ludem", "content/05-ordo-missae/01-obrzedy-wstepne-i-slowo.md"),
+    ("Prefacje", "content/05-ordo-missae/02-prefacje-czytane.md"),
+    ("Prefacje śpiewane", "content/05-ordo-missae/03-prefacje-spiewane.md"),
+    ("Pierwsza Modlitwa eucharystyczna", "content/05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Modlitwa eucharystyczna o tajemnicy pojednania", "content/05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Modlitwy eucharystyczne w Mszach z udziałem dzieci", "content/05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Modlitwa eucharystyczna w Mszy z udziałem dzieci", "content/05-ordo-missae/04-modlitwy-eucharystyczne.md"),
+    ("Obrzędy Komunii", "content/05-ordo-missae/05-obrzedy-komunii-i-zakonczenia.md"),
+    ("Obrzędy Mszy świętej bez ludu", "content/05-ordo-missae/06-msza-bez-ludu.md"),
+    ("Uroczyste błogosławieństwa", "content/05-ordo-missae/07-uroczyste-blogoslawienstwa.md"),
+    ("Modlitwy nad ludem", "content/05-ordo-missae/07-uroczyste-blogoslawienstwa.md"),
 )
 
 TOC_DODATEK_LINKS = {
-    "Obrzęd poświęcenia wody": "../13-dodatek/01-poswiecenie-wody.md",
-    "Upoważnienie do jednorazowego rozdawania Komunii": "../13-dodatek/02-upowaznienie-komunii.md",
-    "Melodie mszalne": "../13-dodatek/03-melodie-mszalne.md",
-    "Melodie do wyboru": "../13-dodatek/04-melodie-do-wyboru.md",
-    "Alfabetyczny skorowidz dni liturgicznych": "../13-dodatek/05-skorowidz.md",
-    "Wykaz prefacji": "../13-dodatek/06-wykaz-prefacji.md",
+    "Obrzęd poświęcenia wody": "content/13-dodatek/01-poswiecenie-wody.md",
+    "Upoważnienie do jednorazowego rozdawania Komunii": "content/13-dodatek/02-upowaznienie-komunii.md",
+    "Melodie mszalne": "content/13-dodatek/03-melodie-mszalne.md",
+    "Melodie do wyboru": "content/13-dodatek/04-melodie-do-wyboru.md",
+    "Alfabetyczny skorowidz dni liturgicznych": "content/13-dodatek/05-skorowidz.md",
+    "Wykaz prefacji": "content/13-dodatek/06-wykaz-prefacji.md",
 }
 
 TOC_LACINA_LINKS = {
-    "Ordo Missae cum populo": "../14-lacina/01-ordo-cum-populo.md",
-    "Ordo Missae sine populo": "../14-lacina/02-ordo-sine-populo.md",
+    "Ordo Missae cum populo": "content/14-lacina/01-ordo-cum-populo.md",
+    "Ordo Missae sine populo": "content/14-lacina/02-ordo-sine-populo.md",
 }
 
 
@@ -1359,6 +1359,8 @@ def _toc_dedupe_links(body: list[str]) -> tuple[list[str], int, list[str]]:
 def _toc_md_link(text: str, target: str | None) -> str:
     if not target:
         return text
+    if target.startswith("content/"):
+        target = f"mszal-1986/{target}"
     return f"[{text}]({target})"
 
 
@@ -1375,17 +1377,17 @@ def _toc_roman_prefix(text: str) -> str | None:
 def _toc_votive_path(norm: str) -> str:
     match = re.match(r"^(\d+)\.", norm)
     if not match:
-        return "../10-msze-wotywne/00-index.md"
+        return "content/10-msze-wotywne/00-index.md"
     number = int(match.group(1))
     if number <= 10:
-        return "../10-msze-wotywne/01-chrystus-i-tajemnice.md"
+        return "content/10-msze-wotywne/01-chrystus-i-tajemnice.md"
     if number <= 14:
-        return "../10-msze-wotywne/02-maryja-panna.md"
+        return "content/10-msze-wotywne/02-maryja-panna.md"
     if number <= 16:
-        return "../10-msze-wotywne/03-anioly-i-jozef.md"
+        return "content/10-msze-wotywne/03-anioly-i-jozef.md"
     if number <= 21:
-        return "../10-msze-wotywne/04-apostolowie.md"
-    return "../10-msze-wotywne/05-swieci-i-milosierdzie.md"
+        return "content/10-msze-wotywne/04-apostolowie.md"
+    return "content/10-msze-wotywne/05-swieci-i-milosierdzie.md"
 
 
 def _toc_resolve_path(s: str, state: dict) -> str | None:
@@ -1396,35 +1398,35 @@ def _toc_resolve_path(s: str, state: dict) -> str | None:
         return TOC_MAJOR_LINKS.get(s.rstrip(":"))
 
     if s == f"{TOC_OWMR_INTRO}:":
-        return "../01-owmr/01-wstep.md"
+        return "content/01-owmr/01-wstep.md"
 
     if norm == "Wstęp":
-        return "../01-owmr/01-wstep.md"
+        return "content/01-owmr/01-wstep.md"
 
     roz_match = re.match(r"^Rozdział\s+([IVXLC]+)", norm, re.I)
     if roz_match:
         if state.get("in_normy"):
-            return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+            return "content/02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
         return OWMR_ROZDZIAL_PATHS.get(roz_match.group(1).upper())
 
     if norm.startswith(TOC_NORMY_HEADER):
-        return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+        return "content/02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
 
     if norm.startswith("Pismo Apostolskie"):
-        return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+        return "content/02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
 
     if "Tabela pierwszeństwa" in norm:
-        return "../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
+        return "content/02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md"
 
     if norm == "Kalendarz diecezji polskich":
-        return "../03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md"
+        return "content/03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md"
 
     if "Tabela świąt ruchomych" in norm:
-        return "../03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md"
+        return "content/03-kalendarz-diecezji-polskich/01-kalendarz-diecezji-polskich.md"
 
     if major == "DOKUMENTY WSTĘPNE" and not state.get("in_owmr_intro"):
         if any(norm.startswith(prefix) for prefix in ("Dekret", "Konstytucja")):
-            return "../00-wstep/01-wstep.md"
+            return "content/00-wstep/01-wstep.md"
 
     if major == "MSZE ROKU LITURGICZNEGO":
         for key, path in TOC_TEMPORAL_LINKS.items():
@@ -1465,23 +1467,23 @@ def _toc_resolve_path(s: str, state: dict) -> str | None:
 
     if major == "MSZE DLA NIEKTÓRYCH KOŚCIOŁÓW":
         if norm.startswith("Najświętszej") or norm.startswith("Katarzyny") or norm.startswith("Wincentego"):
-            return "../12-msze-dla-kosciolow/01-dla-niektorych-kosciolow.md"
-        return "../12-msze-dla-kosciolow/00-index.md"
+            return "content/12-msze-dla-kosciolow/01-dla-niektorych-kosciolow.md"
+        return "content/12-msze-dla-kosciolow/00-index.md"
 
     if major == "DODATEK":
         for key, path in TOC_DODATEK_LINKS.items():
             if norm.startswith(key):
                 return path
-        return "../13-dodatek/00-index.md"
+        return "content/13-dodatek/00-index.md"
 
     if major == "ORDO MISSAE (łacina)":
         for key, path in TOC_LACINA_LINKS.items():
             if key.lower() in norm.lower():
                 return path
-        return "../14-lacina/00-index.md"
+        return "content/14-lacina/00-index.md"
 
     if s.startswith("Missae pro"):
-        return "../14-lacina/02-ordo-sine-populo.md"
+        return "content/14-lacina/02-ordo-sine-populo.md"
 
     if (
         state.get("after_rozdzial")
@@ -1489,9 +1491,9 @@ def _toc_resolve_path(s: str, state: dict) -> str | None:
         and ROMAN_SECTION_RE.match(norm)
     ):
         if "okolicznościowe" in norm.lower():
-            return "../09-msze-okolicznosciowe/01-zycie-kosciola.md"
+            return "content/09-msze-okolicznosciowe/01-zycie-kosciola.md"
         if "za zmarłych" in norm.lower():
-            return "../11-msze-za-zmarlych/00-index.md"
+            return "content/11-msze-za-zmarlych/00-index.md"
         return state.get("current_rozdzial_file")
 
     return state.get("current_file")
@@ -1596,7 +1598,7 @@ def _toc_render_line(s: str, state: dict) -> list[str]:
         state["after_rozdzial"] = False
         _toc_store_path(state, path)
         return [
-            f"## {_toc_md_link(TOC_OWMR_MAJOR, '../01-owmr/00-index.md')}",
+            f"## {_toc_md_link(TOC_OWMR_MAJOR, 'content/01-owmr/00-index.md')}",
             f"### {_toc_md_link(TOC_OWMR_INTRO, path)}",
         ]
 
@@ -1607,7 +1609,7 @@ def _toc_render_line(s: str, state: dict) -> list[str]:
         entry = _toc_parse_entry(s)
         _toc_store_path(state, path)
         lines = [
-            f"## {_toc_md_link(TOC_NORMY_MAJOR, '../02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md')}",
+            f"## {_toc_md_link(TOC_NORMY_MAJOR, 'content/02-normy-roku-liturgicznego/01-normy-roku-liturgicznego.md')}",
         ]
         if entry:
             title, page = entry
@@ -1639,7 +1641,7 @@ def _toc_render_line(s: str, state: dict) -> list[str]:
     level = _toc_heading_level(s, state)
     if level is None:
         if s.startswith("Missae pro"):
-            link_path = path or "../13-dodatek/00-index.md"
+            link_path = path or "content/13-dodatek/00-index.md"
             return [f"- {_toc_md_link(s, link_path)}"]
         return []
 
@@ -1683,7 +1685,7 @@ def _toc_render_line(s: str, state: dict) -> list[str]:
 
 def patch_spis_tresci() -> None:
     """Rebuild table of contents from PDF pages 1321-1328 (manual QA format)."""
-    path = CONTENT / CONTENT_PATHS["spis"]
+    path = SPIS_PATH
     doc = fitz.open(str(PDF_PATH))
     raw_lines: list[str] = []
     for pdf_page in range(1320, 1328):
@@ -1747,7 +1749,7 @@ def patch_spis_tresci() -> None:
     body, _, _ = _toc_dedupe_links(body)
 
     frontmatter = """---
-id: 99-spis-tresci/01-spis-tresci
+id: spis-tresci
 title: Spis treści
 missal_pages: []
 pdf_pages:
@@ -3157,8 +3159,6 @@ def audit_heading_issues() -> tuple[list[dict], int]:
             body = text[text.index("---", 3) + 3 :].lstrip("\n")
         for idx, line in enumerate(body.splitlines(), start=1):
             issues: list[str] = []
-            if rel.startswith("99-spis-tresci/"):
-                continue
             if rel.startswith("13-dodatek/") and "WIECZORNA MSZA" in line:
                 continue
             num_match = NUMBERED_HEADING_RE.match(line)

@@ -8,9 +8,29 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGET = ROOT / "content" / "13-dodatek" / "01-dodatek.md"
+CONTENT = ROOT / "content"
+TARGET = CONTENT / "13-dodatek" / "01-dodatek.md"
 PAGES_JSONL = ROOT / "data" / "raw" / "pages.jsonl"
+MELODIE_OCR = ROOT / "data" / "raw" / "dodatek_melodie_ocr.txt"
 CROSS = "†"
+
+DODATEK_SPLITS = (
+    ("01-poswiecenie-wody.md", "Obrzęd poświęcenia wody i pokropienia wiernych", "## OBRZĘD POŚWIĘCENIA WODY", "## UPOWAŻNIENIE"),
+    ("02-upowaznienie-komunii.md", "Upoważnienie do jednorazowego rozdawania Komunii świętej", "## UPOWAŻNIENIE", "## MELODIE MSZALNE"),
+    ("03-melodie-mszalne.md", "Melodie mszalne", "## MELODIE MSZALNE", "## MELODIE DO WYBORU"),
+    ("04-melodie-do-wyboru.md", "Melodie do wyboru", "## MELODIE DO WYBORU", "## ALFABETYCZNY SKOROWIDZ"),
+    ("05-skorowidz.md", "Alfabetyczny skorowidz dni liturgicznych", "## ALFABETYCZNY SKOROWIDZ", "## WYKAZ PREFACJI"),
+    ("06-wykaz-prefacji.md", "Wykaz prefacji", "## WYKAZ PREFACJI", None),
+)
+
+DODATEK_PDF = {
+    "01-poswiecenie-wody.md": (1285, 1291),
+    "02-upowaznienie-komunii.md": (1290, 1291),
+    "03-melodie-mszalne.md": (1292, 1308),
+    "04-melodie-do-wyboru.md": (1309, 1310),
+    "05-skorowidz.md": (1311, 1317),
+    "06-wykaz-prefacji.md": (1318, 1320),
+}
 
 FRONTMATTER = """---
 id: 13-dodatek/01-dodatek
@@ -195,10 +215,81 @@ def emit_body(text: str) -> list[str]:
     return lines
 
 
-def build_melodie() -> list[str]:
-    from finalize_dodatek import ORIGINAL_MELODIE
+def _split_between(text: str, start: str, end: str | None) -> str:
+    i = text.find(start)
+    if i < 0:
+        raise ValueError(f"Start marker not found: {start!r}")
+    if end is None:
+        return text[i:].strip()
+    j = text.find(end, i + len(start))
+    if j < 0:
+        raise ValueError(f"End marker not found: {end!r}")
+    return text[i:j].strip()
 
-    blob = ORIGINAL_MELODIE
+
+def _dodatek_frontmatter(entry_id: str, title: str, pdf_lo: int, pdf_hi: int) -> str:
+    pages = list(range(pdf_lo, pdf_hi + 1))
+    lines = [
+        "---",
+        f"id: {entry_id}",
+        f"title: {title}",
+        "missal_pages: []",
+        "pdf_pages:",
+    ]
+    lines.extend(f"- {p}" for p in pages)
+    lines += [
+        "languages:",
+        "- pl",
+        "section: appendix",
+        "---",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def split_dodatek() -> None:
+    src = TARGET
+    text = src.read_text(encoding="utf-8")
+    body = re.sub(r"^---.*?---\s*", "", text, count=1, flags=re.S)
+    body = re.sub(r"^# Dodatek\s*\n", "", body, count=1)
+
+    for fname, title, start, end in DODATEK_SPLITS:
+        chunk = _split_between(body, start, end)
+        entry_id = f"13-dodatek/{fname[:-3]}"
+        lo, hi = DODATEK_PDF[fname]
+        heading = chunk.splitlines()[0].lstrip("# ").strip()
+        out = _dodatek_frontmatter(entry_id, title, lo, hi) + f"# {heading}\n\n"
+        out += "\n".join(chunk.splitlines()[1:]).strip() + "\n"
+        (CONTENT / "13-dodatek" / fname).write_text(out, encoding="utf-8")
+
+    src.unlink()
+
+    index = """---
+id: 13-dodatek/00-index
+title: Dodatek
+missal_pages: []
+pdf_pages:
+- 1285
+- 1320
+languages:
+- pl
+section: appendix
+---
+
+# Dodatek
+
+- [Obrzęd poświęcenia wody i pokropienia wiernych](01-poswiecenie-wody.md)
+- [Upoważnienie do jednorazowego rozdawania Komunii świętej](02-upowaznienie-komunii.md)
+- [Melodie mszalne](03-melodie-mszalne.md)
+- [Melodie do wyboru](04-melodie-do-wyboru.md)
+- [Alfabetyczny skorowidz dni liturgicznych](05-skorowidz.md)
+- [Wykaz prefacji](06-wykaz-prefacji.md)
+"""
+    (CONTENT / "13-dodatek" / "00-index.md").write_text(index, encoding="utf-8")
+
+
+def build_melodie() -> list[str]:
+    blob = MELODIE_OCR.read_text(encoding="utf-8")
     out: list[str] = ["## MELODIE MSZALNE", ""]
 
     def slice_between(start: str, end: str) -> str:
@@ -385,8 +476,6 @@ def main() -> None:
     text = re.sub(r"([^\n])\n(#{2,4} )", r"\1\n\n\2", text)
     TARGET.parent.mkdir(parents=True, exist_ok=True)
     TARGET.write_text(text, encoding="utf-8")
-    from migrate_structure import split_dodatek
-
     split_dodatek()
     print(f"Wrote dodatek split files under {TARGET.parent}")
 

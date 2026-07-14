@@ -963,9 +963,9 @@ sections:
   - 1397
   missal_pages: []
   parent: 14-lacina
-- id: 99-spis-tresci/01-spis-tresci
+- id: spis-tresci
   title: Spis treści
-  path: content/99-spis-tresci/01-spis-tresci.md
+  path: ../SPIS-TRESCI.md
   section: index
   languages:
   - pl
@@ -973,7 +973,7 @@ sections:
   - 1321
   - 1334
   missal_pages: []
-  parent: 99-spis-tresci
+  parent: null
 tree:
   00-wstep:
   - 00-wstep/01-wstep
@@ -1072,5 +1072,5 @@ tree:
   14-lacina:
   - 14-lacina/01-ordo-cum-populo
   - 14-lacina/02-ordo-sine-populo
-  99-spis-tresci:
-  - 99-spis-tresci/01-spis-tresci
+  root:
+  - spis-tresci

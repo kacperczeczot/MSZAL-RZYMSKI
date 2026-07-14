@@ -904,9 +904,9 @@
     "pdf_end": 1397
   },
   {
-    "id": "99-spis-tresci/01-spis-tresci",
+    "id": "spis-tresci",
     "title": "Spis treści",
-    "path": "content/99-spis-tresci/01-spis-tresci.md",
+    "path": "../SPIS-TRESCI.md",
     "section": "index",
     "languages": [
       "pl"

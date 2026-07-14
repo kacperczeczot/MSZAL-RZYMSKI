@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA_RAW = ROOT / "data" / "raw"
 CONTENT = ROOT / "content"
+SPIS_PATH = ROOT.parent / "SPIS-TRESCI.md"
 PDF_PATH = ROOT.parent / "Msza\u0142-rzymski-dla-diecezji-polskich-1986.pdf"
 PAGES_JSONL = DATA_RAW / "pages.jsonl"
 SEGMENTS_JSON = DATA_RAW / "segments.json"

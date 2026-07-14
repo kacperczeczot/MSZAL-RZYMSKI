@@ -68,7 +68,7 @@ def _file_kind(rel: str) -> str:
         return "collection_flat"
     if rel.startswith("13-dodatek/"):
         return "dodatek"
-    if rel.startswith("99-spis-tresci/"):
+    if rel in {"SPIS-TRESCI.md", "../SPIS-TRESCI.md"}:
         return "index"
     if rel.startswith("00-wstep/"):
         return "wstep"

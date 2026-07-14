@@ -1,5 +1,5 @@
 {
-  "markdown_file_count": 91,
+  "markdown_file_count": 90,
   "kolekta_pdf": 626,
   "kolekta_markdown": 626,
   "kolekta_delta": 0,
@@ -923,7 +923,6 @@
     "content/13-dodatek/06-wykaz-prefacji.md",
     "content/14-lacina/00-index.md",
     "content/14-lacina/01-ordo-cum-populo.md",
-    "content/14-lacina/02-ordo-sine-populo.md",
-    "content/99-spis-tresci/01-spis-tresci.md"
+    "content/14-lacina/02-ordo-sine-populo.md"
   ]
 }
