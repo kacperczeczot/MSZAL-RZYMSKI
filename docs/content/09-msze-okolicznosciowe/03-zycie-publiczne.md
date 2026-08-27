@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [09-msze-okolicznosciowe](index.md) > [03-zycie-publiczne](03-zycie-publiczne.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [09-msze-okolicznosciowe](00-index.md) > [03-zycie-publiczne](03-zycie-publiczne.md)
 
 ---
 

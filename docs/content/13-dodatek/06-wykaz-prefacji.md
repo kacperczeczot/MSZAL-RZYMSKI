@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [13-dodatek](index.md) > [06-wykaz-prefacji](06-wykaz-prefacji.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [13-dodatek](00-index.md) > [06-wykaz-prefacji](06-wykaz-prefacji.md)
 
 ---
 

@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [10-msze-wotywne](index.md) > [01-chrystus-i-tajemnice](01-chrystus-i-tajemnice.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [10-msze-wotywne](00-index.md) > [01-chrystus-i-tajemnice](01-chrystus-i-tajemnice.md)
 
 ---
 

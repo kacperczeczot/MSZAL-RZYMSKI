@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [11-msze-za-zmarlych](index.md) > [04-modlitwy-za-zmarlych](04-modlitwy-za-zmarlych.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [11-msze-za-zmarlych](00-index.md) > [04-modlitwy-za-zmarlych](04-modlitwy-za-zmarlych.md)
 
 ---
 

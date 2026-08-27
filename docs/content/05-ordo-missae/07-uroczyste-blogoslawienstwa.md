@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](index.md) > [07-uroczyste-blogoslawienstwa](07-uroczyste-blogoslawienstwa.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](00-index.md) > [07-uroczyste-blogoslawienstwa](07-uroczyste-blogoslawienstwa.md)
 
 ---
 

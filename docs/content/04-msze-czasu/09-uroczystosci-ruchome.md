@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [04-msze-czasu](index.md) > [09-uroczystosci-ruchome](09-uroczystosci-ruchome.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [04-msze-czasu](00-index.md) > [09-uroczystosci-ruchome](09-uroczystosci-ruchome.md)
 
 ---
 

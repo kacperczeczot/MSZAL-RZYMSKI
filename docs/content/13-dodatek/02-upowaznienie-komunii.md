@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [13-dodatek](index.md) > [02-upowaznienie-komunii](02-upowaznienie-komunii.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [13-dodatek](00-index.md) > [02-upowaznienie-komunii](02-upowaznienie-komunii.md)
 
 ---
 

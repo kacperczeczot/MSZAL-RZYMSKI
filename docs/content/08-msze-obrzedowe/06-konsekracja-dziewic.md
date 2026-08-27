@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](index.md) > [06-konsekracja-dziewic](06-konsekracja-dziewic.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](00-index.md) > [06-konsekracja-dziewic](06-konsekracja-dziewic.md)
 
 ---
 

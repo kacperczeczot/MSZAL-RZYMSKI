@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [07-msze-wspolne](index.md) > [03-meczennicy](03-meczennicy.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [07-msze-wspolne](00-index.md) > [03-meczennicy](03-meczennicy.md)
 
 ---
 

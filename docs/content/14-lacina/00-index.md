@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [14-lacina](index.md) > [00-index](00-index.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [14-lacina](00-index.md) > [00-index](00-index.md)
 
 ---
 

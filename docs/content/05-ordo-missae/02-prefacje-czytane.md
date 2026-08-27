@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](index.md) > [02-prefacje-czytane](02-prefacje-czytane.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](00-index.md) > [02-prefacje-czytane](02-prefacje-czytane.md)
 
 ---
 

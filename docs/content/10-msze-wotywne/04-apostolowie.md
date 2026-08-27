@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [10-msze-wotywne](index.md) > [04-apostolowie](04-apostolowie.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [10-msze-wotywne](00-index.md) > [04-apostolowie](04-apostolowie.md)
 
 ---
 

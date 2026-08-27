@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [12-msze-dla-kosciolow](index.md) > [01-dla-niektorych-kosciolow](01-dla-niektorych-kosciolow.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [12-msze-dla-kosciolow](00-index.md) > [01-dla-niektorych-kosciolow](01-dla-niektorych-kosciolow.md)
 
 ---
 

@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [04-msze-czasu](index.md) > [07-okres-wielkanocny](07-okres-wielkanocny.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [04-msze-czasu](00-index.md) > [07-okres-wielkanocny](07-okres-wielkanocny.md)
 
 ---
 

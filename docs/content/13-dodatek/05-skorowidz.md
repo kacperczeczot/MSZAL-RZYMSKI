@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [13-dodatek](index.md) > [05-skorowidz](05-skorowidz.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [13-dodatek](00-index.md) > [05-skorowidz](05-skorowidz.md)
 
 ---
 

@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](index.md) > [05-obrzedy-komunii-i-zakonczenia](05-obrzedy-komunii-i-zakonczenia.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](00-index.md) > [05-obrzedy-komunii-i-zakonczenia](05-obrzedy-komunii-i-zakonczenia.md)
 
 ---
 

@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [01-owmr](index.md) > [05-rozdzial-iv](05-rozdzial-iv.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [01-owmr](00-index.md) > [05-rozdzial-iv](05-rozdzial-iv.md)
 
 ---
 

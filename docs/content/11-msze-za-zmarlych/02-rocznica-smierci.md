@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [11-msze-za-zmarlych](index.md) > [02-rocznica-smierci](02-rocznica-smierci.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [11-msze-za-zmarlych](00-index.md) > [02-rocznica-smierci](02-rocznica-smierci.md)
 
 ---
 

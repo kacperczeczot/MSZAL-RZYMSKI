@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [06-sanctorum](index.md) > [07-lipiec](07-lipiec.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [06-sanctorum](00-index.md) > [07-lipiec](07-lipiec.md)
 
 ---
 

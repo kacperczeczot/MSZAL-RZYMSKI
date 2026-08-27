@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [11-msze-za-zmarlych](index.md) > [05-pogrzeby-dzieci](05-pogrzeby-dzieci.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [11-msze-za-zmarlych](00-index.md) > [05-pogrzeby-dzieci](05-pogrzeby-dzieci.md)
 
 ---
 

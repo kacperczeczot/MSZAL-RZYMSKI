@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](index.md) > [02-swiecenia](02-swiecenia.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](00-index.md) > [02-swiecenia](02-swiecenia.md)
 
 ---
 

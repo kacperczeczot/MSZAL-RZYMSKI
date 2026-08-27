@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [09-msze-okolicznosciowe](index.md) > [01-zycie-kosciola](01-zycie-kosciola.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [09-msze-okolicznosciowe](00-index.md) > [01-zycie-kosciola](01-zycie-kosciola.md)
 
 ---
 

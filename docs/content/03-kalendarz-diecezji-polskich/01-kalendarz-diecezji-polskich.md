@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [03-kalendarz-diecezji-polskich](index.md) > [01-kalendarz-diecezji-polskich](01-kalendarz-diecezji-polskich.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../README.md) > [Spis](../README.md) > [01-kalendarz-diecezji-polskich](01-kalendarz-diecezji-polskich.md)
 
 ---
 

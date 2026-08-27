@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [07-msze-wspolne](index.md) > [01-poswiecenie-kosciola](01-poswiecenie-kosciola.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [07-msze-wspolne](00-index.md) > [01-poswiecenie-kosciola](01-poswiecenie-kosciola.md)
 
 ---
 

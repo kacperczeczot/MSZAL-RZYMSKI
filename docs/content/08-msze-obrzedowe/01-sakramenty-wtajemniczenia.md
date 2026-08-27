@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](index.md) > [01-sakramenty-wtajemniczenia](01-sakramenty-wtajemniczenia.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](00-index.md) > [01-sakramenty-wtajemniczenia](01-sakramenty-wtajemniczenia.md)
 
 ---
 

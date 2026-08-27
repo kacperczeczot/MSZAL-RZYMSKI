@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [04-msze-czasu](index.md) > [04-wielki-post](04-wielki-post.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [04-msze-czasu](00-index.md) > [04-wielki-post](04-wielki-post.md)
 
 ---
 

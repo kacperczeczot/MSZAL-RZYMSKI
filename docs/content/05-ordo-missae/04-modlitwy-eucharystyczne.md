@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](index.md) > [04-modlitwy-eucharystyczne](04-modlitwy-eucharystyczne.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](00-index.md) > [04-modlitwy-eucharystyczne](04-modlitwy-eucharystyczne.md)
 
 ---
 

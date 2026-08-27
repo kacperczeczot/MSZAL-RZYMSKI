@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](index.md) > [08-poswiecenie-kosciola-oltarza](08-poswiecenie-kosciola-oltarza.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [08-msze-obrzedowe](00-index.md) > [08-poswiecenie-kosciola-oltarza](08-poswiecenie-kosciola-oltarza.md)
 
 ---
 

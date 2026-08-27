@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [07-msze-wspolne](index.md) > [07-swieci-i-antyfony](07-swieci-i-antyfony.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [07-msze-wspolne](00-index.md) > [07-swieci-i-antyfony](07-swieci-i-antyfony.md)
 
 ---
 

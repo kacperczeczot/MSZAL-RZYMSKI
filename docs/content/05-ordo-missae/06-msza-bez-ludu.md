@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](index.md) > [06-msza-bez-ludu](06-msza-bez-ludu.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](00-index.md) > [06-msza-bez-ludu](06-msza-bez-ludu.md)
 
 ---
 

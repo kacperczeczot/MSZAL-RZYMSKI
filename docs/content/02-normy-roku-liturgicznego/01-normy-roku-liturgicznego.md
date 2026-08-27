@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [02-normy-roku-liturgicznego](index.md) > [01-normy-roku-liturgicznego](01-normy-roku-liturgicznego.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../README.md) > [Spis](../README.md) > [01-normy-roku-liturgicznego](01-normy-roku-liturgicznego.md)
 
 ---
 

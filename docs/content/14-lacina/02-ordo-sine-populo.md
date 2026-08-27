@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [14-lacina](index.md) > [02-ordo-sine-populo](02-ordo-sine-populo.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [14-lacina](00-index.md) > [02-ordo-sine-populo](02-ordo-sine-populo.md)
 
 ---
 

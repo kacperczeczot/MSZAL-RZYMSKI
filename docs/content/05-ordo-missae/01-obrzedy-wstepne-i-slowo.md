@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](index.md) > [01-obrzedy-wstepne-i-slowo](01-obrzedy-wstepne-i-slowo.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [05-ordo-missae](00-index.md) > [01-obrzedy-wstepne-i-slowo](01-obrzedy-wstepne-i-slowo.md)
 
 ---
 

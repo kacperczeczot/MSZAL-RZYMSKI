@@ -1,4 +1,4 @@
-[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [10-msze-wotywne](index.md) > [05-swieci-i-milosierdzie](05-swieci-i-milosierdzie.md)
+[Strona główna](../../../README.md) > [Dokumentacja](../../../docs/README.md) > [10-msze-wotywne](00-index.md) > [05-swieci-i-milosierdzie](05-swieci-i-milosierdzie.md)
 
 ---
 
