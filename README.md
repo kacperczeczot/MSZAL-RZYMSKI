@@ -4,18 +4,14 @@
 
 ---
 
-## 1. Dokumentacja i Standardy
+## 1. Nawigacja po tekstach liturgicznych
 
-Projekt funkcjonuje w oparciu o model **Single-App** ([`template-single-app`](https://github.com/kacperczeczot/template-single-app)) i przestrzega standardów inżynieryjnych ekosystemu:
 
 | Dokument / Sekcja | Opis |
 | :--- | :--- |
-| [Standardy Projektu (`docs/STANDARDS.md`)](docs/STANDARDS.md) | Zgodność ze standardami DevEx i testy walidacji |
 | [Baza Dokumentacji (`docs/README.md`)](docs/README.md) | Centralny hub dokumentacyjny projektu |
 | [Spis Treści Mszału (`docs/spis-tresci.md`)](docs/spis-tresci.md) | Kanoniczny spis 14 części i 90 formularzy |
 | [Rozdziały Mszału (`docs/content/`)](docs/content/README.md) | 90 plików Markdown z formularzami liturgicznymi |
-| [Rejestr Decyzji ADR (`docs/adr/`)](docs/adr/README.md) | Rejestr Decyzji Architektonicznych |
-| [Globalne Standardy DevEx (`devex-standards`)](https://github.com/kacperczeczot/devex-standards) | Nadrzędna Konstytucja inżynieryjna ekosystemu |
 | [Reguły AI Projektu (`.agents/rules/project.md`)](.agents/rules/project.md) | Wytyczne domenowe dla asystentów AI |
 
 ---
