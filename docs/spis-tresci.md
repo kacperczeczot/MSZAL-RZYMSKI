@@ -9,6 +9,11 @@ languages:
 - pl
 section: index
 ---
+
+[Strona główna](../README.md) > [docs](README.md) > [spis-tresci](spis-tresci.md)
+
+---
+
 # SPIS TREŚCI
 
 ## [DOKUMENTY WSTĘPNE](content/00-wstep/01-wstep.md)
