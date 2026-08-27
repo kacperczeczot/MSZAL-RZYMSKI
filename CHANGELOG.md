@@ -4,25 +4,26 @@ Wszystkie istotne zmiany w projekcie są dokumentowane w tym pliku zgodnie ze st
 
 ---
 
-## [Unreleased]
-
-### Added
-- Dostosowanie repozytorium do standardów DevEx (Single-App).
-- Struktura dokumentacji `docs/` z certyfikatem `docs/STANDARDS.md` i rejestrem `docs/adr/`.
-- Pliki konfiguracyjne: `.editorconfig`, `.agents/rules/project.md`, `.github/pull_request_template.md`.
+## [0.1.1] - 2026-08-27
 
 ### Changed
-- Reorganizacja struktury do Kanonu Root:
-  - Wyciągnięcie podkatalogu `mszal-1986/` do root.
-  - `content/` ➡️ `docs/content/` (z nagłówkami Breadcrumbs).
-  - `SPIS-TRESCI.md` ➡️ `docs/spis-tresci.md`.
-  - `Mszał-rzymski...pdf` ➡️ `data/raw/`.
-- Zaktualizowanie ścieżek w `scripts/common.py` i `scripts/validate.py`.
+- migrate repository layout and documentation to DevEx standards
+
+### Miscellaneous
+- fix breadcrumbs relative links in documentation
+- remove self-referencing breadcrumb from root README.md
+- adapt README.md to project specific context, remove boilerplate
+- align PR templates with .agents/rules standard and specific repo context
+- enforce DevEx canonical breadcrumbs in all markdown files
 
 ---
 
-## [1.0.0] - 2026-07-14
+## [0.1.0] - 2026-07-14
 
-### Added
-- Pełna baza 90 rozdziałów Mszału Rzymskiego 1986 w formacie Markdown.
-- Skrypty automatycznej ekstrakcji i walidacji 626 kolekt liturgicznych.
+### Miscellaneous
+- Add Mszał 1986 Markdown database and extraction pipeline.
+- foldery, spis treści i QA.
+- Przenieś spis treści do katalogu głównego i uprość pipeline.
+- Uprość README i popraw nagłówek spisu treści.
+
+---
