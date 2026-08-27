@@ -1,7 +1,3 @@
-[Strona główna](README.md)
-
----
-
 # Mszał Rzymski dla Diecezji Polskich (1986) — Baza Markdown
 
 > Kompletna, cyfrowa edycja oficjalnego wydania *Mszału Rzymskiego dla diecezji polskich (1986)* w formacie Markdown z zachowaniem rubryk, numeracji stron oraz modularnej struktury.
