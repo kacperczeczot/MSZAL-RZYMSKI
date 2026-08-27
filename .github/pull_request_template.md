@@ -8,6 +8,6 @@
 - [ ] Walidacja kompletności: `python3 scripts/validate.py` (wszystkie kolekt i spot-checki [OK])
 
 ## Zgodność ze Standardami DevEx
-- [ ] Zmiany przestrzegają zasad czystości root (`devex-standards`)
+- [ ] Zmiany są zgodne z wytycznymi w `.agents/rules/project.md`
 - [ ] Zastosowano konwencję Conventional Commits
 - [ ] Paski Breadcrumbs zachowane we wszystkich plikach `.md`
