@@ -1,6 +1,7 @@
 ---
 name: Reguły Domenowe Mszał Rzymski 1986
 description: Standardy edycji i walidacji tekstów liturgicznych Mszału Rzymskiego.
+trigger: always_on
 ---
 
 # Reguły Domenowe: Mszał Rzymski (1986)
